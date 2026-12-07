@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "model_id": "qwen3-0.6b",
+  "ollama_tag": "qwen3:0.6b",
+  "runtime": {
+    "engine": "ollama",
+    "version": "0.40.21"
+  },
+  "gpu": {
+    "name": "cpu",
+    "vram_gb": 0,
+    "driver": "",
+    "cuda": "",
+    "profile_id": "cpu-only"
+  },
+  "quant": "Q4_K_M",
+  "context": 4096,
+  "metrics": {
+    "load_s": 1.0,
+    "ttft_ms": 15.4,
+    "prompt_tps": 2787.7,
+    "gen_tps": 56.94,
+    "gen_tps_runs": [
+      57.65,
+      56.87,
+      56.94
+    ],
+    "peak_vram_gb": 0.0,
+    "output_tokens": 768
+  },
+  "run": {
+    "date": "2026-12-07",
+    "prompt_id": "fitlab-v1-256",
+    "repetitions": 3,
+    "duration_s": 19.4
+  },
+  "provenance": {
+    "source": "ci-actions-cpu",
+    "submitter": "ruslanmv",
+    "environment": "actions",
+    "run_url": "https://github.com/ruslanmv/fitlab/actions/runs/47830326308"
+  }
+}
