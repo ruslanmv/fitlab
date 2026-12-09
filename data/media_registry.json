@@ -1,0 +1,930 @@
+{
+  "categories": {
+    "image-12gb": {
+      "order": "likes",
+      "reference_gpu": "rtx3060-12",
+      "task": "image",
+      "title": "Top image models \u2014 12 GB GPU",
+      "top": [
+        {
+          "id": "flux1-dev",
+          "likes": 16185,
+          "score": 0.6163
+        },
+        {
+          "id": "sdxl-base-1.0",
+          "likes": 8437,
+          "score": 0.8134
+        },
+        {
+          "id": "flux1-schnell",
+          "likes": 7027,
+          "score": 0.6244
+        },
+        {
+          "id": "sd15",
+          "likes": 1393,
+          "score": 0.7336
+        },
+        {
+          "id": "realistic-vision-5.1",
+          "likes": 284,
+          "score": 0.6959
+        }
+      ]
+    },
+    "image-16gb": {
+      "order": "likes",
+      "reference_gpu": "rtx4060ti-16",
+      "task": "image",
+      "title": "Top image models \u2014 16 GB GPU",
+      "top": [
+        {
+          "id": "flux1-dev",
+          "likes": 16185,
+          "score": 0.7763
+        },
+        {
+          "id": "sdxl-base-1.0",
+          "likes": 8437,
+          "score": 0.8134
+        },
+        {
+          "id": "flux1-schnell",
+          "likes": 7027,
+          "score": 0.7844
+        },
+        {
+          "id": "sd15",
+          "likes": 1393,
+          "score": 0.7336
+        },
+        {
+          "id": "realistic-vision-5.1",
+          "likes": 284,
+          "score": 0.6959
+        }
+      ]
+    },
+    "image-24gb": {
+      "order": "likes",
+      "reference_gpu": "rtx4090-24",
+      "task": "image",
+      "title": "Top image models \u2014 24 GB GPU",
+      "top": [
+        {
+          "id": "flux1-dev",
+          "likes": 16185,
+          "score": 0.8963
+        },
+        {
+          "id": "sdxl-base-1.0",
+          "likes": 8437,
+          "score": 0.8134
+        },
+        {
+          "id": "flux1-schnell",
+          "likes": 7027,
+          "score": 0.9044
+        },
+        {
+          "id": "sd15",
+          "likes": 1393,
+          "score": 0.7336
+        },
+        {
+          "id": "realistic-vision-5.1",
+          "likes": 284,
+          "score": 0.6959
+        }
+      ]
+    },
+    "video-12gb": {
+      "order": "likes",
+      "reference_gpu": "rtx3060-12",
+      "task": "video",
+      "title": "Top video models \u2014 12 GB GPU",
+      "top": [
+        {
+          "id": "ltx-video-2b-0.9.1",
+          "likes": 2439,
+          "score": 0.7379
+        },
+        {
+          "id": "hunyuanvideo-q4",
+          "likes": 2369,
+          "score": 0.7135
+        },
+        {
+          "id": "svd-xt-1.1",
+          "likes": 1305,
+          "score": 0.7054
+        },
+        {
+          "id": "wan2.2-ti2v-5b",
+          "likes": 1145,
+          "score": 0.631
+        }
+      ]
+    },
+    "video-16gb": {
+      "order": "likes",
+      "reference_gpu": "rtx4060ti-16",
+      "task": "video",
+      "title": "Top video models \u2014 16 GB GPU",
+      "top": [
+        {
+          "id": "ltx-video-2b-0.9.1",
+          "likes": 2439,
+          "score": 0.7379
+        },
+        {
+          "id": "hunyuanvideo-q4",
+          "likes": 2369,
+          "score": 0.8335
+        },
+        {
+          "id": "mochi-1-preview",
+          "likes": 1379,
+          "score": 0.5158
+        },
+        {
+          "id": "svd-xt-1.1",
+          "likes": 1305,
+          "score": 0.7054
+        },
+        {
+          "id": "wan2.2-ti2v-5b",
+          "likes": 1145,
+          "score": 0.751
+        },
+        {
+          "id": "cogvideox-1.5-5b-i2v",
+          "likes": 128,
+          "score": 0.4134
+        }
+      ]
+    },
+    "video-24gb": {
+      "order": "likes",
+      "reference_gpu": "rtx4090-24",
+      "task": "video",
+      "title": "Top video models \u2014 24 GB GPU",
+      "top": [
+        {
+          "id": "ltx-video-2b-0.9.1",
+          "likes": 2439,
+          "score": 0.7379
+        },
+        {
+          "id": "hunyuanvideo-q4",
+          "likes": 2369,
+          "score": 0.8335
+        },
+        {
+          "id": "mochi-1-preview",
+          "likes": 1379,
+          "score": 0.7958
+        },
+        {
+          "id": "svd-xt-1.1",
+          "likes": 1305,
+          "score": 0.7054
+        },
+        {
+          "id": "wan2.2-ti2v-5b",
+          "likes": 1145,
+          "score": 0.751
+        },
+        {
+          "id": "cogvideox-1.5-5b-i2v",
+          "likes": 128,
+          "score": 0.6934
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-12-09",
+  "media_ranking_version": "1.1",
+  "models": {
+    "cogvideox-1.5-5b-i2v": {
+      "components": {
+        "capability": 0.6616,
+        "momentum": 0.4687,
+        "speed": 0.1087
+      },
+      "cost": {
+        "frames": 81,
+        "megapixels": 1.04,
+        "steps": 50
+      },
+      "download_gb": 20.0,
+      "family": "cogvideo",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "no"
+        },
+        "rtx4060ti-16": {
+          "verdict": "offload"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "THUDM/CogVideoX1.5-5B-I2V",
+      "hf_stats": {
+        "downloads_30d": 657,
+        "fetched_at": "2026-12-09",
+        "likes": 128
+      },
+      "homepilot": {
+        "model_id": "cogvideox1.5_5b_i2v_snapshot",
+        "model_type": "video",
+        "provider": "comfyui"
+      },
+      "id": "cogvideox-1.5-5b-i2v",
+      "license": "cogvideox",
+      "name": "CogVideoX 1.5 5B I2V",
+      "params_b": 5.0,
+      "scores": {
+        "rtx3060-12": 0.2934,
+        "rtx4060ti-16": 0.4134,
+        "rtx4090-24": 0.6934
+      },
+      "task": "image-to-video",
+      "vram_gb": {
+        "min": 18,
+        "recommended": 24,
+        "source": "homepilot-presets"
+      }
+    },
+    "flux1-dev": {
+      "components": {
+        "capability": 0.9472,
+        "momentum": 0.9293,
+        "speed": 0.2718
+      },
+      "cost": {
+        "megapixels": 1.05,
+        "steps": 28
+      },
+      "download_gb": 23.8,
+      "family": "flux",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "offload"
+        },
+        "rtx4060ti-16": {
+          "verdict": "tight"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "black-forest-labs/FLUX.1-dev",
+      "hf_stats": {
+        "downloads_30d": 295255,
+        "fetched_at": "2026-12-09",
+        "likes": 16185
+      },
+      "homepilot": {
+        "model_id": "flux1-dev.safetensors",
+        "model_type": "image",
+        "provider": "comfyui"
+      },
+      "id": "flux1-dev",
+      "license": "flux-1-dev-non-commercial-license",
+      "name": "FLUX.1 dev",
+      "params_b": 12.0,
+      "scores": {
+        "rtx3060-12": 0.6163,
+        "rtx4060ti-16": 0.7763,
+        "rtx4090-24": 0.8963
+      },
+      "task": "text-to-image",
+      "vram_gb": {
+        "min": 16,
+        "recommended": 24,
+        "source": "editorial"
+      }
+    },
+    "flux1-schnell": {
+      "components": {
+        "capability": 0.9472,
+        "momentum": 0.8659,
+        "speed": 0.5112
+      },
+      "cost": {
+        "megapixels": 1.05,
+        "steps": 4
+      },
+      "download_gb": 23.8,
+      "family": "flux",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "offload"
+        },
+        "rtx4060ti-16": {
+          "verdict": "tight"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "black-forest-labs/FLUX.1-schnell",
+      "hf_stats": {
+        "downloads_30d": 290721,
+        "fetched_at": "2026-12-09",
+        "likes": 7027
+      },
+      "homepilot": {
+        "model_id": "flux1-schnell.safetensors",
+        "model_type": "image",
+        "provider": "comfyui"
+      },
+      "id": "flux1-schnell",
+      "license": "apache-2.0",
+      "name": "FLUX.1 schnell",
+      "params_b": 12.0,
+      "scores": {
+        "rtx3060-12": 0.6244,
+        "rtx4060ti-16": 0.7844,
+        "rtx4090-24": 0.9044
+      },
+      "task": "text-to-image",
+      "vram_gb": {
+        "min": 16,
+        "recommended": 24,
+        "source": "editorial"
+      }
+    },
+    "hunyuanvideo-q4": {
+      "components": {
+        "capability": 0.9745,
+        "momentum": 0.7551,
+        "speed": 0.011
+      },
+      "cost": {
+        "frames": 129,
+        "megapixels": 0.92,
+        "steps": 30
+      },
+      "download_gb": 9.5,
+      "family": "hunyuan",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "tight"
+        },
+        "rtx4060ti-16": {
+          "verdict": "fits"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "tencent/HunyuanVideo",
+      "hf_stats": {
+        "downloads_30d": 46311,
+        "fetched_at": "2026-12-09",
+        "likes": 2369
+      },
+      "homepilot": {
+        "model_id": "hunyuanvideo_t2v_720p_gguf_q4_k_m_pack",
+        "model_type": "video",
+        "provider": "comfyui"
+      },
+      "id": "hunyuanvideo-q4",
+      "license": "tencent-hunyuan-community",
+      "name": "HunyuanVideo 720p (GGUF Q4_K_M)",
+      "params_b": 13.0,
+      "scores": {
+        "rtx3060-12": 0.7135,
+        "rtx4060ti-16": 0.8335,
+        "rtx4090-24": 0.8335
+      },
+      "task": "text-to-video",
+      "vram_gb": {
+        "min": 12,
+        "recommended": 16,
+        "source": "homepilot-presets"
+      }
+    },
+    "ltx-video-2b-0.9.1": {
+      "components": {
+        "capability": 0.4057,
+        "momentum": 0.8136,
+        "speed": 0.3312
+      },
+      "cost": {
+        "frames": 97,
+        "megapixels": 0.6,
+        "steps": 30
+      },
+      "download_gb": 10.5,
+      "family": "ltx",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "fits"
+        },
+        "rtx4060ti-16": {
+          "verdict": "fits"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "Lightricks/LTX-Video",
+      "hf_stats": {
+        "downloads_30d": 1749201,
+        "fetched_at": "2026-12-09",
+        "likes": 2439
+      },
+      "homepilot": {
+        "model_id": "ltx-video-2b-v0.9.1.safetensors",
+        "model_type": "video",
+        "provider": "comfyui"
+      },
+      "id": "ltx-video-2b-0.9.1",
+      "license": "ltx-video-open-weights",
+      "name": "LTX-Video 2B 0.9.1",
+      "params_b": 2.0,
+      "scores": {
+        "rtx3060-12": 0.7379,
+        "rtx4060ti-16": 0.7379,
+        "rtx4090-24": 0.7379
+      },
+      "task": "text-to-video",
+      "vram_gb": {
+        "min": 8,
+        "recommended": 12,
+        "source": "homepilot-presets"
+      }
+    },
+    "mochi-1-preview": {
+      "components": {
+        "capability": 0.8855,
+        "momentum": 0.677,
+        "speed": 0.0514
+      },
+      "cost": {
+        "frames": 163,
+        "megapixels": 0.41,
+        "steps": 50
+      },
+      "download_gb": 28.0,
+      "family": "mochi",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "no"
+        },
+        "rtx4060ti-16": {
+          "verdict": "offload"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "genmo/mochi-1-preview",
+      "hf_stats": {
+        "downloads_30d": 4219,
+        "fetched_at": "2026-10-25",
+        "likes": 1379
+      },
+      "homepilot": {
+        "model_id": "mochi_preview_fp8_pack",
+        "model_type": "video",
+        "provider": "comfyui"
+      },
+      "id": "mochi-1-preview",
+      "license": "apache-2.0",
+      "name": "Mochi 1 Preview (FP8)",
+      "params_b": 10.0,
+      "scores": {
+        "rtx3060-12": 0.3958,
+        "rtx4060ti-16": 0.5158,
+        "rtx4090-24": 0.7958
+      },
+      "task": "text-to-video",
+      "vram_gb": {
+        "min": 18,
+        "recommended": 24,
+        "source": "homepilot-presets"
+      }
+    },
+    "realistic-vision-5.1": {
+      "components": {
+        "capability": 0.2687,
+        "momentum": 0.618,
+        "speed": 0.7427
+      },
+      "cost": {
+        "megapixels": 0.26,
+        "steps": 25
+      },
+      "download_gb": 2.13,
+      "family": "sd15",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "fits"
+        },
+        "rtx4060ti-16": {
+          "verdict": "fits"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "SG161222/Realistic_Vision_V5.1_noVAE",
+      "hf_stats": {
+        "downloads_30d": 207480,
+        "fetched_at": "2026-12-09",
+        "likes": 284
+      },
+      "homepilot": {
+        "model_id": "realisticVisionV51.safetensors",
+        "model_type": "image",
+        "provider": "comfyui"
+      },
+      "id": "realistic-vision-5.1",
+      "license": "creativeml-openrail-m",
+      "name": "Realistic Vision 5.1",
+      "params_b": 1.07,
+      "scores": {
+        "rtx3060-12": 0.6959,
+        "rtx4060ti-16": 0.6959,
+        "rtx4090-24": 0.6959
+      },
+      "task": "text-to-image",
+      "vram_gb": {
+        "min": 4,
+        "recommended": 6,
+        "source": "editorial"
+      }
+    },
+    "sd15": {
+      "components": {
+        "capability": 0.2687,
+        "momentum": 0.7685,
+        "speed": 0.7427
+      },
+      "cost": {
+        "megapixels": 0.26,
+        "steps": 25
+      },
+      "download_gb": 4.27,
+      "family": "sd15",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "fits"
+        },
+        "rtx4060ti-16": {
+          "verdict": "fits"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "hf_stats": {
+        "downloads_30d": 1470209,
+        "fetched_at": "2026-12-09",
+        "likes": 1393
+      },
+      "homepilot": {
+        "model_id": "sd15.safetensors",
+        "model_type": "image",
+        "provider": "comfyui"
+      },
+      "id": "sd15",
+      "license": "creativeml-openrail-m",
+      "name": "Stable Diffusion 1.5",
+      "params_b": 1.07,
+      "scores": {
+        "rtx3060-12": 0.7336,
+        "rtx4060ti-16": 0.7336,
+        "rtx4090-24": 0.7336
+      },
+      "task": "text-to-image",
+      "vram_gb": {
+        "min": 4,
+        "recommended": 6,
+        "source": "editorial"
+      }
+    },
+    "sd3.5-large": {
+      "components": {
+        "capability": 0.8154,
+        "momentum": 0.7925,
+        "speed": 0.3204
+      },
+      "cost": {
+        "megapixels": 1.05,
+        "steps": 28
+      },
+      "download_gb": 16.5,
+      "family": "sd3",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "offload"
+        },
+        "rtx4060ti-16": {
+          "verdict": "tight"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "stabilityai/stable-diffusion-3.5-large",
+      "hf_stats": {
+        "downloads_30d": 43725,
+        "fetched_at": "2026-12-09",
+        "likes": 3926
+      },
+      "homepilot": null,
+      "id": "sd3.5-large",
+      "license": "stabilityai-ai-community",
+      "name": "Stable Diffusion 3.5 Large",
+      "params_b": 8.1,
+      "scores": {
+        "rtx3060-12": 0.554,
+        "rtx4060ti-16": 0.714,
+        "rtx4090-24": 0.834
+      },
+      "task": "text-to-image",
+      "vram_gb": {
+        "min": 16,
+        "recommended": 24,
+        "source": "editorial"
+      }
+    },
+    "sd3.5-medium": {
+      "components": {
+        "capability": 0.4626,
+        "momentum": 0.7297,
+        "speed": 0.4651
+      },
+      "cost": {
+        "megapixels": 1.05,
+        "steps": 28
+      },
+      "download_gb": 5.1,
+      "family": "sd3",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "fits"
+        },
+        "rtx4060ti-16": {
+          "verdict": "fits"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "stabilityai/stable-diffusion-3.5-medium",
+      "hf_stats": {
+        "downloads_30d": 128978,
+        "fetched_at": "2026-12-09",
+        "likes": 1373
+      },
+      "homepilot": null,
+      "id": "sd3.5-medium",
+      "license": "stabilityai-ai-community",
+      "name": "Stable Diffusion 3.5 Medium",
+      "params_b": 2.5,
+      "scores": {
+        "rtx3060-12": 0.7446,
+        "rtx4060ti-16": 0.7446,
+        "rtx4090-24": 0.7446
+      },
+      "task": "text-to-image",
+      "vram_gb": {
+        "min": 10,
+        "recommended": 12,
+        "source": "editorial"
+      }
+    },
+    "sdxl-base-1.0": {
+      "components": {
+        "capability": 0.5554,
+        "momentum": 0.923,
+        "speed": 0.4377
+      },
+      "cost": {
+        "megapixels": 1.05,
+        "steps": 25
+      },
+      "download_gb": 6.94,
+      "family": "sdxl",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "fits"
+        },
+        "rtx4060ti-16": {
+          "verdict": "fits"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "stabilityai/stable-diffusion-xl-base-1.0",
+      "hf_stats": {
+        "downloads_30d": 4732934,
+        "fetched_at": "2026-12-09",
+        "likes": 8437
+      },
+      "homepilot": {
+        "model_id": "sd_xl_base_1.0.safetensors",
+        "model_type": "image",
+        "provider": "comfyui"
+      },
+      "id": "sdxl-base-1.0",
+      "license": "openrail++",
+      "name": "SDXL Base 1.0",
+      "params_b": 3.5,
+      "scores": {
+        "rtx3060-12": 0.8134,
+        "rtx4060ti-16": 0.8134,
+        "rtx4090-24": 0.8134
+      },
+      "task": "text-to-image",
+      "vram_gb": {
+        "min": 8,
+        "recommended": 12,
+        "source": "editorial"
+      }
+    },
+    "svd-xt-1.1": {
+      "components": {
+        "capability": 0.3384,
+        "momentum": 0.6606,
+        "speed": 0.5568
+      },
+      "cost": {
+        "frames": 25,
+        "megapixels": 0.59,
+        "steps": 25
+      },
+      "download_gb": 9.56,
+      "family": "svd",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "fits"
+        },
+        "rtx4060ti-16": {
+          "verdict": "fits"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "stabilityai/stable-video-diffusion-img2vid-xt-1-1",
+      "hf_stats": {
+        "downloads_30d": 1920,
+        "fetched_at": "2026-12-09",
+        "likes": 1305
+      },
+      "homepilot": {
+        "model_id": "svd_xt_1_1.safetensors",
+        "model_type": "video",
+        "provider": "comfyui"
+      },
+      "id": "svd-xt-1.1",
+      "license": "stable-video-diffusion-community",
+      "name": "Stable Video Diffusion XT 1.1",
+      "params_b": 1.5,
+      "scores": {
+        "rtx3060-12": 0.7054,
+        "rtx4060ti-16": 0.7054,
+        "rtx4090-24": 0.7054
+      },
+      "task": "image-to-video",
+      "vram_gb": {
+        "min": 6,
+        "recommended": 12,
+        "source": "homepilot-presets"
+      }
+    },
+    "wan2.1-t2v-1.3b": {
+      "components": {
+        "capability": 0.3076,
+        "momentum": 0.6753,
+        "speed": 0.4533
+      },
+      "cost": {
+        "frames": 81,
+        "megapixels": 0.41,
+        "steps": 30
+      },
+      "download_gb": 8.2,
+      "family": "wan",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "fits"
+        },
+        "rtx4060ti-16": {
+          "verdict": "fits"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "Wan-AI/Wan2.1-T2V-1.3B",
+      "hf_stats": {
+        "downloads_30d": 99684,
+        "fetched_at": "2026-12-09",
+        "likes": 705
+      },
+      "homepilot": null,
+      "id": "wan2.1-t2v-1.3b",
+      "license": "apache-2.0",
+      "name": "Wan 2.1 T2V 1.3B",
+      "params_b": 1.3,
+      "scores": {
+        "rtx3060-12": 0.6911,
+        "rtx4060ti-16": 0.6911,
+        "rtx4090-24": 0.6911
+      },
+      "task": "text-to-video",
+      "vram_gb": {
+        "min": 8,
+        "recommended": 10,
+        "source": "editorial"
+      }
+    },
+    "wan2.2-ti2v-5b": {
+      "components": {
+        "capability": 0.6616,
+        "momentum": 0.6874,
+        "speed": 0.1374
+      },
+      "cost": {
+        "frames": 121,
+        "megapixels": 0.92,
+        "steps": 30
+      },
+      "download_gb": 21.5,
+      "family": "wan",
+      "fits": {
+        "rtx3060-12": {
+          "verdict": "tight"
+        },
+        "rtx4060ti-16": {
+          "verdict": "fits"
+        },
+        "rtx4090-24": {
+          "verdict": "fits"
+        }
+      },
+      "hf_id": "Wan-AI/Wan2.2-TI2V-5B",
+      "hf_stats": {
+        "downloads_30d": 20394,
+        "fetched_at": "2026-12-09",
+        "likes": 1145
+      },
+      "homepilot": {
+        "model_id": "wan2.2_5b_fp16_pack",
+        "model_type": "video",
+        "provider": "comfyui"
+      },
+      "id": "wan2.2-ti2v-5b",
+      "license": "apache-2.0",
+      "name": "Wan 2.2 TI2V 5B",
+      "params_b": 5.0,
+      "scores": {
+        "rtx3060-12": 0.631,
+        "rtx4060ti-16": 0.751,
+        "rtx4090-24": 0.751
+      },
+      "task": "text-to-video",
+      "vram_gb": {
+        "min": 10,
+        "recommended": 16,
+        "source": "homepilot-presets"
+      }
+    }
+  },
+  "schema_version": "1.0",
+  "scoring": {
+    "fit_score": {
+      "fits": 1.0,
+      "no": 0.0,
+      "offload": 0.3,
+      "tight": 0.7
+    },
+    "like_cap": 20000,
+    "order": "likes, then score, among models HomePilot can install whose verdict is not no",
+    "popularity": "components.momentum = 0.75\u00b7log likes + 0.25\u00b7log downloads",
+    "thresholds": {
+      "fits": "vram >= vram_gb.recommended",
+      "no": "otherwise",
+      "offload": "vram >= 0.7 * vram_gb.min",
+      "tight": "vram >= vram_gb.min"
+    },
+    "weights": {
+      "capability": 0.25,
+      "fit": 0.4,
+      "momentum": 0.25,
+      "speed": 0.1
+    }
+  }
+}

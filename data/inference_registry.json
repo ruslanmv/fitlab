@@ -1,0 +1,5199 @@
+{
+  "generated_at": "2026-12-09",
+  "kind": "homepilot.inference",
+  "kinds": {
+    "chat": {
+      "candidates": 51,
+      "compatible": 51,
+      "diversity": {
+        "publishers": 11,
+        "rows": 20,
+        "top_publisher_share": 0.2
+      },
+      "lists": {
+        "likes": [
+          {
+            "created_at": "2024-07-18T08:56:00.000Z",
+            "downloads": 3590052,
+            "id": "meta-llama/Llama-3.1-8B-Instruct",
+            "last_modified": "2024-09-25T17:00:57.000Z",
+            "likes": 8310,
+            "live_providers": [
+              "amazon-bedrock",
+              "coreweave",
+              "deepinfra"
+            ],
+            "provider": "meta-llama",
+            "provider_label": "Meta",
+            "score": 0.7733,
+            "trending_score": 22.0
+          },
+          {
+            "created_at": "2026-04-22T06:04:45.000Z",
+            "downloads": 202202,
+            "id": "deepseek-ai/DeepSeek-V4-Pro",
+            "last_modified": "2026-06-22T12:12:50.000Z",
+            "likes": 5641,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7043,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-08-04T22:33:06.000Z",
+            "downloads": 1908307,
+            "id": "openai/gpt-oss-120b",
+            "last_modified": "2025-08-26T17:25:03.000Z",
+            "likes": 5478,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "cerebras",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "nebius",
+              "parasail",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "openai",
+            "provider_label": "OpenAI",
+            "score": 0.7586,
+            "trending_score": 19.0
+          },
+          {
+            "created_at": "2025-08-04T22:33:29.000Z",
+            "downloads": 5625265,
+            "id": "openai/gpt-oss-20b",
+            "last_modified": "2025-08-26T17:25:47.000Z",
+            "likes": 5302,
+            "live_providers": [
+              "amazon-bedrock",
+              "coreweave",
+              "deepinfra",
+              "parasail",
+              "primeintellect"
+            ],
+            "provider": "openai",
+            "provider_label": "OpenAI",
+            "score": 0.7787,
+            "trending_score": 27.0
+          },
+          {
+            "created_at": "2026-06-16T07:39:20.000Z",
+            "downloads": 1038322,
+            "id": "zai-org/GLM-5.2",
+            "last_modified": "2026-09-01T11:36:01.000Z",
+            "likes": 5107,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7102,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2024-12-25T12:52:23.000Z",
+            "downloads": 969370,
+            "id": "deepseek-ai/DeepSeek-V3",
+            "last_modified": "2025-03-27T04:01:45.000Z",
+            "likes": 4087,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.6208,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2026-07-31T07:30:24.000Z",
+            "downloads": 840438,
+            "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+            "last_modified": "2026-08-01T03:07:41.000Z",
+            "likes": 3988,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "parasail"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.714,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2024-11-26T16:08:47.000Z",
+            "downloads": 312610,
+            "id": "meta-llama/Llama-3.3-70B-Instruct",
+            "last_modified": "2024-12-21T18:28:01.000Z",
+            "likes": 3192,
+            "live_providers": [
+              "amazon-bedrock",
+              "coreweave",
+              "deepinfra",
+              "parasail"
+            ],
+            "provider": "meta-llama",
+            "provider_label": "Meta",
+            "score": 0.6596,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2024-09-18T15:19:20.000Z",
+            "downloads": 619793,
+            "id": "meta-llama/Llama-3.2-3B-Instruct",
+            "last_modified": "2024-10-24T15:07:29.000Z",
+            "likes": 3181,
+            "live_providers": [
+              "parasail"
+            ],
+            "provider": "meta-llama",
+            "provider_label": "Meta",
+            "score": 0.7077,
+            "trending_score": 24.0
+          },
+          {
+            "created_at": "2025-03-24T09:28:22.000Z",
+            "downloads": 120108,
+            "id": "deepseek-ai/DeepSeek-V3-0324",
+            "last_modified": "2025-03-27T04:01:53.000Z",
+            "likes": 3144,
+            "live_providers": [
+              "featherless-ai"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.5868,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2026-11-23T19:59:25.000Z",
+            "downloads": 35188,
+            "id": "Amazon-FMR/Ergo",
+            "last_modified": "2026-12-04T03:30:35.000Z",
+            "likes": 2831,
+            "live_providers": [
+              "amazon-bedrock",
+              "featherless-ai",
+              "reka"
+            ],
+            "provider": "amazon-fmr",
+            "provider_label": "Amazon-FMR",
+            "score": 0.8378,
+            "trending_score": 889.0
+          },
+          {
+            "created_at": "2026-08-25T06:42:50.000Z",
+            "downloads": 615856,
+            "id": "zai-org/GLM-5.3",
+            "last_modified": "2026-10-14T12:22:48.000Z",
+            "likes": 2523,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7632,
+            "trending_score": 25.0
+          },
+          {
+            "created_at": "2025-05-28T09:46:42.000Z",
+            "downloads": 145648,
+            "id": "deepseek-ai/DeepSeek-R1-0528",
+            "last_modified": "2025-05-29T11:37:44.000Z",
+            "likes": 2458,
+            "live_providers": [
+              "deepinfra",
+              "featherless-ai"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.6173,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-04-22T06:04:20.000Z",
+            "downloads": 683808,
+            "id": "deepseek-ai/DeepSeek-V4-Flash",
+            "last_modified": "2026-06-22T12:12:13.000Z",
+            "likes": 2352,
+            "live_providers": [
+              "deepinfra",
+              "featherless-ai",
+              "parasail"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7092,
+            "trending_score": 9.0
+          },
+          {
+            "created_at": "2024-12-11T11:47:29.000Z",
+            "downloads": 199552,
+            "id": "microsoft/phi-4",
+            "last_modified": "2026-07-14T14:22:25.000Z",
+            "likes": 2332,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "microsoft",
+            "provider_label": "Microsoft",
+            "score": 0.6761,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2026-02-11T04:55:46.000Z",
+            "downloads": 157923,
+            "id": "zai-org/GLM-5",
+            "last_modified": "2026-08-11T07:36:34.000Z",
+            "likes": 2011,
+            "live_providers": [
+              "amazon-bedrock"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.6519,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-12-22T07:45:52.000Z",
+            "downloads": 47340,
+            "id": "zai-org/GLM-4.7",
+            "last_modified": "2026-01-29T08:05:58.000Z",
+            "likes": 1952,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.6003,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-01-30T15:08:18.000Z",
+            "downloads": 369598,
+            "id": "Qwen/Qwen3-Coder-Next",
+            "last_modified": "2026-02-03T16:16:38.000Z",
+            "likes": 1754,
+            "live_providers": [
+              "parasail"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6797,
+            "trending_score": 12.0
+          },
+          {
+            "created_at": "2025-12-01T02:34:49.000Z",
+            "downloads": 14411061,
+            "id": "deepseek-ai/DeepSeek-V3.2",
+            "last_modified": "2025-12-01T11:04:59.000Z",
+            "likes": 1525,
+            "live_providers": [
+              "deepinfra",
+              "featherless-ai"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.6549,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2026-10-23T21:35:42.000Z",
+            "downloads": 151341,
+            "id": "LiquidAI/LFM3-1.7B",
+            "last_modified": "2026-12-02T22:33:24.000Z",
+            "likes": 1425,
+            "live_providers": [
+              "liquid"
+            ],
+            "provider": "liquidai",
+            "provider_label": "LiquidAI",
+            "score": 0.7162,
+            "trending_score": 18.0
+          }
+        ],
+        "newest": [
+          {
+            "created_at": "2026-11-23T19:59:25.000Z",
+            "downloads": 35188,
+            "id": "Amazon-FMR/Ergo",
+            "last_modified": "2026-12-04T03:30:35.000Z",
+            "likes": 2831,
+            "live_providers": [
+              "amazon-bedrock",
+              "featherless-ai",
+              "reka"
+            ],
+            "provider": "amazon-fmr",
+            "provider_label": "Amazon-FMR",
+            "score": 0.8378,
+            "trending_score": 889.0
+          },
+          {
+            "created_at": "2026-10-23T21:35:42.000Z",
+            "downloads": 151341,
+            "id": "LiquidAI/LFM3-1.7B",
+            "last_modified": "2026-12-02T22:33:24.000Z",
+            "likes": 1425,
+            "live_providers": [
+              "liquid"
+            ],
+            "provider": "liquidai",
+            "provider_label": "LiquidAI",
+            "score": 0.7162,
+            "trending_score": 18.0
+          },
+          {
+            "created_at": "2026-10-12T05:35:46.000Z",
+            "downloads": 18365,
+            "id": "LiquidAI/LFM2.5-24B-A2B",
+            "last_modified": "2026-11-03T18:09:25.000Z",
+            "likes": 609,
+            "live_providers": [
+              "liquid"
+            ],
+            "provider": "liquidai",
+            "provider_label": "LiquidAI",
+            "score": 0.6037,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2026-10-07T19:52:01.000Z",
+            "downloads": 13322,
+            "id": "reflection/Beam-1.0-501B-A23B",
+            "last_modified": "2026-12-09T14:38:36.000Z",
+            "likes": 340,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "digitalocean",
+              "nebius",
+              "together"
+            ],
+            "provider": "reflection",
+            "provider_label": "reflection",
+            "score": 0.5892,
+            "trending_score": 8.0
+          },
+          {
+            "created_at": "2026-09-27T04:01:00.000Z",
+            "downloads": 46846,
+            "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+            "last_modified": "2026-11-27T12:01:17.000Z",
+            "likes": 89,
+            "live_providers": [
+              "featherless-ai"
+            ],
+            "provider": "xiaomimimo",
+            "provider_label": "XiaomiMiMo",
+            "score": 0.5041,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2026-09-21T15:39:51.000Z",
+            "downloads": 46931,
+            "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+            "last_modified": "2026-11-27T12:01:24.000Z",
+            "likes": 599,
+            "live_providers": [
+              "cohere",
+              "deepinfra",
+              "featherless-ai"
+            ],
+            "provider": "xiaomimimo",
+            "provider_label": "XiaomiMiMo",
+            "score": 0.6259,
+            "trending_score": 7.0
+          },
+          {
+            "created_at": "2026-09-21T15:39:33.000Z",
+            "downloads": 35712,
+            "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+            "last_modified": "2026-11-27T12:01:42.000Z",
+            "likes": 822,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "xiaomimimo",
+            "provider_label": "XiaomiMiMo",
+            "score": 0.6451,
+            "trending_score": 8.0
+          },
+          {
+            "created_at": "2026-08-25T06:42:50.000Z",
+            "downloads": 615856,
+            "id": "zai-org/GLM-5.3",
+            "last_modified": "2026-10-14T12:22:48.000Z",
+            "likes": 2523,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7632,
+            "trending_score": 25.0
+          },
+          {
+            "created_at": "2026-08-13T03:05:06.000Z",
+            "downloads": 39219,
+            "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+            "last_modified": "2026-08-13T16:28:28.000Z",
+            "likes": 880,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.5934,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-08-08T01:50:52.000Z",
+            "downloads": 29586,
+            "id": "Qwen/Qwen3.8-2.4T-A95B",
+            "last_modified": "2026-11-07T04:46:47.000Z",
+            "likes": 1406,
+            "live_providers": [
+              "fireworks-ai"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6167,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-08-07T16:29:09.000Z",
+            "downloads": 57002,
+            "id": "ibm-granite/granite-4.2-8b",
+            "last_modified": "2026-10-20T23:00:24.000Z",
+            "likes": 137,
+            "live_providers": [
+              "coreweave"
+            ],
+            "provider": "ibm-granite",
+            "provider_label": "IBM Granite",
+            "score": 0.5229,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2026-08-02T16:14:41.000Z",
+            "downloads": 8117,
+            "id": "inclusionAI/Ling-3.0-flash",
+            "last_modified": "2026-10-12T11:46:10.000Z",
+            "likes": 418,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "inclusionai",
+            "provider_label": "inclusionAI",
+            "score": 0.5086,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2026-08-01T06:55:21.000Z",
+            "downloads": 222815,
+            "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+            "last_modified": "2026-08-24T23:46:27.000Z",
+            "likes": 278,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "fireworks-ai"
+            ],
+            "provider": "nvidia",
+            "provider_label": "NVIDIA",
+            "score": 0.5772,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2026-07-31T07:30:24.000Z",
+            "downloads": 840438,
+            "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+            "last_modified": "2026-08-01T03:07:41.000Z",
+            "likes": 3988,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "parasail"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.714,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2026-06-16T07:39:20.000Z",
+            "downloads": 1038322,
+            "id": "zai-org/GLM-5.2",
+            "last_modified": "2026-09-01T11:36:01.000Z",
+            "likes": 5107,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7102,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-06-03T14:50:04.000Z",
+            "downloads": 456877,
+            "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+            "last_modified": "2026-08-24T23:47:18.000Z",
+            "likes": 406,
+            "live_providers": [
+              "baseten",
+              "deepinfra",
+              "fireworks-ai"
+            ],
+            "provider": "nvidia",
+            "provider_label": "NVIDIA",
+            "score": 0.6291,
+            "trending_score": 13.0
+          },
+          {
+            "created_at": "2026-04-22T06:04:45.000Z",
+            "downloads": 202202,
+            "id": "deepseek-ai/DeepSeek-V4-Pro",
+            "last_modified": "2026-06-22T12:12:50.000Z",
+            "likes": 5641,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7043,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-04-22T06:04:20.000Z",
+            "downloads": 683808,
+            "id": "deepseek-ai/DeepSeek-V4-Flash",
+            "last_modified": "2026-06-22T12:12:13.000Z",
+            "likes": 2352,
+            "live_providers": [
+              "deepinfra",
+              "featherless-ai",
+              "parasail"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7092,
+            "trending_score": 9.0
+          },
+          {
+            "created_at": "2026-03-10T18:32:42.000Z",
+            "downloads": 14601,
+            "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+            "last_modified": "2026-08-24T23:48:25.000Z",
+            "likes": 286,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "nvidia",
+            "provider_label": "NVIDIA",
+            "score": 0.4852,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2026-02-12T06:05:24.000Z",
+            "downloads": 158201,
+            "id": "MiniMaxAI/MiniMax-M2.5",
+            "last_modified": "2026-11-19T11:38:17.000Z",
+            "likes": 1394,
+            "live_providers": [
+              "digitalocean"
+            ],
+            "provider": "minimaxai",
+            "provider_label": "MiniMaxAI",
+            "score": 0.634,
+            "trending_score": 1.0
+          }
+        ],
+        "popular": [
+          {
+            "created_at": "2026-11-23T19:59:25.000Z",
+            "downloads": 35188,
+            "id": "Amazon-FMR/Ergo",
+            "last_modified": "2026-12-04T03:30:35.000Z",
+            "likes": 2831,
+            "live_providers": [
+              "amazon-bedrock",
+              "featherless-ai",
+              "reka"
+            ],
+            "provider": "amazon-fmr",
+            "provider_label": "Amazon-FMR",
+            "score": 0.8378,
+            "trending_score": 889.0
+          },
+          {
+            "created_at": "2025-08-04T22:33:29.000Z",
+            "downloads": 5625265,
+            "id": "openai/gpt-oss-20b",
+            "last_modified": "2025-08-26T17:25:47.000Z",
+            "likes": 5302,
+            "live_providers": [
+              "amazon-bedrock",
+              "coreweave",
+              "deepinfra",
+              "parasail",
+              "primeintellect"
+            ],
+            "provider": "openai",
+            "provider_label": "OpenAI",
+            "score": 0.7787,
+            "trending_score": 27.0
+          },
+          {
+            "created_at": "2024-07-18T08:56:00.000Z",
+            "downloads": 3590052,
+            "id": "meta-llama/Llama-3.1-8B-Instruct",
+            "last_modified": "2024-09-25T17:00:57.000Z",
+            "likes": 8310,
+            "live_providers": [
+              "amazon-bedrock",
+              "coreweave",
+              "deepinfra"
+            ],
+            "provider": "meta-llama",
+            "provider_label": "Meta",
+            "score": 0.7733,
+            "trending_score": 22.0
+          },
+          {
+            "created_at": "2026-08-25T06:42:50.000Z",
+            "downloads": 615856,
+            "id": "zai-org/GLM-5.3",
+            "last_modified": "2026-10-14T12:22:48.000Z",
+            "likes": 2523,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7632,
+            "trending_score": 25.0
+          },
+          {
+            "created_at": "2025-08-04T22:33:06.000Z",
+            "downloads": 1908307,
+            "id": "openai/gpt-oss-120b",
+            "last_modified": "2025-08-26T17:25:03.000Z",
+            "likes": 5478,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "cerebras",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "nebius",
+              "parasail",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "openai",
+            "provider_label": "OpenAI",
+            "score": 0.7586,
+            "trending_score": 19.0
+          },
+          {
+            "created_at": "2026-10-23T21:35:42.000Z",
+            "downloads": 151341,
+            "id": "LiquidAI/LFM3-1.7B",
+            "last_modified": "2026-12-02T22:33:24.000Z",
+            "likes": 1425,
+            "live_providers": [
+              "liquid"
+            ],
+            "provider": "liquidai",
+            "provider_label": "LiquidAI",
+            "score": 0.7162,
+            "trending_score": 18.0
+          },
+          {
+            "created_at": "2026-07-31T07:30:24.000Z",
+            "downloads": 840438,
+            "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+            "last_modified": "2026-08-01T03:07:41.000Z",
+            "likes": 3988,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "parasail"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.714,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2026-06-16T07:39:20.000Z",
+            "downloads": 1038322,
+            "id": "zai-org/GLM-5.2",
+            "last_modified": "2026-09-01T11:36:01.000Z",
+            "likes": 5107,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7102,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-04-22T06:04:20.000Z",
+            "downloads": 683808,
+            "id": "deepseek-ai/DeepSeek-V4-Flash",
+            "last_modified": "2026-06-22T12:12:13.000Z",
+            "likes": 2352,
+            "live_providers": [
+              "deepinfra",
+              "featherless-ai",
+              "parasail"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7092,
+            "trending_score": 9.0
+          },
+          {
+            "created_at": "2024-09-18T15:19:20.000Z",
+            "downloads": 619793,
+            "id": "meta-llama/Llama-3.2-3B-Instruct",
+            "last_modified": "2024-10-24T15:07:29.000Z",
+            "likes": 3181,
+            "live_providers": [
+              "parasail"
+            ],
+            "provider": "meta-llama",
+            "provider_label": "Meta",
+            "score": 0.7077,
+            "trending_score": 24.0
+          },
+          {
+            "created_at": "2026-04-22T06:04:45.000Z",
+            "downloads": 202202,
+            "id": "deepseek-ai/DeepSeek-V4-Pro",
+            "last_modified": "2026-06-22T12:12:50.000Z",
+            "likes": 5641,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7043,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-01-30T15:08:18.000Z",
+            "downloads": 369598,
+            "id": "Qwen/Qwen3-Coder-Next",
+            "last_modified": "2026-02-03T16:16:38.000Z",
+            "likes": 1754,
+            "live_providers": [
+              "parasail"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6797,
+            "trending_score": 12.0
+          },
+          {
+            "created_at": "2024-12-11T11:47:29.000Z",
+            "downloads": 199552,
+            "id": "microsoft/phi-4",
+            "last_modified": "2026-07-14T14:22:25.000Z",
+            "likes": 2332,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "microsoft",
+            "provider_label": "Microsoft",
+            "score": 0.6761,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2024-11-26T16:08:47.000Z",
+            "downloads": 312610,
+            "id": "meta-llama/Llama-3.3-70B-Instruct",
+            "last_modified": "2024-12-21T18:28:01.000Z",
+            "likes": 3192,
+            "live_providers": [
+              "amazon-bedrock",
+              "coreweave",
+              "deepinfra",
+              "parasail"
+            ],
+            "provider": "meta-llama",
+            "provider_label": "Meta",
+            "score": 0.6596,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2025-12-01T02:34:49.000Z",
+            "downloads": 14411061,
+            "id": "deepseek-ai/DeepSeek-V3.2",
+            "last_modified": "2025-12-01T11:04:59.000Z",
+            "likes": 1525,
+            "live_providers": [
+              "deepinfra",
+              "featherless-ai"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.6549,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2025-07-31T07:04:55.000Z",
+            "downloads": 1788577,
+            "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+            "last_modified": "2025-12-03T08:05:17.000Z",
+            "likes": 1363,
+            "live_providers": [
+              "amazon-bedrock"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6524,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2026-02-11T04:55:46.000Z",
+            "downloads": 157923,
+            "id": "zai-org/GLM-5",
+            "last_modified": "2026-08-11T07:36:34.000Z",
+            "likes": 2011,
+            "live_providers": [
+              "amazon-bedrock"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.6519,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-09-21T15:39:33.000Z",
+            "downloads": 35712,
+            "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+            "last_modified": "2026-11-27T12:01:42.000Z",
+            "likes": 822,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "xiaomimimo",
+            "provider_label": "XiaomiMiMo",
+            "score": 0.6451,
+            "trending_score": 8.0
+          },
+          {
+            "created_at": "2026-02-12T06:05:24.000Z",
+            "downloads": 158201,
+            "id": "MiniMaxAI/MiniMax-M2.5",
+            "last_modified": "2026-11-19T11:38:17.000Z",
+            "likes": 1394,
+            "live_providers": [
+              "digitalocean"
+            ],
+            "provider": "minimaxai",
+            "provider_label": "MiniMaxAI",
+            "score": 0.634,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-06-03T14:50:04.000Z",
+            "downloads": 456877,
+            "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+            "last_modified": "2026-08-24T23:47:18.000Z",
+            "likes": 406,
+            "live_providers": [
+              "baseten",
+              "deepinfra",
+              "fireworks-ai"
+            ],
+            "provider": "nvidia",
+            "provider_label": "NVIDIA",
+            "score": 0.6291,
+            "trending_score": 13.0
+          }
+        ],
+        "rising": [
+          {
+            "created_at": "2026-11-23T19:59:25.000Z",
+            "downloads": 35188,
+            "id": "Amazon-FMR/Ergo",
+            "last_modified": "2026-12-04T03:30:35.000Z",
+            "likes": 2831,
+            "live_providers": [
+              "amazon-bedrock",
+              "featherless-ai",
+              "reka"
+            ],
+            "provider": "amazon-fmr",
+            "provider_label": "Amazon-FMR",
+            "score": 0.8378,
+            "trending_score": 889.0
+          },
+          {
+            "created_at": "2026-08-25T06:42:50.000Z",
+            "downloads": 615856,
+            "id": "zai-org/GLM-5.3",
+            "last_modified": "2026-10-14T12:22:48.000Z",
+            "likes": 2523,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7632,
+            "trending_score": 25.0
+          },
+          {
+            "created_at": "2026-10-23T21:35:42.000Z",
+            "downloads": 151341,
+            "id": "LiquidAI/LFM3-1.7B",
+            "last_modified": "2026-12-02T22:33:24.000Z",
+            "likes": 1425,
+            "live_providers": [
+              "liquid"
+            ],
+            "provider": "liquidai",
+            "provider_label": "LiquidAI",
+            "score": 0.7162,
+            "trending_score": 18.0
+          },
+          {
+            "created_at": "2026-09-21T15:39:33.000Z",
+            "downloads": 35712,
+            "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+            "last_modified": "2026-11-27T12:01:42.000Z",
+            "likes": 822,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "xiaomimimo",
+            "provider_label": "XiaomiMiMo",
+            "score": 0.6451,
+            "trending_score": 8.0
+          },
+          {
+            "created_at": "2026-10-07T19:52:01.000Z",
+            "downloads": 13322,
+            "id": "reflection/Beam-1.0-501B-A23B",
+            "last_modified": "2026-12-09T14:38:36.000Z",
+            "likes": 340,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "digitalocean",
+              "nebius",
+              "together"
+            ],
+            "provider": "reflection",
+            "provider_label": "reflection",
+            "score": 0.5892,
+            "trending_score": 8.0
+          },
+          {
+            "created_at": "2026-09-21T15:39:51.000Z",
+            "downloads": 46931,
+            "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+            "last_modified": "2026-11-27T12:01:24.000Z",
+            "likes": 599,
+            "live_providers": [
+              "cohere",
+              "deepinfra",
+              "featherless-ai"
+            ],
+            "provider": "xiaomimimo",
+            "provider_label": "XiaomiMiMo",
+            "score": 0.6259,
+            "trending_score": 7.0
+          },
+          {
+            "created_at": "2026-10-12T05:35:46.000Z",
+            "downloads": 18365,
+            "id": "LiquidAI/LFM2.5-24B-A2B",
+            "last_modified": "2026-11-03T18:09:25.000Z",
+            "likes": 609,
+            "live_providers": [
+              "liquid"
+            ],
+            "provider": "liquidai",
+            "provider_label": "LiquidAI",
+            "score": 0.6037,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2026-09-27T04:01:00.000Z",
+            "downloads": 46846,
+            "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+            "last_modified": "2026-11-27T12:01:17.000Z",
+            "likes": 89,
+            "live_providers": [
+              "featherless-ai"
+            ],
+            "provider": "xiaomimimo",
+            "provider_label": "XiaomiMiMo",
+            "score": 0.5041,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2026-08-13T03:05:06.000Z",
+            "downloads": 39219,
+            "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+            "last_modified": "2026-08-13T16:28:28.000Z",
+            "likes": 880,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.5934,
+            "trending_score": 2.0
+          }
+        ],
+        "trending": [
+          {
+            "created_at": "2026-11-23T19:59:25.000Z",
+            "downloads": 35188,
+            "id": "Amazon-FMR/Ergo",
+            "last_modified": "2026-12-04T03:30:35.000Z",
+            "likes": 2831,
+            "live_providers": [
+              "amazon-bedrock",
+              "featherless-ai",
+              "reka"
+            ],
+            "provider": "amazon-fmr",
+            "provider_label": "Amazon-FMR",
+            "score": 0.8378,
+            "trending_score": 889.0
+          },
+          {
+            "created_at": "2025-08-04T22:33:29.000Z",
+            "downloads": 5625265,
+            "id": "openai/gpt-oss-20b",
+            "last_modified": "2025-08-26T17:25:47.000Z",
+            "likes": 5302,
+            "live_providers": [
+              "amazon-bedrock",
+              "coreweave",
+              "deepinfra",
+              "parasail",
+              "primeintellect"
+            ],
+            "provider": "openai",
+            "provider_label": "OpenAI",
+            "score": 0.7787,
+            "trending_score": 27.0
+          },
+          {
+            "created_at": "2026-08-25T06:42:50.000Z",
+            "downloads": 615856,
+            "id": "zai-org/GLM-5.3",
+            "last_modified": "2026-10-14T12:22:48.000Z",
+            "likes": 2523,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7632,
+            "trending_score": 25.0
+          },
+          {
+            "created_at": "2024-09-18T15:19:20.000Z",
+            "downloads": 619793,
+            "id": "meta-llama/Llama-3.2-3B-Instruct",
+            "last_modified": "2024-10-24T15:07:29.000Z",
+            "likes": 3181,
+            "live_providers": [
+              "parasail"
+            ],
+            "provider": "meta-llama",
+            "provider_label": "Meta",
+            "score": 0.7077,
+            "trending_score": 24.0
+          },
+          {
+            "created_at": "2024-07-18T08:56:00.000Z",
+            "downloads": 3590052,
+            "id": "meta-llama/Llama-3.1-8B-Instruct",
+            "last_modified": "2024-09-25T17:00:57.000Z",
+            "likes": 8310,
+            "live_providers": [
+              "amazon-bedrock",
+              "coreweave",
+              "deepinfra"
+            ],
+            "provider": "meta-llama",
+            "provider_label": "Meta",
+            "score": 0.7733,
+            "trending_score": 22.0
+          },
+          {
+            "created_at": "2025-08-04T22:33:06.000Z",
+            "downloads": 1908307,
+            "id": "openai/gpt-oss-120b",
+            "last_modified": "2025-08-26T17:25:03.000Z",
+            "likes": 5478,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "cerebras",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "nebius",
+              "parasail",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "openai",
+            "provider_label": "OpenAI",
+            "score": 0.7586,
+            "trending_score": 19.0
+          },
+          {
+            "created_at": "2026-10-23T21:35:42.000Z",
+            "downloads": 151341,
+            "id": "LiquidAI/LFM3-1.7B",
+            "last_modified": "2026-12-02T22:33:24.000Z",
+            "likes": 1425,
+            "live_providers": [
+              "liquid"
+            ],
+            "provider": "liquidai",
+            "provider_label": "LiquidAI",
+            "score": 0.7162,
+            "trending_score": 18.0
+          },
+          {
+            "created_at": "2026-06-03T14:50:04.000Z",
+            "downloads": 456877,
+            "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+            "last_modified": "2026-08-24T23:47:18.000Z",
+            "likes": 406,
+            "live_providers": [
+              "baseten",
+              "deepinfra",
+              "fireworks-ai"
+            ],
+            "provider": "nvidia",
+            "provider_label": "NVIDIA",
+            "score": 0.6291,
+            "trending_score": 13.0
+          },
+          {
+            "created_at": "2026-01-30T15:08:18.000Z",
+            "downloads": 369598,
+            "id": "Qwen/Qwen3-Coder-Next",
+            "last_modified": "2026-02-03T16:16:38.000Z",
+            "likes": 1754,
+            "live_providers": [
+              "parasail"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6797,
+            "trending_score": 12.0
+          },
+          {
+            "created_at": "2026-04-22T06:04:20.000Z",
+            "downloads": 683808,
+            "id": "deepseek-ai/DeepSeek-V4-Flash",
+            "last_modified": "2026-06-22T12:12:13.000Z",
+            "likes": 2352,
+            "live_providers": [
+              "deepinfra",
+              "featherless-ai",
+              "parasail"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7092,
+            "trending_score": 9.0
+          },
+          {
+            "created_at": "2026-09-21T15:39:33.000Z",
+            "downloads": 35712,
+            "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+            "last_modified": "2026-11-27T12:01:42.000Z",
+            "likes": 822,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "xiaomimimo",
+            "provider_label": "XiaomiMiMo",
+            "score": 0.6451,
+            "trending_score": 8.0
+          },
+          {
+            "created_at": "2025-04-27T03:42:45.000Z",
+            "downloads": 12681048,
+            "id": "Qwen/Qwen3-14B",
+            "last_modified": "2025-07-26T03:49:23.000Z",
+            "likes": 562,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6173,
+            "trending_score": 8.0
+          },
+          {
+            "created_at": "2026-10-07T19:52:01.000Z",
+            "downloads": 13322,
+            "id": "reflection/Beam-1.0-501B-A23B",
+            "last_modified": "2026-12-09T14:38:36.000Z",
+            "likes": 340,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "digitalocean",
+              "nebius",
+              "together"
+            ],
+            "provider": "reflection",
+            "provider_label": "reflection",
+            "score": 0.5892,
+            "trending_score": 8.0
+          },
+          {
+            "created_at": "2026-09-21T15:39:51.000Z",
+            "downloads": 46931,
+            "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+            "last_modified": "2026-11-27T12:01:24.000Z",
+            "likes": 599,
+            "live_providers": [
+              "cohere",
+              "deepinfra",
+              "featherless-ai"
+            ],
+            "provider": "xiaomimimo",
+            "provider_label": "XiaomiMiMo",
+            "score": 0.6259,
+            "trending_score": 7.0
+          },
+          {
+            "created_at": "2024-11-26T16:08:47.000Z",
+            "downloads": 312610,
+            "id": "meta-llama/Llama-3.3-70B-Instruct",
+            "last_modified": "2024-12-21T18:28:01.000Z",
+            "likes": 3192,
+            "live_providers": [
+              "amazon-bedrock",
+              "coreweave",
+              "deepinfra",
+              "parasail"
+            ],
+            "provider": "meta-llama",
+            "provider_label": "Meta",
+            "score": 0.6596,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2025-07-31T07:04:55.000Z",
+            "downloads": 1788577,
+            "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+            "last_modified": "2025-12-03T08:05:17.000Z",
+            "likes": 1363,
+            "live_providers": [
+              "amazon-bedrock"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6524,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2026-08-01T06:55:21.000Z",
+            "downloads": 222815,
+            "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+            "last_modified": "2026-08-24T23:46:27.000Z",
+            "likes": 278,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "fireworks-ai"
+            ],
+            "provider": "nvidia",
+            "provider_label": "NVIDIA",
+            "score": 0.5772,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2026-10-12T05:35:46.000Z",
+            "downloads": 18365,
+            "id": "LiquidAI/LFM2.5-24B-A2B",
+            "last_modified": "2026-11-03T18:09:25.000Z",
+            "likes": 609,
+            "live_providers": [
+              "liquid"
+            ],
+            "provider": "liquidai",
+            "provider_label": "LiquidAI",
+            "score": 0.6037,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2024-12-11T11:47:29.000Z",
+            "downloads": 199552,
+            "id": "microsoft/phi-4",
+            "last_modified": "2026-07-14T14:22:25.000Z",
+            "likes": 2332,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "microsoft",
+            "provider_label": "Microsoft",
+            "score": 0.6761,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2026-08-07T16:29:09.000Z",
+            "downloads": 57002,
+            "id": "ibm-granite/granite-4.2-8b",
+            "last_modified": "2026-10-20T23:00:24.000Z",
+            "likes": 137,
+            "live_providers": [
+              "coreweave"
+            ],
+            "provider": "ibm-granite",
+            "provider_label": "IBM Granite",
+            "score": 0.5229,
+            "trending_score": 4.0
+          }
+        ]
+      },
+      "pipeline_tag": "text-generation"
+    },
+    "image": {
+      "candidates": 232,
+      "compatible": 24,
+      "diversity": {
+        "publishers": 10,
+        "rows": 20,
+        "top_publisher_share": 0.25
+      },
+      "lists": {
+        "likes": [
+          {
+            "created_at": "2024-07-31T21:13:44.000Z",
+            "downloads": 295255,
+            "id": "black-forest-labs/FLUX.1-dev",
+            "last_modified": "2026-11-19T14:41:01.000Z",
+            "likes": 16185,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.8783,
+            "trending_score": 36.0
+          },
+          {
+            "created_at": "2023-07-25T13:25:51.000Z",
+            "downloads": 4732934,
+            "id": "stabilityai/stable-diffusion-xl-base-1.0",
+            "last_modified": "2023-10-30T16:03:47.000Z",
+            "likes": 8437,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.7492,
+            "trending_score": 13.0
+          },
+          {
+            "created_at": "2024-07-31T19:58:05.000Z",
+            "downloads": 290721,
+            "id": "black-forest-labs/FLUX.1-schnell",
+            "last_modified": "2026-11-19T14:49:47.000Z",
+            "likes": 7027,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.8308,
+            "trending_score": 35.0
+          },
+          {
+            "created_at": "2025-11-25T15:09:48.000Z",
+            "downloads": 867741,
+            "id": "Tongyi-MAI/Z-Image-Turbo",
+            "last_modified": "2026-01-30T16:58:07.000Z",
+            "likes": 5377,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tongyi-mai",
+            "provider_label": "Tongyi",
+            "score": 0.7627,
+            "trending_score": 18.0
+          },
+          {
+            "created_at": "2024-10-22T07:29:57.000Z",
+            "downloads": 43725,
+            "id": "stabilityai/stable-diffusion-3.5-large",
+            "last_modified": "2024-10-22T14:36:33.000Z",
+            "likes": 3926,
+            "live_providers": [
+              "fal-ai",
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.6446,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2025-08-02T04:58:07.000Z",
+            "downloads": 399611,
+            "id": "Qwen/Qwen-Image",
+            "last_modified": "2025-08-18T02:42:19.000Z",
+            "likes": 2690,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6617,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2026-06-18T04:50:10.000Z",
+            "downloads": 87172,
+            "id": "krea/Krea-2-Turbo",
+            "last_modified": "2026-07-24T15:50:26.000Z",
+            "likes": 2222,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "krea",
+            "provider_label": "krea",
+            "score": 0.7166,
+            "trending_score": 19.5
+          },
+          {
+            "created_at": "2024-10-29T10:27:32.000Z",
+            "downloads": 128978,
+            "id": "stabilityai/stable-diffusion-3.5-medium",
+            "last_modified": "2024-10-31T08:18:43.000Z",
+            "likes": 1373,
+            "live_providers": [
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.5826,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2026-01-23T10:02:00.000Z",
+            "downloads": 54867,
+            "id": "Tongyi-MAI/Z-Image",
+            "last_modified": "2026-01-28T14:26:13.000Z",
+            "likes": 1297,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "tongyi-mai",
+            "provider_label": "Tongyi",
+            "score": 0.6174,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2025-04-06T14:18:31.000Z",
+            "downloads": 1022,
+            "id": "HiDream-ai/HiDream-I1-Full",
+            "last_modified": "2025-07-17T06:11:32.000Z",
+            "likes": 1005,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "hidream-ai",
+            "provider_label": "HiDream-ai",
+            "score": 0.4864,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-07-07T10:39:11.000Z",
+            "downloads": 18927,
+            "id": "black-forest-labs/FLUX.1-Krea-dev",
+            "last_modified": "2026-11-19T14:40:40.000Z",
+            "likes": 979,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.619,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2025-12-30T02:29:01.000Z",
+            "downloads": 33733,
+            "id": "Qwen/Qwen-Image-2512",
+            "last_modified": "2025-12-31T09:47:56.000Z",
+            "likes": 970,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.5875,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2026-05-30T23:40:55.000Z",
+            "downloads": 75776,
+            "id": "ideogram-ai/ideogram-4-fp8",
+            "last_modified": "2026-06-03T18:34:44.000Z",
+            "likes": 882,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "ideogram-ai",
+            "provider_label": "ideogram-ai",
+            "score": 0.5754,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2024-10-22T07:32:47.000Z",
+            "downloads": 2889,
+            "id": "stabilityai/stable-diffusion-3.5-large-turbo",
+            "last_modified": "2024-10-22T14:35:36.000Z",
+            "likes": 760,
+            "live_providers": [
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.5039,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-04-07T07:26:56.000Z",
+            "downloads": 2298,
+            "id": "baidu/ERNIE-Image",
+            "last_modified": "2026-04-17T02:33:16.000Z",
+            "likes": 618,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "baidu",
+            "provider_label": "baidu",
+            "score": 0.5313,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2024-06-12T16:21:22.000Z",
+            "downloads": 15970,
+            "id": "stabilityai/stable-diffusion-3-medium-diffusers",
+            "last_modified": "2024-06-19T13:47:26.000Z",
+            "likes": 527,
+            "live_providers": [
+              "hf-inference"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.4562,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-09-08T12:44:15.000Z",
+            "downloads": 1674,
+            "id": "tencent/SRPO",
+            "last_modified": "2025-09-15T06:03:16.000Z",
+            "likes": 418,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4469,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-09-05T07:38:33.000Z",
+            "downloads": 339,
+            "id": "tencent/HunyuanImage-2.1",
+            "last_modified": "2025-10-14T06:39:11.000Z",
+            "likes": 357,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4257,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2026-04-02T10:57:06.000Z",
+            "downloads": 1945,
+            "id": "baidu/ERNIE-Image-Turbo",
+            "last_modified": "2026-04-17T02:33:45.000Z",
+            "likes": 341,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "baidu",
+            "provider_label": "baidu",
+            "score": 0.4826,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2025-10-09T11:55:45.000Z",
+            "downloads": 76,
+            "id": "briaai/FIBO",
+            "last_modified": "2026-11-15T12:57:39.000Z",
+            "likes": 335,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "briaai",
+            "provider_label": "briaai",
+            "score": 0.459,
+            "trending_score": 0.0
+          }
+        ],
+        "newest": [
+          {
+            "created_at": "2026-10-18T13:44:10.000Z",
+            "downloads": 1102,
+            "id": "briaai/Fibo-2.0-dev",
+            "last_modified": "2026-11-03T14:17:26.000Z",
+            "likes": 235,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "briaai",
+            "provider_label": "briaai",
+            "score": 0.5248,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2026-06-18T04:50:10.000Z",
+            "downloads": 87172,
+            "id": "krea/Krea-2-Turbo",
+            "last_modified": "2026-07-24T15:50:26.000Z",
+            "likes": 2222,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "krea",
+            "provider_label": "krea",
+            "score": 0.7166,
+            "trending_score": 19.5
+          },
+          {
+            "created_at": "2026-05-30T23:40:55.000Z",
+            "downloads": 75776,
+            "id": "ideogram-ai/ideogram-4-fp8",
+            "last_modified": "2026-06-03T18:34:44.000Z",
+            "likes": 882,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "ideogram-ai",
+            "provider_label": "ideogram-ai",
+            "score": 0.5754,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-04-07T07:26:56.000Z",
+            "downloads": 2298,
+            "id": "baidu/ERNIE-Image",
+            "last_modified": "2026-04-17T02:33:16.000Z",
+            "likes": 618,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "baidu",
+            "provider_label": "baidu",
+            "score": 0.5313,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-04-02T10:57:06.000Z",
+            "downloads": 1945,
+            "id": "baidu/ERNIE-Image-Turbo",
+            "last_modified": "2026-04-17T02:33:45.000Z",
+            "likes": 341,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "baidu",
+            "provider_label": "baidu",
+            "score": 0.4826,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-03-17T07:37:41.000Z",
+            "downloads": 203,
+            "id": "NucleusAI/Nucleus-Image",
+            "last_modified": "2026-04-16T01:55:09.000Z",
+            "likes": 261,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "nucleusai",
+            "provider_label": "NucleusAI",
+            "score": 0.4224,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2026-01-23T10:02:00.000Z",
+            "downloads": 54867,
+            "id": "Tongyi-MAI/Z-Image",
+            "last_modified": "2026-01-28T14:26:13.000Z",
+            "likes": 1297,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "tongyi-mai",
+            "provider_label": "Tongyi",
+            "score": 0.6174,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2025-12-30T02:29:01.000Z",
+            "downloads": 33733,
+            "id": "Qwen/Qwen-Image-2512",
+            "last_modified": "2025-12-31T09:47:56.000Z",
+            "likes": 970,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.5875,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2025-11-25T15:09:48.000Z",
+            "downloads": 867741,
+            "id": "Tongyi-MAI/Z-Image-Turbo",
+            "last_modified": "2026-01-30T16:58:07.000Z",
+            "likes": 5377,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tongyi-mai",
+            "provider_label": "Tongyi",
+            "score": 0.7627,
+            "trending_score": 18.0
+          },
+          {
+            "created_at": "2025-10-09T11:55:45.000Z",
+            "downloads": 76,
+            "id": "briaai/FIBO",
+            "last_modified": "2026-11-15T12:57:39.000Z",
+            "likes": 335,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "briaai",
+            "provider_label": "briaai",
+            "score": 0.459,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-09-08T12:44:15.000Z",
+            "downloads": 1674,
+            "id": "tencent/SRPO",
+            "last_modified": "2025-09-15T06:03:16.000Z",
+            "likes": 418,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4469,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-09-05T07:38:33.000Z",
+            "downloads": 339,
+            "id": "tencent/HunyuanImage-2.1",
+            "last_modified": "2025-10-14T06:39:11.000Z",
+            "likes": 357,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4257,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-08-02T04:58:07.000Z",
+            "downloads": 399611,
+            "id": "Qwen/Qwen-Image",
+            "last_modified": "2025-08-18T02:42:19.000Z",
+            "likes": 2690,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6617,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2025-07-07T10:39:11.000Z",
+            "downloads": 18927,
+            "id": "black-forest-labs/FLUX.1-Krea-dev",
+            "last_modified": "2026-11-19T14:40:40.000Z",
+            "likes": 979,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.619,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2025-04-06T14:18:31.000Z",
+            "downloads": 1022,
+            "id": "HiDream-ai/HiDream-I1-Full",
+            "last_modified": "2025-07-17T06:11:32.000Z",
+            "likes": 1005,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "hidream-ai",
+            "provider_label": "HiDream-ai",
+            "score": 0.4864,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-04-06T07:46:12.000Z",
+            "downloads": 201,
+            "id": "HiDream-ai/HiDream-I1-Dev",
+            "last_modified": "2025-06-16T16:17:54.000Z",
+            "likes": 174,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "hidream-ai",
+            "provider_label": "HiDream-ai",
+            "score": 0.372,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2024-11-04T07:51:41.000Z",
+            "downloads": 368,
+            "id": "Efficient-Large-Model/Sana_1600M_1024px",
+            "last_modified": "2026-07-31T14:28:54.000Z",
+            "likes": 224,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "efficient-large-model",
+            "provider_label": "Efficient-Large-Model",
+            "score": 0.4337,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2024-10-29T10:27:32.000Z",
+            "downloads": 128978,
+            "id": "stabilityai/stable-diffusion-3.5-medium",
+            "last_modified": "2024-10-31T08:18:43.000Z",
+            "likes": 1373,
+            "live_providers": [
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.5826,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2024-10-22T07:32:47.000Z",
+            "downloads": 2889,
+            "id": "stabilityai/stable-diffusion-3.5-large-turbo",
+            "last_modified": "2024-10-22T14:35:36.000Z",
+            "likes": 760,
+            "live_providers": [
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.5039,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2024-10-22T07:29:57.000Z",
+            "downloads": 43725,
+            "id": "stabilityai/stable-diffusion-3.5-large",
+            "last_modified": "2024-10-22T14:36:33.000Z",
+            "likes": 3926,
+            "live_providers": [
+              "fal-ai",
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.6446,
+            "trending_score": 5.0
+          }
+        ],
+        "popular": [
+          {
+            "created_at": "2024-07-31T21:13:44.000Z",
+            "downloads": 295255,
+            "id": "black-forest-labs/FLUX.1-dev",
+            "last_modified": "2026-11-19T14:41:01.000Z",
+            "likes": 16185,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.8783,
+            "trending_score": 36.0
+          },
+          {
+            "created_at": "2024-07-31T19:58:05.000Z",
+            "downloads": 290721,
+            "id": "black-forest-labs/FLUX.1-schnell",
+            "last_modified": "2026-11-19T14:49:47.000Z",
+            "likes": 7027,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.8308,
+            "trending_score": 35.0
+          },
+          {
+            "created_at": "2025-11-25T15:09:48.000Z",
+            "downloads": 867741,
+            "id": "Tongyi-MAI/Z-Image-Turbo",
+            "last_modified": "2026-01-30T16:58:07.000Z",
+            "likes": 5377,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tongyi-mai",
+            "provider_label": "Tongyi",
+            "score": 0.7627,
+            "trending_score": 18.0
+          },
+          {
+            "created_at": "2023-07-25T13:25:51.000Z",
+            "downloads": 4732934,
+            "id": "stabilityai/stable-diffusion-xl-base-1.0",
+            "last_modified": "2023-10-30T16:03:47.000Z",
+            "likes": 8437,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.7492,
+            "trending_score": 13.0
+          },
+          {
+            "created_at": "2026-06-18T04:50:10.000Z",
+            "downloads": 87172,
+            "id": "krea/Krea-2-Turbo",
+            "last_modified": "2026-07-24T15:50:26.000Z",
+            "likes": 2222,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "krea",
+            "provider_label": "krea",
+            "score": 0.7166,
+            "trending_score": 19.5
+          },
+          {
+            "created_at": "2025-08-02T04:58:07.000Z",
+            "downloads": 399611,
+            "id": "Qwen/Qwen-Image",
+            "last_modified": "2025-08-18T02:42:19.000Z",
+            "likes": 2690,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6617,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2024-10-22T07:29:57.000Z",
+            "downloads": 43725,
+            "id": "stabilityai/stable-diffusion-3.5-large",
+            "last_modified": "2024-10-22T14:36:33.000Z",
+            "likes": 3926,
+            "live_providers": [
+              "fal-ai",
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.6446,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2025-07-07T10:39:11.000Z",
+            "downloads": 18927,
+            "id": "black-forest-labs/FLUX.1-Krea-dev",
+            "last_modified": "2026-11-19T14:40:40.000Z",
+            "likes": 979,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.619,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2026-01-23T10:02:00.000Z",
+            "downloads": 54867,
+            "id": "Tongyi-MAI/Z-Image",
+            "last_modified": "2026-01-28T14:26:13.000Z",
+            "likes": 1297,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "tongyi-mai",
+            "provider_label": "Tongyi",
+            "score": 0.6174,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2025-12-30T02:29:01.000Z",
+            "downloads": 33733,
+            "id": "Qwen/Qwen-Image-2512",
+            "last_modified": "2025-12-31T09:47:56.000Z",
+            "likes": 970,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.5875,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2024-10-29T10:27:32.000Z",
+            "downloads": 128978,
+            "id": "stabilityai/stable-diffusion-3.5-medium",
+            "last_modified": "2024-10-31T08:18:43.000Z",
+            "likes": 1373,
+            "live_providers": [
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.5826,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2026-05-30T23:40:55.000Z",
+            "downloads": 75776,
+            "id": "ideogram-ai/ideogram-4-fp8",
+            "last_modified": "2026-06-03T18:34:44.000Z",
+            "likes": 882,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "ideogram-ai",
+            "provider_label": "ideogram-ai",
+            "score": 0.5754,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-04-07T07:26:56.000Z",
+            "downloads": 2298,
+            "id": "baidu/ERNIE-Image",
+            "last_modified": "2026-04-17T02:33:16.000Z",
+            "likes": 618,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "baidu",
+            "provider_label": "baidu",
+            "score": 0.5313,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-10-18T13:44:10.000Z",
+            "downloads": 1102,
+            "id": "briaai/Fibo-2.0-dev",
+            "last_modified": "2026-11-03T14:17:26.000Z",
+            "likes": 235,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "briaai",
+            "provider_label": "briaai",
+            "score": 0.5248,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2024-10-22T07:32:47.000Z",
+            "downloads": 2889,
+            "id": "stabilityai/stable-diffusion-3.5-large-turbo",
+            "last_modified": "2024-10-22T14:35:36.000Z",
+            "likes": 760,
+            "live_providers": [
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.5039,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-04-06T14:18:31.000Z",
+            "downloads": 1022,
+            "id": "HiDream-ai/HiDream-I1-Full",
+            "last_modified": "2025-07-17T06:11:32.000Z",
+            "likes": 1005,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "hidream-ai",
+            "provider_label": "HiDream-ai",
+            "score": 0.4864,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2026-04-02T10:57:06.000Z",
+            "downloads": 1945,
+            "id": "baidu/ERNIE-Image-Turbo",
+            "last_modified": "2026-04-17T02:33:45.000Z",
+            "likes": 341,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "baidu",
+            "provider_label": "baidu",
+            "score": 0.4826,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2025-10-09T11:55:45.000Z",
+            "downloads": 76,
+            "id": "briaai/FIBO",
+            "last_modified": "2026-11-15T12:57:39.000Z",
+            "likes": 335,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "briaai",
+            "provider_label": "briaai",
+            "score": 0.459,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2024-06-12T16:21:22.000Z",
+            "downloads": 15970,
+            "id": "stabilityai/stable-diffusion-3-medium-diffusers",
+            "last_modified": "2024-06-19T13:47:26.000Z",
+            "likes": 527,
+            "live_providers": [
+              "hf-inference"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.4562,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-09-08T12:44:15.000Z",
+            "downloads": 1674,
+            "id": "tencent/SRPO",
+            "last_modified": "2025-09-15T06:03:16.000Z",
+            "likes": 418,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4469,
+            "trending_score": 0.0
+          }
+        ],
+        "rising": [
+          {
+            "created_at": "2026-10-18T13:44:10.000Z",
+            "downloads": 1102,
+            "id": "briaai/Fibo-2.0-dev",
+            "last_modified": "2026-11-03T14:17:26.000Z",
+            "likes": 235,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "briaai",
+            "provider_label": "briaai",
+            "score": 0.5248,
+            "trending_score": 5.0
+          }
+        ],
+        "trending": [
+          {
+            "created_at": "2024-07-31T21:13:44.000Z",
+            "downloads": 295255,
+            "id": "black-forest-labs/FLUX.1-dev",
+            "last_modified": "2026-11-19T14:41:01.000Z",
+            "likes": 16185,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.8783,
+            "trending_score": 36.0
+          },
+          {
+            "created_at": "2024-07-31T19:58:05.000Z",
+            "downloads": 290721,
+            "id": "black-forest-labs/FLUX.1-schnell",
+            "last_modified": "2026-11-19T14:49:47.000Z",
+            "likes": 7027,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.8308,
+            "trending_score": 35.0
+          },
+          {
+            "created_at": "2026-06-18T04:50:10.000Z",
+            "downloads": 87172,
+            "id": "krea/Krea-2-Turbo",
+            "last_modified": "2026-07-24T15:50:26.000Z",
+            "likes": 2222,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "krea",
+            "provider_label": "krea",
+            "score": 0.7166,
+            "trending_score": 19.5
+          },
+          {
+            "created_at": "2025-11-25T15:09:48.000Z",
+            "downloads": 867741,
+            "id": "Tongyi-MAI/Z-Image-Turbo",
+            "last_modified": "2026-01-30T16:58:07.000Z",
+            "likes": 5377,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tongyi-mai",
+            "provider_label": "Tongyi",
+            "score": 0.7627,
+            "trending_score": 18.0
+          },
+          {
+            "created_at": "2023-07-25T13:25:51.000Z",
+            "downloads": 4732934,
+            "id": "stabilityai/stable-diffusion-xl-base-1.0",
+            "last_modified": "2023-10-30T16:03:47.000Z",
+            "likes": 8437,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.7492,
+            "trending_score": 13.0
+          },
+          {
+            "created_at": "2025-08-02T04:58:07.000Z",
+            "downloads": 399611,
+            "id": "Qwen/Qwen-Image",
+            "last_modified": "2025-08-18T02:42:19.000Z",
+            "likes": 2690,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6617,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2024-10-22T07:29:57.000Z",
+            "downloads": 43725,
+            "id": "stabilityai/stable-diffusion-3.5-large",
+            "last_modified": "2024-10-22T14:36:33.000Z",
+            "likes": 3926,
+            "live_providers": [
+              "fal-ai",
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.6446,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2026-01-23T10:02:00.000Z",
+            "downloads": 54867,
+            "id": "Tongyi-MAI/Z-Image",
+            "last_modified": "2026-01-28T14:26:13.000Z",
+            "likes": 1297,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "tongyi-mai",
+            "provider_label": "Tongyi",
+            "score": 0.6174,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2026-10-18T13:44:10.000Z",
+            "downloads": 1102,
+            "id": "briaai/Fibo-2.0-dev",
+            "last_modified": "2026-11-03T14:17:26.000Z",
+            "likes": 235,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "briaai",
+            "provider_label": "briaai",
+            "score": 0.5248,
+            "trending_score": 5.0
+          },
+          {
+            "created_at": "2025-12-30T02:29:01.000Z",
+            "downloads": 33733,
+            "id": "Qwen/Qwen-Image-2512",
+            "last_modified": "2025-12-31T09:47:56.000Z",
+            "likes": 970,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.5875,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2025-07-07T10:39:11.000Z",
+            "downloads": 18927,
+            "id": "black-forest-labs/FLUX.1-Krea-dev",
+            "last_modified": "2026-11-19T14:40:40.000Z",
+            "likes": 979,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "black-forest-labs",
+            "provider_label": "Black Forest Labs",
+            "score": 0.619,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2024-10-29T10:27:32.000Z",
+            "downloads": 128978,
+            "id": "stabilityai/stable-diffusion-3.5-medium",
+            "last_modified": "2024-10-31T08:18:43.000Z",
+            "likes": 1373,
+            "live_providers": [
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.5826,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2026-04-07T07:26:56.000Z",
+            "downloads": 2298,
+            "id": "baidu/ERNIE-Image",
+            "last_modified": "2026-04-17T02:33:16.000Z",
+            "likes": 618,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "baidu",
+            "provider_label": "baidu",
+            "score": 0.5313,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2024-10-22T07:32:47.000Z",
+            "downloads": 2889,
+            "id": "stabilityai/stable-diffusion-3.5-large-turbo",
+            "last_modified": "2024-10-22T14:35:36.000Z",
+            "likes": 760,
+            "live_providers": [
+              "replicate"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.5039,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-05-30T23:40:55.000Z",
+            "downloads": 75776,
+            "id": "ideogram-ai/ideogram-4-fp8",
+            "last_modified": "2026-06-03T18:34:44.000Z",
+            "likes": 882,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "ideogram-ai",
+            "provider_label": "ideogram-ai",
+            "score": 0.5754,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-04-02T10:57:06.000Z",
+            "downloads": 1945,
+            "id": "baidu/ERNIE-Image-Turbo",
+            "last_modified": "2026-04-17T02:33:45.000Z",
+            "likes": 341,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "baidu",
+            "provider_label": "baidu",
+            "score": 0.4826,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2025-04-06T14:18:31.000Z",
+            "downloads": 1022,
+            "id": "HiDream-ai/HiDream-I1-Full",
+            "last_modified": "2025-07-17T06:11:32.000Z",
+            "likes": 1005,
+            "live_providers": [
+              "wavespeed"
+            ],
+            "provider": "hidream-ai",
+            "provider_label": "HiDream-ai",
+            "score": 0.4864,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-10-09T11:55:45.000Z",
+            "downloads": 76,
+            "id": "briaai/FIBO",
+            "last_modified": "2026-11-15T12:57:39.000Z",
+            "likes": 335,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "briaai",
+            "provider_label": "briaai",
+            "score": 0.459,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2024-06-12T16:21:22.000Z",
+            "downloads": 15970,
+            "id": "stabilityai/stable-diffusion-3-medium-diffusers",
+            "last_modified": "2024-06-19T13:47:26.000Z",
+            "likes": 527,
+            "live_providers": [
+              "hf-inference"
+            ],
+            "provider": "stabilityai",
+            "provider_label": "Stability AI",
+            "score": 0.4562,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-09-08T12:44:15.000Z",
+            "downloads": 1674,
+            "id": "tencent/SRPO",
+            "last_modified": "2025-09-15T06:03:16.000Z",
+            "likes": 418,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4469,
+            "trending_score": 0.0
+          }
+        ]
+      },
+      "pipeline_tag": "text-to-image"
+    },
+    "video": {
+      "candidates": 189,
+      "compatible": 13,
+      "diversity": {
+        "publishers": 6,
+        "rows": 13,
+        "top_publisher_share": 0.385
+      },
+      "lists": {
+        "likes": [
+          {
+            "created_at": "2024-12-01T06:00:34.000Z",
+            "downloads": 46311,
+            "id": "tencent/HunyuanVideo",
+            "last_modified": "2025-03-06T15:39:29.000Z",
+            "likes": 2369,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.5995,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-02-25T07:26:34.000Z",
+            "downloads": 142373,
+            "id": "Wan-AI/Wan2.1-T2V-14B",
+            "last_modified": "2025-03-12T03:08:09.000Z",
+            "likes": 1604,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.5501,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-07-18T09:35:44.000Z",
+            "downloads": 20394,
+            "id": "Wan-AI/Wan2.2-TI2V-5B",
+            "last_modified": "2025-08-07T10:22:24.000Z",
+            "likes": 1145,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.6434,
+            "trending_score": 30.0
+          },
+          {
+            "created_at": "2024-08-17T11:42:28.000Z",
+            "downloads": 7524,
+            "id": "zai-org/CogVideoX-5b",
+            "last_modified": "2024-11-23T06:30:11.000Z",
+            "likes": 709,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.4719,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-02-25T11:13:48.000Z",
+            "downloads": 99684,
+            "id": "Wan-AI/Wan2.1-T2V-1.3B",
+            "last_modified": "2025-03-01T09:31:33.000Z",
+            "likes": 705,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.557,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2025-11-18T06:36:54.000Z",
+            "downloads": 2177,
+            "id": "tencent/HunyuanVideo-1.5",
+            "last_modified": "2025-12-25T03:58:59.000Z",
+            "likes": 672,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4846,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-07-24T15:07:15.000Z",
+            "downloads": 7756,
+            "id": "Wan-AI/Wan2.2-T2V-A14B",
+            "last_modified": "2025-08-07T09:43:34.000Z",
+            "likes": 656,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.5317,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2025-10-24T16:04:08.000Z",
+            "downloads": 7519,
+            "id": "meituan-longcat/LongCat-Video",
+            "last_modified": "2025-10-29T06:22:46.000Z",
+            "likes": 617,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "meituan-longcat",
+            "provider_label": "meituan-longcat",
+            "score": 0.5247,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-07-28T09:04:28.000Z",
+            "downloads": 207121,
+            "id": "Wan-AI/Wan2.2-T2V-A14B-Diffusers",
+            "last_modified": "2025-08-09T03:36:13.000Z",
+            "likes": 164,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.4371,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-05-14T16:55:19.000Z",
+            "downloads": 2996,
+            "id": "Lightricks/LTX-Video-0.9.7-distilled",
+            "last_modified": "2025-07-08T10:13:57.000Z",
+            "likes": 67,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.3461,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-09-29T10:45:14.000Z",
+            "downloads": 369,
+            "id": "htdong/Wan-Alpha",
+            "last_modified": "2026-11-23T12:09:41.000Z",
+            "likes": 43,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "htdong",
+            "provider_label": "htdong",
+            "score": 0.3622,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-03-16T11:14:42.000Z",
+            "downloads": 16727,
+            "id": "Lightricks/LTX-Video-0.9.5",
+            "last_modified": "2025-05-06T16:11:26.000Z",
+            "likes": 41,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.3697,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-05-13T12:02:56.000Z",
+            "downloads": 1443,
+            "id": "Lightricks/LTX-Video-0.9.7-dev",
+            "last_modified": "2025-07-08T10:13:53.000Z",
+            "likes": 29,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.2939,
+            "trending_score": 0.0
+          }
+        ],
+        "newest": [
+          {
+            "created_at": "2025-11-18T06:36:54.000Z",
+            "downloads": 2177,
+            "id": "tencent/HunyuanVideo-1.5",
+            "last_modified": "2025-12-25T03:58:59.000Z",
+            "likes": 672,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4846,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-10-24T16:04:08.000Z",
+            "downloads": 7519,
+            "id": "meituan-longcat/LongCat-Video",
+            "last_modified": "2025-10-29T06:22:46.000Z",
+            "likes": 617,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "meituan-longcat",
+            "provider_label": "meituan-longcat",
+            "score": 0.5247,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-09-29T10:45:14.000Z",
+            "downloads": 369,
+            "id": "htdong/Wan-Alpha",
+            "last_modified": "2026-11-23T12:09:41.000Z",
+            "likes": 43,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "htdong",
+            "provider_label": "htdong",
+            "score": 0.3622,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-07-28T09:04:28.000Z",
+            "downloads": 207121,
+            "id": "Wan-AI/Wan2.2-T2V-A14B-Diffusers",
+            "last_modified": "2025-08-09T03:36:13.000Z",
+            "likes": 164,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.4371,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-07-24T15:07:15.000Z",
+            "downloads": 7756,
+            "id": "Wan-AI/Wan2.2-T2V-A14B",
+            "last_modified": "2025-08-07T09:43:34.000Z",
+            "likes": 656,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.5317,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2025-07-18T09:35:44.000Z",
+            "downloads": 20394,
+            "id": "Wan-AI/Wan2.2-TI2V-5B",
+            "last_modified": "2025-08-07T10:22:24.000Z",
+            "likes": 1145,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.6434,
+            "trending_score": 30.0
+          },
+          {
+            "created_at": "2025-05-14T16:55:19.000Z",
+            "downloads": 2996,
+            "id": "Lightricks/LTX-Video-0.9.7-distilled",
+            "last_modified": "2025-07-08T10:13:57.000Z",
+            "likes": 67,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.3461,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-05-13T12:02:56.000Z",
+            "downloads": 1443,
+            "id": "Lightricks/LTX-Video-0.9.7-dev",
+            "last_modified": "2025-07-08T10:13:53.000Z",
+            "likes": 29,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.2939,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-03-16T11:14:42.000Z",
+            "downloads": 16727,
+            "id": "Lightricks/LTX-Video-0.9.5",
+            "last_modified": "2025-05-06T16:11:26.000Z",
+            "likes": 41,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.3697,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-02-25T11:13:48.000Z",
+            "downloads": 99684,
+            "id": "Wan-AI/Wan2.1-T2V-1.3B",
+            "last_modified": "2025-03-01T09:31:33.000Z",
+            "likes": 705,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.557,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2025-02-25T07:26:34.000Z",
+            "downloads": 142373,
+            "id": "Wan-AI/Wan2.1-T2V-14B",
+            "last_modified": "2025-03-12T03:08:09.000Z",
+            "likes": 1604,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.5501,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2024-12-01T06:00:34.000Z",
+            "downloads": 46311,
+            "id": "tencent/HunyuanVideo",
+            "last_modified": "2025-03-06T15:39:29.000Z",
+            "likes": 2369,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.5995,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2024-08-17T11:42:28.000Z",
+            "downloads": 7524,
+            "id": "zai-org/CogVideoX-5b",
+            "last_modified": "2024-11-23T06:30:11.000Z",
+            "likes": 709,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.4719,
+            "trending_score": 0.0
+          }
+        ],
+        "popular": [
+          {
+            "created_at": "2025-07-18T09:35:44.000Z",
+            "downloads": 20394,
+            "id": "Wan-AI/Wan2.2-TI2V-5B",
+            "last_modified": "2025-08-07T10:22:24.000Z",
+            "likes": 1145,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.6434,
+            "trending_score": 30.0
+          },
+          {
+            "created_at": "2024-12-01T06:00:34.000Z",
+            "downloads": 46311,
+            "id": "tencent/HunyuanVideo",
+            "last_modified": "2025-03-06T15:39:29.000Z",
+            "likes": 2369,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.5995,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-02-25T11:13:48.000Z",
+            "downloads": 99684,
+            "id": "Wan-AI/Wan2.1-T2V-1.3B",
+            "last_modified": "2025-03-01T09:31:33.000Z",
+            "likes": 705,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.557,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2025-02-25T07:26:34.000Z",
+            "downloads": 142373,
+            "id": "Wan-AI/Wan2.1-T2V-14B",
+            "last_modified": "2025-03-12T03:08:09.000Z",
+            "likes": 1604,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.5501,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-07-24T15:07:15.000Z",
+            "downloads": 7756,
+            "id": "Wan-AI/Wan2.2-T2V-A14B",
+            "last_modified": "2025-08-07T09:43:34.000Z",
+            "likes": 656,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.5317,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2025-10-24T16:04:08.000Z",
+            "downloads": 7519,
+            "id": "meituan-longcat/LongCat-Video",
+            "last_modified": "2025-10-29T06:22:46.000Z",
+            "likes": 617,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "meituan-longcat",
+            "provider_label": "meituan-longcat",
+            "score": 0.5247,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-11-18T06:36:54.000Z",
+            "downloads": 2177,
+            "id": "tencent/HunyuanVideo-1.5",
+            "last_modified": "2025-12-25T03:58:59.000Z",
+            "likes": 672,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4846,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2024-08-17T11:42:28.000Z",
+            "downloads": 7524,
+            "id": "zai-org/CogVideoX-5b",
+            "last_modified": "2024-11-23T06:30:11.000Z",
+            "likes": 709,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.4719,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-07-28T09:04:28.000Z",
+            "downloads": 207121,
+            "id": "Wan-AI/Wan2.2-T2V-A14B-Diffusers",
+            "last_modified": "2025-08-09T03:36:13.000Z",
+            "likes": 164,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.4371,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-03-16T11:14:42.000Z",
+            "downloads": 16727,
+            "id": "Lightricks/LTX-Video-0.9.5",
+            "last_modified": "2025-05-06T16:11:26.000Z",
+            "likes": 41,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.3697,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-09-29T10:45:14.000Z",
+            "downloads": 369,
+            "id": "htdong/Wan-Alpha",
+            "last_modified": "2026-11-23T12:09:41.000Z",
+            "likes": 43,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "htdong",
+            "provider_label": "htdong",
+            "score": 0.3622,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-05-14T16:55:19.000Z",
+            "downloads": 2996,
+            "id": "Lightricks/LTX-Video-0.9.7-distilled",
+            "last_modified": "2025-07-08T10:13:57.000Z",
+            "likes": 67,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.3461,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-05-13T12:02:56.000Z",
+            "downloads": 1443,
+            "id": "Lightricks/LTX-Video-0.9.7-dev",
+            "last_modified": "2025-07-08T10:13:53.000Z",
+            "likes": 29,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.2939,
+            "trending_score": 0.0
+          }
+        ],
+        "rising": [],
+        "trending": [
+          {
+            "created_at": "2025-07-18T09:35:44.000Z",
+            "downloads": 20394,
+            "id": "Wan-AI/Wan2.2-TI2V-5B",
+            "last_modified": "2025-08-07T10:22:24.000Z",
+            "likes": 1145,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.6434,
+            "trending_score": 30.0
+          },
+          {
+            "created_at": "2025-02-25T11:13:48.000Z",
+            "downloads": 99684,
+            "id": "Wan-AI/Wan2.1-T2V-1.3B",
+            "last_modified": "2025-03-01T09:31:33.000Z",
+            "likes": 705,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.557,
+            "trending_score": 4.0
+          },
+          {
+            "created_at": "2025-07-24T15:07:15.000Z",
+            "downloads": 7756,
+            "id": "Wan-AI/Wan2.2-T2V-A14B",
+            "last_modified": "2025-08-07T09:43:34.000Z",
+            "likes": 656,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.5317,
+            "trending_score": 3.0
+          },
+          {
+            "created_at": "2024-12-01T06:00:34.000Z",
+            "downloads": 46311,
+            "id": "tencent/HunyuanVideo",
+            "last_modified": "2025-03-06T15:39:29.000Z",
+            "likes": 2369,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.5995,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-10-24T16:04:08.000Z",
+            "downloads": 7519,
+            "id": "meituan-longcat/LongCat-Video",
+            "last_modified": "2025-10-29T06:22:46.000Z",
+            "likes": 617,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "meituan-longcat",
+            "provider_label": "meituan-longcat",
+            "score": 0.5247,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-03-16T11:14:42.000Z",
+            "downloads": 16727,
+            "id": "Lightricks/LTX-Video-0.9.5",
+            "last_modified": "2025-05-06T16:11:26.000Z",
+            "likes": 41,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.3697,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2025-02-25T07:26:34.000Z",
+            "downloads": 142373,
+            "id": "Wan-AI/Wan2.1-T2V-14B",
+            "last_modified": "2025-03-12T03:08:09.000Z",
+            "likes": 1604,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.5501,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-11-18T06:36:54.000Z",
+            "downloads": 2177,
+            "id": "tencent/HunyuanVideo-1.5",
+            "last_modified": "2025-12-25T03:58:59.000Z",
+            "likes": 672,
+            "live_providers": [
+              "fal-ai",
+              "wavespeed"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.4846,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2024-08-17T11:42:28.000Z",
+            "downloads": 7524,
+            "id": "zai-org/CogVideoX-5b",
+            "last_modified": "2024-11-23T06:30:11.000Z",
+            "likes": 709,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.4719,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-07-28T09:04:28.000Z",
+            "downloads": 207121,
+            "id": "Wan-AI/Wan2.2-T2V-A14B-Diffusers",
+            "last_modified": "2025-08-09T03:36:13.000Z",
+            "likes": 164,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "wan-ai",
+            "provider_label": "Wan-AI",
+            "score": 0.4371,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-09-29T10:45:14.000Z",
+            "downloads": 369,
+            "id": "htdong/Wan-Alpha",
+            "last_modified": "2026-11-23T12:09:41.000Z",
+            "likes": 43,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "htdong",
+            "provider_label": "htdong",
+            "score": 0.3622,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-05-14T16:55:19.000Z",
+            "downloads": 2996,
+            "id": "Lightricks/LTX-Video-0.9.7-distilled",
+            "last_modified": "2025-07-08T10:13:57.000Z",
+            "likes": 67,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.3461,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2025-05-13T12:02:56.000Z",
+            "downloads": 1443,
+            "id": "Lightricks/LTX-Video-0.9.7-dev",
+            "last_modified": "2025-07-08T10:13:53.000Z",
+            "likes": 29,
+            "live_providers": [
+              "fal-ai"
+            ],
+            "provider": "lightricks",
+            "provider_label": "Lightricks",
+            "score": 0.2939,
+            "trending_score": 0.0
+          }
+        ]
+      },
+      "pipeline_tag": "text-to-video"
+    },
+    "vision": {
+      "candidates": 48,
+      "compatible": 48,
+      "diversity": {
+        "publishers": 8,
+        "rows": 20,
+        "top_publisher_share": 0.35
+      },
+      "lists": {
+        "likes": [
+          {
+            "created_at": "2026-08-05T08:22:59.000Z",
+            "downloads": 4257099,
+            "id": "Qwen/Qwen3.8-27B",
+            "last_modified": "2026-11-07T04:42:17.000Z",
+            "likes": 21241,
+            "live_providers": [
+              "cerebras",
+              "coreweave",
+              "deepinfra",
+              "nebius",
+              "parasail",
+              "primeintellect",
+              "reka"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.9342,
+            "trending_score": 67.5
+          },
+          {
+            "created_at": "2026-06-13T06:42:57.000Z",
+            "downloads": 478776,
+            "id": "moonshotai/Kimi-K3",
+            "last_modified": "2026-12-01T13:24:46.000Z",
+            "likes": 11914,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "moonshotai",
+            "provider_label": "Moonshot AI",
+            "score": 0.8427,
+            "trending_score": 17.0
+          },
+          {
+            "created_at": "2026-12-03T02:45:46.000Z",
+            "downloads": 185717,
+            "id": "Qwen/Qwen4-35B-A3B",
+            "last_modified": "2026-12-08T06:25:25.000Z",
+            "likes": 7383,
+            "live_providers": [
+              "featherless-ai",
+              "primeintellect"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.9073,
+            "trending_score": 6147.0
+          },
+          {
+            "created_at": "2026-08-24T08:24:59.000Z",
+            "downloads": 600706,
+            "id": "Qwen/Qwen3.8-Flash-Next",
+            "last_modified": "2026-11-07T04:42:40.000Z",
+            "likes": 7212,
+            "live_providers": [
+              "featherless-ai"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.8442,
+            "trending_score": 43.5
+          },
+          {
+            "created_at": "2026-10-17T02:40:38.000Z",
+            "downloads": 523386,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+            "last_modified": "2026-11-10T02:22:56.000Z",
+            "likes": 5611,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.8397,
+            "trending_score": 58.5
+          },
+          {
+            "created_at": "2026-09-10T02:17:58.000Z",
+            "downloads": 517720,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "last_modified": "2026-10-16T09:27:28.000Z",
+            "likes": 4966,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7966,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-03-11T18:22:36.000Z",
+            "downloads": 5215186,
+            "id": "google/gemma-4-31B-it",
+            "last_modified": "2026-07-20T16:42:18.000Z",
+            "likes": 4451,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "parasail",
+              "primeintellect"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.7767,
+            "trending_score": 12.0
+          },
+          {
+            "created_at": "2026-11-17T00:26:57.000Z",
+            "downloads": 399778,
+            "id": "thinkingmachines/Inkling-2-Mini",
+            "last_modified": "2026-11-30T22:50:10.000Z",
+            "likes": 4121,
+            "live_providers": [
+              "deepinfra",
+              "primeintellect"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.8807,
+            "trending_score": 366.0
+          },
+          {
+            "created_at": "2026-08-25T06:43:14.000Z",
+            "downloads": 5443556,
+            "id": "zai-org/GLM-5.3-Flash",
+            "last_modified": "2026-10-15T06:32:52.000Z",
+            "likes": 3247,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7948,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-04-15T05:59:19.000Z",
+            "downloads": 3118401,
+            "id": "Qwen/Qwen3.6-35B-A3B",
+            "last_modified": "2026-11-07T04:41:52.000Z",
+            "likes": 3232,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "primeintellect"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.7569,
+            "trending_score": 7.5
+          },
+          {
+            "created_at": "2026-01-01T06:06:03.000Z",
+            "downloads": 269431,
+            "id": "moonshotai/Kimi-K2.5",
+            "last_modified": "2026-11-20T02:36:04.000Z",
+            "likes": 2571,
+            "live_providers": [
+              "amazon-bedrock"
+            ],
+            "provider": "moonshotai",
+            "provider_label": "Moonshot AI",
+            "score": 0.6488,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2026-02-27T12:58:26.000Z",
+            "downloads": 4782413,
+            "id": "Qwen/Qwen3.5-9B",
+            "last_modified": "2026-03-02T00:51:43.000Z",
+            "likes": 2445,
+            "live_providers": [
+              "deepinfra",
+              "parasail",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.7667,
+            "trending_score": 42.0
+          },
+          {
+            "created_at": "2026-04-21T07:50:43.000Z",
+            "downloads": 1778036,
+            "id": "Qwen/Qwen3.6-27B",
+            "last_modified": "2026-11-20T06:46:39.000Z",
+            "likes": 2343,
+            "live_providers": [
+              "deepinfra",
+              "reka"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6754,
+            "trending_score": 0.5
+          },
+          {
+            "created_at": "2026-08-09T17:51:35.000Z",
+            "downloads": 153163,
+            "id": "meta-models/Muse-Glimmer-30B",
+            "last_modified": "2026-11-18T23:58:48.000Z",
+            "likes": 2148,
+            "live_providers": [
+              "deepinfra",
+              "together"
+            ],
+            "provider": "meta-models",
+            "provider_label": "meta-models",
+            "score": 0.7174,
+            "trending_score": 10.0
+          },
+          {
+            "created_at": "2025-03-01T19:10:19.000Z",
+            "downloads": 181930,
+            "id": "google/gemma-3-27b-it",
+            "last_modified": "2025-03-21T20:29:02.000Z",
+            "likes": 2084,
+            "live_providers": [
+              "deepinfra",
+              "nebius",
+              "parasail"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.5918,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-11-02T04:13:51.000Z",
+            "downloads": 147459,
+            "id": "moonshotai/Kimi-K3.1-Pro",
+            "last_modified": "2026-11-25T03:03:38.000Z",
+            "likes": 1981,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "moonshotai",
+            "provider_label": "Moonshot AI",
+            "score": 0.7614,
+            "trending_score": 42.0
+          },
+          {
+            "created_at": "2026-07-14T13:23:14.000Z",
+            "downloads": 173766,
+            "id": "thinkingmachines/Inkling",
+            "last_modified": "2026-07-23T17:27:17.000Z",
+            "likes": 1885,
+            "live_providers": [
+              "together"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.6886,
+            "trending_score": 9.0
+          },
+          {
+            "created_at": "2026-03-11T21:25:57.000Z",
+            "downloads": 3613491,
+            "id": "google/gemma-4-26B-A4B-it",
+            "last_modified": "2026-07-20T16:42:12.000Z",
+            "likes": 1879,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "parasail",
+              "primeintellect"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.7491,
+            "trending_score": 24.5
+          },
+          {
+            "created_at": "2025-02-20T21:20:07.000Z",
+            "downloads": 946762,
+            "id": "google/gemma-3-4b-it",
+            "last_modified": "2025-03-21T20:20:53.000Z",
+            "likes": 1743,
+            "live_providers": [
+              "deepinfra",
+              "parasail"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.657,
+            "trending_score": 10.0
+          },
+          {
+            "created_at": "2026-09-30T18:35:13.000Z",
+            "downloads": 93529,
+            "id": "mistralai/Mistral-Large-4-1T-A52B",
+            "last_modified": "2026-11-24T08:49:52.000Z",
+            "likes": 1680,
+            "live_providers": [
+              "mistral"
+            ],
+            "provider": "mistralai",
+            "provider_label": "Mistral AI",
+            "score": 0.6843,
+            "trending_score": 6.0
+          }
+        ],
+        "newest": [
+          {
+            "created_at": "2026-12-03T02:45:46.000Z",
+            "downloads": 185717,
+            "id": "Qwen/Qwen4-35B-A3B",
+            "last_modified": "2026-12-08T06:25:25.000Z",
+            "likes": 7383,
+            "live_providers": [
+              "featherless-ai",
+              "primeintellect"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.9073,
+            "trending_score": 6147.0
+          },
+          {
+            "created_at": "2026-11-19T04:31:06.000Z",
+            "downloads": 7767,
+            "id": "inclusionAI/LingSante-3.1-air-VL",
+            "last_modified": "2026-11-22T17:03:07.000Z",
+            "likes": 138,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "inclusionai",
+            "provider_label": "inclusionAI",
+            "score": 0.5555,
+            "trending_score": 17.0
+          },
+          {
+            "created_at": "2026-11-18T05:31:35.000Z",
+            "downloads": 6027,
+            "id": "RadixArk/DaisyRose-27B",
+            "last_modified": "2026-11-19T21:10:17.000Z",
+            "likes": 288,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "radixark",
+            "provider_label": "RadixArk",
+            "score": 0.5845,
+            "trending_score": 13.0
+          },
+          {
+            "created_at": "2026-11-17T03:44:46.000Z",
+            "downloads": 24872,
+            "id": "tencent/Hy4-flash",
+            "last_modified": "2026-11-26T07:45:12.000Z",
+            "likes": 597,
+            "live_providers": [
+              "deepinfra",
+              "fireworks-ai"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.6338,
+            "trending_score": 11.0
+          },
+          {
+            "created_at": "2026-11-17T00:26:57.000Z",
+            "downloads": 399778,
+            "id": "thinkingmachines/Inkling-2-Mini",
+            "last_modified": "2026-11-30T22:50:10.000Z",
+            "likes": 4121,
+            "live_providers": [
+              "deepinfra",
+              "primeintellect"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.8807,
+            "trending_score": 366.0
+          },
+          {
+            "created_at": "2026-11-04T19:51:05.000Z",
+            "downloads": 217692,
+            "id": "thinkingmachines/Inkling-2-Small",
+            "last_modified": "2026-11-20T14:09:59.000Z",
+            "likes": 697,
+            "live_providers": [
+              "deepinfra",
+              "fireworks-ai",
+              "nebius",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.6906,
+            "trending_score": 26.5
+          },
+          {
+            "created_at": "2026-11-02T04:13:51.000Z",
+            "downloads": 147459,
+            "id": "moonshotai/Kimi-K3.1-Pro",
+            "last_modified": "2026-11-25T03:03:38.000Z",
+            "likes": 1981,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "moonshotai",
+            "provider_label": "Moonshot AI",
+            "score": 0.7614,
+            "trending_score": 42.0
+          },
+          {
+            "created_at": "2026-10-29T08:29:16.000Z",
+            "downloads": 9740,
+            "id": "tencent/Hy4",
+            "last_modified": "2026-11-26T07:14:39.000Z",
+            "likes": 185,
+            "live_providers": [
+              "deepinfra",
+              "together"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.5815,
+            "trending_score": 21.0
+          },
+          {
+            "created_at": "2026-10-17T06:37:50.000Z",
+            "downloads": 134546,
+            "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+            "last_modified": "2026-11-05T00:55:30.000Z",
+            "likes": 580,
+            "live_providers": [
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "minimaxai",
+            "provider_label": "MiniMaxAI",
+            "score": 0.6519,
+            "trending_score": 14.0
+          },
+          {
+            "created_at": "2026-10-17T02:40:38.000Z",
+            "downloads": 523386,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+            "last_modified": "2026-11-10T02:22:56.000Z",
+            "likes": 5611,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.8397,
+            "trending_score": 58.5
+          },
+          {
+            "created_at": "2026-10-12T15:32:06.000Z",
+            "downloads": 94630,
+            "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+            "last_modified": "2026-10-22T17:24:14.000Z",
+            "likes": 146,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "deepinfra",
+              "nebius",
+              "together"
+            ],
+            "provider": "nvidia",
+            "provider_label": "NVIDIA",
+            "score": 0.4993,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-09-30T18:35:13.000Z",
+            "downloads": 93529,
+            "id": "mistralai/Mistral-Large-4-1T-A52B",
+            "last_modified": "2026-11-24T08:49:52.000Z",
+            "likes": 1680,
+            "live_providers": [
+              "mistral"
+            ],
+            "provider": "mistralai",
+            "provider_label": "Mistral AI",
+            "score": 0.6843,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2026-09-15T19:23:19.000Z",
+            "downloads": 10202,
+            "id": "meta-models/Muse-Spark-Open-816B-A42B",
+            "last_modified": "2026-11-18T23:58:46.000Z",
+            "likes": 761,
+            "live_providers": [
+              "baseten",
+              "fireworks-ai",
+              "nebius",
+              "together"
+            ],
+            "provider": "meta-models",
+            "provider_label": "meta-models",
+            "score": 0.6234,
+            "trending_score": 7.0
+          },
+          {
+            "created_at": "2026-09-10T02:17:58.000Z",
+            "downloads": 517720,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "last_modified": "2026-10-16T09:27:28.000Z",
+            "likes": 4966,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7966,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-09-04T15:24:37.000Z",
+            "downloads": 9552,
+            "id": "inclusionAI/Ling-3.0-flash-VL",
+            "last_modified": "2026-12-07T14:49:59.000Z",
+            "likes": 133,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "inclusionai",
+            "provider_label": "inclusionAI",
+            "score": 0.4569,
+            "trending_score": 0.0
+          },
+          {
+            "created_at": "2026-08-31T06:16:18.000Z",
+            "downloads": 23912,
+            "id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+            "last_modified": "2026-09-01T09:22:10.000Z",
+            "likes": 903,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.5932,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-08-25T06:43:14.000Z",
+            "downloads": 5443556,
+            "id": "zai-org/GLM-5.3-Flash",
+            "last_modified": "2026-10-15T06:32:52.000Z",
+            "likes": 3247,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7948,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-08-24T08:24:59.000Z",
+            "downloads": 600706,
+            "id": "Qwen/Qwen3.8-Flash-Next",
+            "last_modified": "2026-11-07T04:42:40.000Z",
+            "likes": 7212,
+            "live_providers": [
+              "featherless-ai"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.8442,
+            "trending_score": 43.5
+          },
+          {
+            "created_at": "2026-08-09T17:51:35.000Z",
+            "downloads": 153163,
+            "id": "meta-models/Muse-Glimmer-30B",
+            "last_modified": "2026-11-18T23:58:48.000Z",
+            "likes": 2148,
+            "live_providers": [
+              "deepinfra",
+              "together"
+            ],
+            "provider": "meta-models",
+            "provider_label": "meta-models",
+            "score": 0.7174,
+            "trending_score": 10.0
+          },
+          {
+            "created_at": "2026-08-05T08:22:59.000Z",
+            "downloads": 4257099,
+            "id": "Qwen/Qwen3.8-27B",
+            "last_modified": "2026-11-07T04:42:17.000Z",
+            "likes": 21241,
+            "live_providers": [
+              "cerebras",
+              "coreweave",
+              "deepinfra",
+              "nebius",
+              "parasail",
+              "primeintellect",
+              "reka"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.9342,
+            "trending_score": 67.5
+          }
+        ],
+        "popular": [
+          {
+            "created_at": "2026-08-05T08:22:59.000Z",
+            "downloads": 4257099,
+            "id": "Qwen/Qwen3.8-27B",
+            "last_modified": "2026-11-07T04:42:17.000Z",
+            "likes": 21241,
+            "live_providers": [
+              "cerebras",
+              "coreweave",
+              "deepinfra",
+              "nebius",
+              "parasail",
+              "primeintellect",
+              "reka"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.9342,
+            "trending_score": 67.5
+          },
+          {
+            "created_at": "2026-12-03T02:45:46.000Z",
+            "downloads": 185717,
+            "id": "Qwen/Qwen4-35B-A3B",
+            "last_modified": "2026-12-08T06:25:25.000Z",
+            "likes": 7383,
+            "live_providers": [
+              "featherless-ai",
+              "primeintellect"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.9073,
+            "trending_score": 6147.0
+          },
+          {
+            "created_at": "2026-11-17T00:26:57.000Z",
+            "downloads": 399778,
+            "id": "thinkingmachines/Inkling-2-Mini",
+            "last_modified": "2026-11-30T22:50:10.000Z",
+            "likes": 4121,
+            "live_providers": [
+              "deepinfra",
+              "primeintellect"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.8807,
+            "trending_score": 366.0
+          },
+          {
+            "created_at": "2026-08-24T08:24:59.000Z",
+            "downloads": 600706,
+            "id": "Qwen/Qwen3.8-Flash-Next",
+            "last_modified": "2026-11-07T04:42:40.000Z",
+            "likes": 7212,
+            "live_providers": [
+              "featherless-ai"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.8442,
+            "trending_score": 43.5
+          },
+          {
+            "created_at": "2026-06-13T06:42:57.000Z",
+            "downloads": 478776,
+            "id": "moonshotai/Kimi-K3",
+            "last_modified": "2026-12-01T13:24:46.000Z",
+            "likes": 11914,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "moonshotai",
+            "provider_label": "Moonshot AI",
+            "score": 0.8427,
+            "trending_score": 17.0
+          },
+          {
+            "created_at": "2026-10-17T02:40:38.000Z",
+            "downloads": 523386,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+            "last_modified": "2026-11-10T02:22:56.000Z",
+            "likes": 5611,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.8397,
+            "trending_score": 58.5
+          },
+          {
+            "created_at": "2026-09-10T02:17:58.000Z",
+            "downloads": 517720,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "last_modified": "2026-10-16T09:27:28.000Z",
+            "likes": 4966,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7966,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-08-25T06:43:14.000Z",
+            "downloads": 5443556,
+            "id": "zai-org/GLM-5.3-Flash",
+            "last_modified": "2026-10-15T06:32:52.000Z",
+            "likes": 3247,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7948,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-03-11T18:22:36.000Z",
+            "downloads": 5215186,
+            "id": "google/gemma-4-31B-it",
+            "last_modified": "2026-07-20T16:42:18.000Z",
+            "likes": 4451,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "parasail",
+              "primeintellect"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.7767,
+            "trending_score": 12.0
+          },
+          {
+            "created_at": "2026-02-27T12:58:26.000Z",
+            "downloads": 4782413,
+            "id": "Qwen/Qwen3.5-9B",
+            "last_modified": "2026-03-02T00:51:43.000Z",
+            "likes": 2445,
+            "live_providers": [
+              "deepinfra",
+              "parasail",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.7667,
+            "trending_score": 42.0
+          },
+          {
+            "created_at": "2026-11-02T04:13:51.000Z",
+            "downloads": 147459,
+            "id": "moonshotai/Kimi-K3.1-Pro",
+            "last_modified": "2026-11-25T03:03:38.000Z",
+            "likes": 1981,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "moonshotai",
+            "provider_label": "Moonshot AI",
+            "score": 0.7614,
+            "trending_score": 42.0
+          },
+          {
+            "created_at": "2026-04-15T05:59:19.000Z",
+            "downloads": 3118401,
+            "id": "Qwen/Qwen3.6-35B-A3B",
+            "last_modified": "2026-11-07T04:41:52.000Z",
+            "likes": 3232,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "primeintellect"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.7569,
+            "trending_score": 7.5
+          },
+          {
+            "created_at": "2026-03-11T21:25:57.000Z",
+            "downloads": 3613491,
+            "id": "google/gemma-4-26B-A4B-it",
+            "last_modified": "2026-07-20T16:42:12.000Z",
+            "likes": 1879,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "parasail",
+              "primeintellect"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.7491,
+            "trending_score": 24.5
+          },
+          {
+            "created_at": "2026-08-09T17:51:35.000Z",
+            "downloads": 153163,
+            "id": "meta-models/Muse-Glimmer-30B",
+            "last_modified": "2026-11-18T23:58:48.000Z",
+            "likes": 2148,
+            "live_providers": [
+              "deepinfra",
+              "together"
+            ],
+            "provider": "meta-models",
+            "provider_label": "meta-models",
+            "score": 0.7174,
+            "trending_score": 10.0
+          },
+          {
+            "created_at": "2026-02-24T09:39:25.000Z",
+            "downloads": 789520,
+            "id": "Qwen/Qwen3.5-35B-A3B",
+            "last_modified": "2026-11-20T06:46:32.000Z",
+            "likes": 1564,
+            "live_providers": [
+              "deepinfra",
+              "parasail"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.7119,
+            "trending_score": 9.0
+          },
+          {
+            "created_at": "2026-11-04T19:51:05.000Z",
+            "downloads": 217692,
+            "id": "thinkingmachines/Inkling-2-Small",
+            "last_modified": "2026-11-20T14:09:59.000Z",
+            "likes": 697,
+            "live_providers": [
+              "deepinfra",
+              "fireworks-ai",
+              "nebius",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.6906,
+            "trending_score": 26.5
+          },
+          {
+            "created_at": "2026-07-14T13:23:14.000Z",
+            "downloads": 173766,
+            "id": "thinkingmachines/Inkling",
+            "last_modified": "2026-07-23T17:27:17.000Z",
+            "likes": 1885,
+            "live_providers": [
+              "together"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.6886,
+            "trending_score": 9.0
+          },
+          {
+            "created_at": "2026-09-30T18:35:13.000Z",
+            "downloads": 93529,
+            "id": "mistralai/Mistral-Large-4-1T-A52B",
+            "last_modified": "2026-11-24T08:49:52.000Z",
+            "likes": 1680,
+            "live_providers": [
+              "mistral"
+            ],
+            "provider": "mistralai",
+            "provider_label": "Mistral AI",
+            "score": 0.6843,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2026-04-21T07:50:43.000Z",
+            "downloads": 1778036,
+            "id": "Qwen/Qwen3.6-27B",
+            "last_modified": "2026-11-20T06:46:39.000Z",
+            "likes": 2343,
+            "live_providers": [
+              "deepinfra",
+              "reka"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.6754,
+            "trending_score": 0.5
+          },
+          {
+            "created_at": "2025-02-20T21:20:07.000Z",
+            "downloads": 946762,
+            "id": "google/gemma-3-4b-it",
+            "last_modified": "2025-03-21T20:20:53.000Z",
+            "likes": 1743,
+            "live_providers": [
+              "deepinfra",
+              "parasail"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.657,
+            "trending_score": 10.0
+          }
+        ],
+        "rising": [
+          {
+            "created_at": "2026-12-03T02:45:46.000Z",
+            "downloads": 185717,
+            "id": "Qwen/Qwen4-35B-A3B",
+            "last_modified": "2026-12-08T06:25:25.000Z",
+            "likes": 7383,
+            "live_providers": [
+              "featherless-ai",
+              "primeintellect"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.9073,
+            "trending_score": 6147.0
+          },
+          {
+            "created_at": "2026-11-17T00:26:57.000Z",
+            "downloads": 399778,
+            "id": "thinkingmachines/Inkling-2-Mini",
+            "last_modified": "2026-11-30T22:50:10.000Z",
+            "likes": 4121,
+            "live_providers": [
+              "deepinfra",
+              "primeintellect"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.8807,
+            "trending_score": 366.0
+          },
+          {
+            "created_at": "2026-10-17T02:40:38.000Z",
+            "downloads": 523386,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+            "last_modified": "2026-11-10T02:22:56.000Z",
+            "likes": 5611,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.8397,
+            "trending_score": 58.5
+          },
+          {
+            "created_at": "2026-08-24T08:24:59.000Z",
+            "downloads": 600706,
+            "id": "Qwen/Qwen3.8-Flash-Next",
+            "last_modified": "2026-11-07T04:42:40.000Z",
+            "likes": 7212,
+            "live_providers": [
+              "featherless-ai"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.8442,
+            "trending_score": 43.5
+          },
+          {
+            "created_at": "2026-11-02T04:13:51.000Z",
+            "downloads": 147459,
+            "id": "moonshotai/Kimi-K3.1-Pro",
+            "last_modified": "2026-11-25T03:03:38.000Z",
+            "likes": 1981,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "moonshotai",
+            "provider_label": "Moonshot AI",
+            "score": 0.7614,
+            "trending_score": 42.0
+          },
+          {
+            "created_at": "2026-11-04T19:51:05.000Z",
+            "downloads": 217692,
+            "id": "thinkingmachines/Inkling-2-Small",
+            "last_modified": "2026-11-20T14:09:59.000Z",
+            "likes": 697,
+            "live_providers": [
+              "deepinfra",
+              "fireworks-ai",
+              "nebius",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.6906,
+            "trending_score": 26.5
+          },
+          {
+            "created_at": "2026-09-10T02:17:58.000Z",
+            "downloads": 517720,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "last_modified": "2026-10-16T09:27:28.000Z",
+            "likes": 4966,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7966,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-08-25T06:43:14.000Z",
+            "downloads": 5443556,
+            "id": "zai-org/GLM-5.3-Flash",
+            "last_modified": "2026-10-15T06:32:52.000Z",
+            "likes": 3247,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7948,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-10-29T08:29:16.000Z",
+            "downloads": 9740,
+            "id": "tencent/Hy4",
+            "last_modified": "2026-11-26T07:14:39.000Z",
+            "likes": 185,
+            "live_providers": [
+              "deepinfra",
+              "together"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.5815,
+            "trending_score": 21.0
+          },
+          {
+            "created_at": "2026-11-19T04:31:06.000Z",
+            "downloads": 7767,
+            "id": "inclusionAI/LingSante-3.1-air-VL",
+            "last_modified": "2026-11-22T17:03:07.000Z",
+            "likes": 138,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "inclusionai",
+            "provider_label": "inclusionAI",
+            "score": 0.5555,
+            "trending_score": 17.0
+          },
+          {
+            "created_at": "2026-10-17T06:37:50.000Z",
+            "downloads": 134546,
+            "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+            "last_modified": "2026-11-05T00:55:30.000Z",
+            "likes": 580,
+            "live_providers": [
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "minimaxai",
+            "provider_label": "MiniMaxAI",
+            "score": 0.6519,
+            "trending_score": 14.0
+          },
+          {
+            "created_at": "2026-11-18T05:31:35.000Z",
+            "downloads": 6027,
+            "id": "RadixArk/DaisyRose-27B",
+            "last_modified": "2026-11-19T21:10:17.000Z",
+            "likes": 288,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "radixark",
+            "provider_label": "RadixArk",
+            "score": 0.5845,
+            "trending_score": 13.0
+          },
+          {
+            "created_at": "2026-11-17T03:44:46.000Z",
+            "downloads": 24872,
+            "id": "tencent/Hy4-flash",
+            "last_modified": "2026-11-26T07:45:12.000Z",
+            "likes": 597,
+            "live_providers": [
+              "deepinfra",
+              "fireworks-ai"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.6338,
+            "trending_score": 11.0
+          },
+          {
+            "created_at": "2026-09-15T19:23:19.000Z",
+            "downloads": 10202,
+            "id": "meta-models/Muse-Spark-Open-816B-A42B",
+            "last_modified": "2026-11-18T23:58:46.000Z",
+            "likes": 761,
+            "live_providers": [
+              "baseten",
+              "fireworks-ai",
+              "nebius",
+              "together"
+            ],
+            "provider": "meta-models",
+            "provider_label": "meta-models",
+            "score": 0.6234,
+            "trending_score": 7.0
+          },
+          {
+            "created_at": "2026-09-30T18:35:13.000Z",
+            "downloads": 93529,
+            "id": "mistralai/Mistral-Large-4-1T-A52B",
+            "last_modified": "2026-11-24T08:49:52.000Z",
+            "likes": 1680,
+            "live_providers": [
+              "mistral"
+            ],
+            "provider": "mistralai",
+            "provider_label": "Mistral AI",
+            "score": 0.6843,
+            "trending_score": 6.0
+          },
+          {
+            "created_at": "2026-08-31T06:16:18.000Z",
+            "downloads": 23912,
+            "id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+            "last_modified": "2026-09-01T09:22:10.000Z",
+            "likes": 903,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.5932,
+            "trending_score": 2.0
+          },
+          {
+            "created_at": "2026-10-12T15:32:06.000Z",
+            "downloads": 94630,
+            "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+            "last_modified": "2026-10-22T17:24:14.000Z",
+            "likes": 146,
+            "live_providers": [
+              "baseten",
+              "coreweave",
+              "deepinfra",
+              "nebius",
+              "together"
+            ],
+            "provider": "nvidia",
+            "provider_label": "NVIDIA",
+            "score": 0.4993,
+            "trending_score": 1.0
+          },
+          {
+            "created_at": "2026-09-04T15:24:37.000Z",
+            "downloads": 9552,
+            "id": "inclusionAI/Ling-3.0-flash-VL",
+            "last_modified": "2026-12-07T14:49:59.000Z",
+            "likes": 133,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "inclusionai",
+            "provider_label": "inclusionAI",
+            "score": 0.4569,
+            "trending_score": 0.0
+          }
+        ],
+        "trending": [
+          {
+            "created_at": "2026-12-03T02:45:46.000Z",
+            "downloads": 185717,
+            "id": "Qwen/Qwen4-35B-A3B",
+            "last_modified": "2026-12-08T06:25:25.000Z",
+            "likes": 7383,
+            "live_providers": [
+              "featherless-ai",
+              "primeintellect"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.9073,
+            "trending_score": 6147.0
+          },
+          {
+            "created_at": "2026-11-17T00:26:57.000Z",
+            "downloads": 399778,
+            "id": "thinkingmachines/Inkling-2-Mini",
+            "last_modified": "2026-11-30T22:50:10.000Z",
+            "likes": 4121,
+            "live_providers": [
+              "deepinfra",
+              "primeintellect"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.8807,
+            "trending_score": 366.0
+          },
+          {
+            "created_at": "2026-08-05T08:22:59.000Z",
+            "downloads": 4257099,
+            "id": "Qwen/Qwen3.8-27B",
+            "last_modified": "2026-11-07T04:42:17.000Z",
+            "likes": 21241,
+            "live_providers": [
+              "cerebras",
+              "coreweave",
+              "deepinfra",
+              "nebius",
+              "parasail",
+              "primeintellect",
+              "reka"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.9342,
+            "trending_score": 67.5
+          },
+          {
+            "created_at": "2026-10-17T02:40:38.000Z",
+            "downloads": 523386,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+            "last_modified": "2026-11-10T02:22:56.000Z",
+            "likes": 5611,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "mistral",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.8397,
+            "trending_score": 58.5
+          },
+          {
+            "created_at": "2026-08-24T08:24:59.000Z",
+            "downloads": 600706,
+            "id": "Qwen/Qwen3.8-Flash-Next",
+            "last_modified": "2026-11-07T04:42:40.000Z",
+            "likes": 7212,
+            "live_providers": [
+              "featherless-ai"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.8442,
+            "trending_score": 43.5
+          },
+          {
+            "created_at": "2026-02-27T12:58:26.000Z",
+            "downloads": 4782413,
+            "id": "Qwen/Qwen3.5-9B",
+            "last_modified": "2026-03-02T00:51:43.000Z",
+            "likes": 2445,
+            "live_providers": [
+              "deepinfra",
+              "parasail",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "qwen",
+            "provider_label": "Qwen",
+            "score": 0.7667,
+            "trending_score": 42.0
+          },
+          {
+            "created_at": "2026-11-02T04:13:51.000Z",
+            "downloads": 147459,
+            "id": "moonshotai/Kimi-K3.1-Pro",
+            "last_modified": "2026-11-25T03:03:38.000Z",
+            "likes": 1981,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "moonshotai",
+            "provider_label": "Moonshot AI",
+            "score": 0.7614,
+            "trending_score": 42.0
+          },
+          {
+            "created_at": "2026-11-04T19:51:05.000Z",
+            "downloads": 217692,
+            "id": "thinkingmachines/Inkling-2-Small",
+            "last_modified": "2026-11-20T14:09:59.000Z",
+            "likes": 697,
+            "live_providers": [
+              "deepinfra",
+              "fireworks-ai",
+              "nebius",
+              "primeintellect",
+              "together"
+            ],
+            "provider": "thinkingmachines",
+            "provider_label": "thinkingmachines",
+            "score": 0.6906,
+            "trending_score": 26.5
+          },
+          {
+            "created_at": "2026-03-11T21:25:57.000Z",
+            "downloads": 3613491,
+            "id": "google/gemma-4-26B-A4B-it",
+            "last_modified": "2026-07-20T16:42:12.000Z",
+            "likes": 1879,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "parasail",
+              "primeintellect"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.7491,
+            "trending_score": 24.5
+          },
+          {
+            "created_at": "2026-09-10T02:17:58.000Z",
+            "downloads": 517720,
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "last_modified": "2026-10-16T09:27:28.000Z",
+            "likes": 4966,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "featherless-ai",
+              "fireworks-ai",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "deepseek-ai",
+            "provider_label": "DeepSeek",
+            "score": 0.7966,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-08-25T06:43:14.000Z",
+            "downloads": 5443556,
+            "id": "zai-org/GLM-5.3-Flash",
+            "last_modified": "2026-10-15T06:32:52.000Z",
+            "likes": 3247,
+            "live_providers": [
+              "baseten",
+              "cohere",
+              "coreweave",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "reka",
+              "together"
+            ],
+            "provider": "zai-org",
+            "provider_label": "Z.ai",
+            "score": 0.7948,
+            "trending_score": 23.0
+          },
+          {
+            "created_at": "2026-10-29T08:29:16.000Z",
+            "downloads": 9740,
+            "id": "tencent/Hy4",
+            "last_modified": "2026-11-26T07:14:39.000Z",
+            "likes": 185,
+            "live_providers": [
+              "deepinfra",
+              "together"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.5815,
+            "trending_score": 21.0
+          },
+          {
+            "created_at": "2026-06-13T06:42:57.000Z",
+            "downloads": 478776,
+            "id": "moonshotai/Kimi-K3",
+            "last_modified": "2026-12-01T13:24:46.000Z",
+            "likes": 11914,
+            "live_providers": [
+              "amazon-bedrock",
+              "baseten",
+              "deepinfra",
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "moonshotai",
+            "provider_label": "Moonshot AI",
+            "score": 0.8427,
+            "trending_score": 17.0
+          },
+          {
+            "created_at": "2026-11-19T04:31:06.000Z",
+            "downloads": 7767,
+            "id": "inclusionAI/LingSante-3.1-air-VL",
+            "last_modified": "2026-11-22T17:03:07.000Z",
+            "likes": 138,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "inclusionai",
+            "provider_label": "inclusionAI",
+            "score": 0.5555,
+            "trending_score": 17.0
+          },
+          {
+            "created_at": "2026-10-17T06:37:50.000Z",
+            "downloads": 134546,
+            "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+            "last_modified": "2026-11-05T00:55:30.000Z",
+            "likes": 580,
+            "live_providers": [
+              "digitalocean",
+              "fireworks-ai",
+              "nebius",
+              "parasail",
+              "together"
+            ],
+            "provider": "minimaxai",
+            "provider_label": "MiniMaxAI",
+            "score": 0.6519,
+            "trending_score": 14.0
+          },
+          {
+            "created_at": "2026-11-18T05:31:35.000Z",
+            "downloads": 6027,
+            "id": "RadixArk/DaisyRose-27B",
+            "last_modified": "2026-11-19T21:10:17.000Z",
+            "likes": 288,
+            "live_providers": [
+              "deepinfra"
+            ],
+            "provider": "radixark",
+            "provider_label": "RadixArk",
+            "score": 0.5845,
+            "trending_score": 13.0
+          },
+          {
+            "created_at": "2026-03-11T18:22:36.000Z",
+            "downloads": 5215186,
+            "id": "google/gemma-4-31B-it",
+            "last_modified": "2026-07-20T16:42:18.000Z",
+            "likes": 4451,
+            "live_providers": [
+              "coreweave",
+              "deepinfra",
+              "parasail",
+              "primeintellect"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.7767,
+            "trending_score": 12.0
+          },
+          {
+            "created_at": "2026-11-17T03:44:46.000Z",
+            "downloads": 24872,
+            "id": "tencent/Hy4-flash",
+            "last_modified": "2026-11-26T07:45:12.000Z",
+            "likes": 597,
+            "live_providers": [
+              "deepinfra",
+              "fireworks-ai"
+            ],
+            "provider": "tencent",
+            "provider_label": "Tencent",
+            "score": 0.6338,
+            "trending_score": 11.0
+          },
+          {
+            "created_at": "2026-08-09T17:51:35.000Z",
+            "downloads": 153163,
+            "id": "meta-models/Muse-Glimmer-30B",
+            "last_modified": "2026-11-18T23:58:48.000Z",
+            "likes": 2148,
+            "live_providers": [
+              "deepinfra",
+              "together"
+            ],
+            "provider": "meta-models",
+            "provider_label": "meta-models",
+            "score": 0.7174,
+            "trending_score": 10.0
+          },
+          {
+            "created_at": "2025-02-20T21:20:07.000Z",
+            "downloads": 946762,
+            "id": "google/gemma-3-4b-it",
+            "last_modified": "2025-03-21T20:20:53.000Z",
+            "likes": 1743,
+            "live_providers": [
+              "deepinfra",
+              "parasail"
+            ],
+            "provider": "google",
+            "provider_label": "Google",
+            "score": 0.657,
+            "trending_score": 10.0
+          }
+        ]
+      },
+      "pipeline_tag": "image-text-to-text"
+    }
+  },
+  "orders": [
+    "popular",
+    "likes",
+    "trending",
+    "newest",
+    "rising"
+  ],
+  "ranking_version": "inference-1.0",
+  "schema_version": "1.0",
+  "scoring": {
+    "caps": {
+      "download_digits": 7,
+      "likes": 20000,
+      "trending": 300
+    },
+    "compatible": "a provider serves it live for the task HomePilot calls; adapters and GGUF excluded",
+    "note": "Popularity guides; it does not measure quality on your task.",
+    "recency_half_life_days": 365,
+    "rising_max_age_days": 120,
+    "weights": {
+      "downloads": 0.15,
+      "likes": 0.55,
+      "recency": 0.1,
+      "trending": 0.2
+    }
+  }
+}
