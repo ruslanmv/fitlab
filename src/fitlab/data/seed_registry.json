@@ -1,8 +1,8 @@
 {
   "benchmarks_latest": {
     "qwen3-0.6b|cpu-only": {
-      "date": "2026-09-07",
-      "gen_tps": 34.84,
+      "date": "2026-12-21",
+      "gen_tps": 71.05,
       "peak_vram_gb": 0.0,
       "source": "ci-actions-cpu",
       "submitter": "ruslanmv"
@@ -16,10 +16,10 @@
     }
   },
   "calibration": {
-    "estimate_over_measured": 2.45,
+    "estimate_over_measured": 1.84,
     "measured_pairs": 2,
     "ratios": [
-      2.397,
+      1.175,
       2.505
     ]
   },
@@ -30,54 +30,54 @@
       "title": "Top 10 \u2014 Colab free / Kaggle (T4 16 GB)",
       "top": [
         {
-          "id": "llama-31-8b",
-          "likes": 8599,
-          "score": 0.8241
-        },
-        {
           "id": "gpt-oss-20b",
-          "likes": 5218,
+          "likes": 5356,
           "score": 0.8823
         },
         {
-          "id": "neohorse-1-4b",
-          "likes": 2554,
-          "score": 0.7329
+          "id": "qwen3-0.6b",
+          "likes": 1886,
+          "score": 0.6927
+        },
+        {
+          "id": "nanbeige4.3-3b",
+          "likes": 1761,
+          "score": 0.7166
         },
         {
           "id": "qwen2.5-7b-instruct",
-          "likes": 2458,
-          "score": 0.7891
-        },
-        {
-          "id": "phi-4",
-          "likes": 2329,
-          "score": 0.7958
+          "likes": 1627,
+          "score": 0.7773
         },
         {
           "id": "qwen3-8b",
-          "likes": 2144,
-          "score": 0.7901
+          "likes": 1584,
+          "score": 0.7793
         },
         {
-          "id": "tinyllama-1.1b-chat-v1.0",
-          "likes": 1885,
-          "score": 0.6974
+          "id": "lfm3-1.7b",
+          "likes": 1500,
+          "score": 0.6972
         },
         {
-          "id": "qwen3-0.6b",
-          "likes": 1850,
-          "score": 0.6922
+          "id": "minicpm5-15b-a2.5b",
+          "likes": 1411,
+          "score": 0.7764
         },
         {
           "id": "minicpm5-2b",
-          "likes": 1818,
-          "score": 0.7208
+          "likes": 1406,
+          "score": 0.7142
         },
         {
-          "id": "qwen3.8-27b-obliterated",
-          "likes": 1555,
-          "score": 0.5914
+          "id": "qwen3-coder-30b-a3b-instruct",
+          "likes": 1383,
+          "score": 0.5931
+        },
+        {
+          "id": "qwen3-4b-instruct-2507",
+          "likes": 1107,
+          "score": 0.7519
         }
       ]
     },
@@ -88,54 +88,54 @@
       "title": "HomePilot \u2014 most liked chat models on 12 GB",
       "top": [
         {
-          "id": "llama-31-8b",
-          "likes": 8599,
-          "score": 0.8283
-        },
-        {
           "id": "gpt-oss-20b",
-          "likes": 5218,
+          "likes": 5356,
           "score": 0.6723
         },
         {
-          "id": "qwen2.5-7b-instruct",
-          "likes": 2458,
-          "score": 0.794
+          "id": "qwen3-0.6b",
+          "likes": 1886,
+          "score": 0.6927
         },
         {
-          "id": "phi-4",
-          "likes": 2329,
-          "score": 0.7081
+          "id": "qwen2.5-7b-instruct",
+          "likes": 1627,
+          "score": 0.7821
         },
         {
           "id": "qwen3-8b",
-          "likes": 2144,
-          "score": 0.7943
+          "likes": 1584,
+          "score": 0.7835
         },
         {
-          "id": "qwen3-0.6b",
-          "likes": 1850,
-          "score": 0.6922
+          "id": "lfm3-1.7b",
+          "likes": 1500,
+          "score": 0.6972
         },
         {
           "id": "qwen2.5-1.5b-instruct",
-          "likes": 912,
-          "score": 0.6979
-        },
-        {
-          "id": "gemma-3-12b",
-          "likes": 883,
-          "score": 0.6749
-        },
-        {
-          "id": "qwen2.5-coder-7b-instruct",
-          "likes": 844,
-          "score": 0.7582
+          "likes": 920,
+          "score": 0.6963
         },
         {
           "id": "qwen3-4b",
-          "likes": 772,
-          "score": 0.7423
+          "likes": 786,
+          "score": 0.7364
+        },
+        {
+          "id": "qwen3-1.7b",
+          "likes": 640,
+          "score": 0.6884
+        },
+        {
+          "id": "qwen2.5-3b-instruct",
+          "likes": 629,
+          "score": 0.7142
+        },
+        {
+          "id": "qwen3-14b",
+          "likes": 586,
+          "score": 0.7776
         }
       ]
     },
@@ -146,54 +146,54 @@
       "title": "HomePilot \u2014 most liked chat models on 16 GB",
       "top": [
         {
-          "id": "llama-31-8b",
-          "likes": 8599,
-          "score": 0.8241
-        },
-        {
           "id": "gpt-oss-20b",
-          "likes": 5218,
+          "likes": 5356,
           "score": 0.8823
         },
         {
-          "id": "qwen2.5-7b-instruct",
-          "likes": 2458,
-          "score": 0.7891
+          "id": "qwen3-0.6b",
+          "likes": 1886,
+          "score": 0.6927
         },
         {
-          "id": "phi-4",
-          "likes": 2329,
-          "score": 0.7958
+          "id": "qwen2.5-7b-instruct",
+          "likes": 1627,
+          "score": 0.7773
         },
         {
           "id": "qwen3-8b",
-          "likes": 2144,
-          "score": 0.7901
+          "likes": 1584,
+          "score": 0.7793
         },
         {
-          "id": "qwen3-0.6b",
-          "likes": 1850,
-          "score": 0.6922
+          "id": "lfm3-1.7b",
+          "likes": 1500,
+          "score": 0.6972
         },
         {
-          "id": "qwen3-30b-a3b",
-          "likes": 973,
-          "score": 0.5813
+          "id": "qwen3-coder-30b-a3b-instruct",
+          "likes": 1383,
+          "score": 0.5931
         },
         {
           "id": "qwen2.5-1.5b-instruct",
-          "likes": 912,
-          "score": 0.6979
+          "likes": 920,
+          "score": 0.6963
         },
         {
-          "id": "gemma-3-12b",
-          "likes": 883,
-          "score": 0.7621
+          "id": "qwen3-4b",
+          "likes": 786,
+          "score": 0.7364
         },
         {
-          "id": "qwen2.5-coder-7b-instruct",
-          "likes": 844,
-          "score": 0.7534
+          "id": "qwen3-32b",
+          "likes": 770,
+          "score": 0.5822
+        },
+        {
+          "id": "qwen3-1.7b",
+          "likes": 640,
+          "score": 0.6884
         }
       ]
     },
@@ -204,54 +204,54 @@
       "title": "HomePilot \u2014 most liked vision models on 16 GB",
       "top": [
         {
-          "id": "qwen3.8-27b",
-          "likes": 18377,
-          "score": 0.6715
+          "id": "qwen4-35b-a3b",
+          "likes": 10989,
+          "score": 0.6399
         },
         {
           "id": "qwen3.6-35b-a3b",
-          "likes": 3029,
-          "score": 0.6177
-        },
-        {
-          "id": "qwen3.6-27b",
-          "likes": 2336,
-          "score": 0.6104
+          "likes": 3264,
+          "score": 0.6185
         },
         {
           "id": "qwen3.5-9b",
-          "likes": 2240,
-          "score": 0.7927
+          "likes": 2563,
+          "score": 0.7932
         },
         {
           "id": "muse-glimmer-30b",
-          "likes": 2088,
-          "score": 0.5931
-        },
-        {
-          "id": "qwen25-vl-7b",
-          "likes": 1753,
-          "score": 0.7832
+          "likes": 2197,
+          "score": 0.5929
         },
         {
           "id": "gemma-4-26b-a4b-it",
-          "likes": 1700,
-          "score": 0.6091
+          "likes": 1946,
+          "score": 0.6069
         },
         {
-          "id": "llama-32-11b-vision",
-          "likes": 1679,
-          "score": 0.765
+          "id": "qwen3.5-4b",
+          "likes": 1390,
+          "score": 0.7521
         },
         {
-          "id": "qwen3.5-35b-a3b",
-          "likes": 1546,
-          "score": 0.5945
+          "id": "qwen3-vl-8b-instruct",
+          "likes": 1257,
+          "score": 0.77
         },
         {
-          "id": "moondream2",
-          "likes": 1446,
-          "score": 0.716
+          "id": "muse-glimmer-1.5-30b",
+          "likes": 1184,
+          "score": 0.5638
+        },
+        {
+          "id": "qwen2.5-vl-3b-instruct",
+          "likes": 747,
+          "score": 0.718
+        },
+        {
+          "id": "qwen3.5-2b",
+          "likes": 534,
+          "score": 0.6913
         }
       ]
     },
@@ -261,54 +261,54 @@
       "title": "Top 10 \u2014 local inference, low-end GPU (12 GB)",
       "top": [
         {
-          "id": "llama-31-8b",
-          "likes": 8599,
-          "score": 0.8283
-        },
-        {
           "id": "gpt-oss-20b",
-          "likes": 5218,
+          "likes": 5356,
           "score": 0.6723
         },
         {
-          "id": "neohorse-1-4b",
-          "likes": 2554,
-          "score": 0.7329
+          "id": "qwen3-0.6b",
+          "likes": 1886,
+          "score": 0.6927
+        },
+        {
+          "id": "nanbeige4.3-3b",
+          "likes": 1761,
+          "score": 0.7166
         },
         {
           "id": "qwen2.5-7b-instruct",
-          "likes": 2458,
-          "score": 0.794
-        },
-        {
-          "id": "phi-4",
-          "likes": 2329,
-          "score": 0.7081
+          "likes": 1627,
+          "score": 0.7821
         },
         {
           "id": "qwen3-8b",
-          "likes": 2144,
-          "score": 0.7943
+          "likes": 1584,
+          "score": 0.7835
         },
         {
-          "id": "tinyllama-1.1b-chat-v1.0",
-          "likes": 1885,
-          "score": 0.6974
+          "id": "lfm3-1.7b",
+          "likes": 1500,
+          "score": 0.6972
         },
         {
-          "id": "qwen3-0.6b",
-          "likes": 1850,
-          "score": 0.6922
+          "id": "minicpm5-15b-a2.5b",
+          "likes": 1411,
+          "score": 0.7787
         },
         {
           "id": "minicpm5-2b",
-          "likes": 1818,
-          "score": 0.7208
+          "likes": 1406,
+          "score": 0.7142
         },
         {
-          "id": "spark-x2.5-4b",
-          "likes": 1434,
-          "score": 0.7279
+          "id": "qwen3-4b-instruct-2507",
+          "likes": 1107,
+          "score": 0.7519
+        },
+        {
+          "id": "cellgemma-e4b",
+          "likes": 975,
+          "score": 0.7175
         }
       ]
     },
@@ -318,60 +318,60 @@
       "title": "Top multimodal (vision-language) for 12\u201316 GB",
       "top": [
         {
-          "id": "qwen3.8-27b",
-          "likes": 18377,
-          "score": 0.6715
+          "id": "qwen4-35b-a3b",
+          "likes": 10989,
+          "score": 0.6399
         },
         {
           "id": "qwen3.6-35b-a3b",
-          "likes": 3029,
-          "score": 0.6177
-        },
-        {
-          "id": "qwen3.6-27b",
-          "likes": 2336,
-          "score": 0.6104
+          "likes": 3264,
+          "score": 0.6185
         },
         {
           "id": "qwen3.5-9b",
-          "likes": 2240,
-          "score": 0.7927
+          "likes": 2563,
+          "score": 0.7932
         },
         {
           "id": "muse-glimmer-30b",
-          "likes": 2088,
-          "score": 0.5931
-        },
-        {
-          "id": "qwen25-vl-7b",
-          "likes": 1753,
-          "score": 0.7832
-        },
-        {
-          "id": "qwen2.5-vl-7b-instruct",
-          "likes": 1753,
-          "score": 0.7796
+          "likes": 2197,
+          "score": 0.5929
         },
         {
           "id": "gemma-4-26b-a4b-it",
-          "likes": 1700,
-          "score": 0.6091
+          "likes": 1946,
+          "score": 0.6069
         },
         {
-          "id": "llama-32-11b-vision",
-          "likes": 1679,
-          "score": 0.765
+          "id": "qwen2.5-vl-7b-instruct",
+          "likes": 1761,
+          "score": 0.7759
         },
         {
-          "id": "phi-4-multimodal",
-          "likes": 1626,
-          "score": 0.7541
+          "id": "qwen3.5-4b",
+          "likes": 1390,
+          "score": 0.7521
+        },
+        {
+          "id": "qwen3-vl-8b-instruct",
+          "likes": 1257,
+          "score": 0.77
+        },
+        {
+          "id": "muse-glimmer-1.5-30b",
+          "likes": 1184,
+          "score": 0.5638
+        },
+        {
+          "id": "qwen4-35b-a3b-uncensored",
+          "likes": 931,
+          "score": 0.558
         }
       ]
     }
   },
   "compat": {},
-  "generated_at": "2026-10-25",
+  "generated_at": "2026-12-21",
   "models": {
     "abliterated-minicpm5-2b": {
       "arch": {
@@ -438,7 +438,7 @@
       "id": "abliterated-minicpm5-2b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
@@ -447,6 +447,81 @@
       },
       "stale_since": "2026-09-12",
       "status": "stale"
+    },
+    "apriel-agent-26b-a4b-preview": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2816,
+        "max_context": 262144,
+        "n_kv_heads": 8,
+        "n_layers": 30
+      },
+      "capabilities": [
+        "chat",
+        "moe",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 14.1,
+            "est_vram_gb": 19.15,
+            "kv_gb": 2.01,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 16.24
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 8.1,
+            "est_vram_gb": 31.37,
+            "kv_gb": 2.01,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 28.45
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 12.6,
+            "est_vram_gb": 19.15,
+            "kv_gb": 2.01,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 16.24
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 7.2,
+            "est_vram_gb": 31.37,
+            "kv_gb": 2.01,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 28.45
+          }
+        }
+      },
+      "hf_id": "ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+      "hf_stats": {
+        "downloads_30d": 608,
+        "fetched_at": "2026-12-21",
+        "likes": 38,
+        "trending_score": 38
+      },
+      "id": "apriel-agent-26b-a4b-preview",
+      "license": "mit",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 26.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4587,
+        "t4-16": 0.4574
+      },
+      "status": "auto"
     },
     "ark-asr-3b": {
       "arch": {
@@ -514,14 +589,15 @@
       "id": "ark-asr-3b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.631,
         "t4-16": 0.631
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "audio8-tts-preview-0.1b": {
       "arch": {
@@ -589,14 +665,15 @@
       "id": "audio8-tts-preview-0.1b",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.1,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.3887,
         "t4-16": 0.3887
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "bge-m3": {
       "arch": {
@@ -655,20 +732,20 @@
       },
       "hf_id": "furiosa-ai/bge-m3",
       "hf_stats": {
-        "downloads_30d": 1078,
-        "fetched_at": "2026-10-25",
+        "downloads_30d": 353,
+        "fetched_at": "2026-12-21",
         "likes": 0,
         "trending_score": 0
       },
       "id": "bge-m3",
       "license": "mit",
       "ollama_tag": "bge-m3",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.57,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.4419,
-        "t4-16": 0.4419
+        "rtx3060-12": 0.4359,
+        "t4-16": 0.4359
       },
       "seed_lists": [],
       "status": "seed"
@@ -740,14 +817,15 @@
       "id": "blossom-v7.1-27b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.309,
         "t4-16": 0.3978
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "blossom-v7.1-35b-a3b": {
       "arch": {
@@ -817,14 +895,15 @@
       "id": "blossom-v7.1-35b-a3b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 35.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.3044,
         "t4-16": 0.3934
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "blossom-v7.1-9b": {
       "arch": {
@@ -893,12 +972,86 @@
       "id": "blossom-v7.1-9b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 9.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5225,
         "t4-16": 0.5188
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "cellgemma-e4b": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2560,
+        "max_context": 131072,
+        "n_kv_heads": 2,
+        "n_layers": 42
+      },
+      "capabilities": [
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 91.8,
+            "est_vram_gb": 4.1,
+            "kv_gb": 0.7,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 52.4,
+            "est_vram_gb": 5.98,
+            "kv_gb": 0.7,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 81.6,
+            "est_vram_gb": 4.1,
+            "kv_gb": 0.7,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 46.6,
+            "est_vram_gb": 5.98,
+            "kv_gb": 0.7,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        }
+      },
+      "hf_id": "google/cellgemma-e4b",
+      "hf_stats": {
+        "downloads_30d": 33136,
+        "fetched_at": "2026-12-21",
+        "likes": 975,
+        "trending_score": 25
+      },
+      "id": "cellgemma-e4b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 4.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.7175,
+        "t4-16": 0.7175
       },
       "status": "auto"
     },
@@ -956,21 +1109,15 @@
         }
       },
       "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
-      "hf_stats": {
-        "downloads_30d": 292391,
-        "fetched_at": "2026-10-25",
-        "likes": 727,
-        "trending_score": 0
-      },
       "id": "deepseek-r1-14b",
       "license": "mit",
       "ollama_tag": "deepseek-r1:14b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 14.8,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6763,
-        "t4-16": 0.764
+        "rtx3060-12": 0.4332,
+        "t4-16": 0.521
       },
       "seed_lists": [
         "local-12gb",
@@ -1043,7 +1190,7 @@
       "id": "deepseek-r1-distill-qwen-14b-3mper0rr-abliterated",
       "license": "mit",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 14.0,
       "schema_version": "1.0",
       "scores": {
@@ -1118,14 +1265,15 @@
       "id": "disctil-qwen3-1.7b",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.497,
         "t4-16": 0.497
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "distilqwen3-1.7b-uncensored": {
       "arch": {
@@ -1192,14 +1340,15 @@
       "id": "distilqwen3-1.7b-uncensored",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4791,
         "t4-16": 0.4791
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "dna-vl-steer-2b": {
       "arch": {
@@ -1268,14 +1417,15 @@
       "id": "dna-vl-steer-2b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5512,
         "t4-16": 0.5512
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "dualmind-qwen-1.7b-thinking": {
       "arch": {
@@ -1343,14 +1493,15 @@
       "id": "dualmind-qwen-1.7b-thinking",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4974,
         "t4-16": 0.4974
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "dualmind-tkd-agentic-1.7b": {
       "arch": {
@@ -1418,14 +1569,15 @@
       "id": "dualmind-tkd-agentic-1.7b",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4973,
         "t4-16": 0.4973
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "dualminded-qwen3-1.7b": {
       "arch": {
@@ -1492,12 +1644,162 @@
       "id": "dualminded-qwen3-1.7b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5266,
         "t4-16": 0.5266
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "dust-research-v1-2b": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2048,
+        "max_context": 262144,
+        "n_kv_heads": 2,
+        "n_layers": 24
+      },
+      "capabilities": [
+        "chat",
+        "small",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 183.6,
+            "est_vram_gb": 2.55,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.25
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 104.9,
+            "est_vram_gb": 3.49,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.19
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 163.2,
+            "est_vram_gb": 2.55,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.25
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 93.2,
+            "est_vram_gb": 3.49,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.19
+          }
+        }
+      },
+      "hf_id": "Sandflow/dust-research-v1-2b",
+      "hf_stats": {
+        "downloads_30d": 2291,
+        "fetched_at": "2026-12-21",
+        "likes": 34,
+        "trending_score": 34
+      },
+      "id": "dust-research-v1-2b",
+      "license": "cc-by-nc-4.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 2.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5819,
+        "t4-16": 0.5819
+      },
+      "status": "auto"
+    },
+    "dust-research-v1-9b": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 4096,
+        "max_context": 262144,
+        "n_kv_heads": 4,
+        "n_layers": 32
+      },
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 40.8,
+            "est_vram_gb": 7.59,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 23.3,
+            "est_vram_gb": 11.82,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "tight",
+            "weights_gb": 9.85
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 36.3,
+            "est_vram_gb": 7.59,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 20.7,
+            "est_vram_gb": 11.82,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 9.85
+          }
+        }
+      },
+      "hf_id": "Sandflow/dust-research-v1-9b",
+      "hf_stats": {
+        "downloads_30d": 3570,
+        "fetched_at": "2026-12-21",
+        "likes": 436,
+        "trending_score": 270
+      },
+      "id": "dust-research-v1-9b",
+      "license": "cc-by-nc-4.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 9.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.7127,
+        "t4-16": 0.709
       },
       "status": "auto"
     },
@@ -1566,14 +1868,15 @@
       "id": "edge0-35b-a3b-preview",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 35.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4651,
         "t4-16": 0.5541
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "edge0-8b-a1b-preview": {
       "arch": {
@@ -1640,14 +1943,15 @@
       "id": "edge0-8b-a1b-preview",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6699,
         "t4-16": 0.6657
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "egx-decision-qwen2.5-vl-3b-fused": {
       "arch": {
@@ -1715,12 +2019,236 @@
       "id": "egx-decision-qwen2.5-vl-3b-fused",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5126,
         "t4-16": 0.5126
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "finerich_27b": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 5120,
+        "max_context": 262144,
+        "n_kv_heads": 4,
+        "n_layers": 64
+      },
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 13.6,
+            "est_vram_gb": 19.91,
+            "kv_gb": 2.15,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 16.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 7.8,
+            "est_vram_gb": 32.6,
+            "kv_gb": 2.15,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 29.55
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 12.1,
+            "est_vram_gb": 19.91,
+            "kv_gb": 2.15,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 16.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.9,
+            "est_vram_gb": 32.6,
+            "kv_gb": 2.15,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 29.55
+          }
+        }
+      },
+      "hf_id": "inclusionAI/finerich_27B",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "finerich_27b",
+      "license": "",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 27.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.2363,
+        "t4-16": 0.3251
+      },
+      "status": "auto"
+    },
+    "finerich_4b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2560,
+        "max_context": 262144,
+        "n_kv_heads": 8,
+        "n_layers": 36
+      },
+      "capabilities": [
+        "chat",
+        "small",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 91.7,
+            "est_vram_gb": 4.61,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 52.4,
+            "est_vram_gb": 6.49,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 81.5,
+            "est_vram_gb": 4.61,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 46.6,
+            "est_vram_gb": 6.49,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        }
+      },
+      "hf_id": "inclusionAI/finerich_4B",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "finerich_4b",
+      "license": "",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 4.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4786,
+        "t4-16": 0.4786
+      },
+      "status": "auto"
+    },
+    "finerich_8b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 4096,
+        "max_context": 262144,
+        "n_kv_heads": 8,
+        "n_layers": 36
+      },
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 45.9,
+            "est_vram_gb": 7.1,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 26.2,
+            "est_vram_gb": 10.86,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 40.8,
+            "est_vram_gb": 7.1,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 23.3,
+            "est_vram_gb": 10.86,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        }
+      },
+      "hf_id": "inclusionAI/finerich_8B",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "finerich_8b",
+      "license": "",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 8.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5046,
+        "t4-16": 0.5004
       },
       "status": "auto"
     },
@@ -1792,14 +2320,15 @@
       "id": "fwizzer-r1-3b-ru-v3",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5203,
         "t4-16": 0.5203
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "gemma-3-12b": {
       "arch": {
@@ -1856,21 +2385,15 @@
         }
       },
       "hf_id": "google/gemma-3-12b-it",
-      "hf_stats": {
-        "downloads_30d": 329716,
-        "fetched_at": "2026-10-25",
-        "likes": 883,
-        "trending_score": 0
-      },
       "id": "gemma-3-12b",
       "license": "gemma",
       "ollama_tag": "gemma3:12b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 12.2,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6749,
-        "t4-16": 0.7621
+        "rtx3060-12": 0.4261,
+        "t4-16": 0.5133
       },
       "seed_lists": [
         "local-12gb",
@@ -1937,20 +2460,20 @@
       },
       "hf_id": "google/gemma-4-26B-A4B-it",
       "hf_stats": {
-        "downloads_30d": 8174541,
-        "fetched_at": "2026-10-25",
-        "likes": 1700,
+        "downloads_30d": 2848967,
+        "fetched_at": "2026-12-21",
+        "likes": 1946,
         "trending_score": 0
       },
       "id": "gemma-4-26b-a4b-it",
       "license": "apache-2.0",
       "ollama_tag": "gemma4:26b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 26.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6103,
-        "t4-16": 0.6091
+        "rtx3060-12": 0.6082,
+        "t4-16": 0.6069
       },
       "status": "auto"
     },
@@ -2020,12 +2543,162 @@
       "id": "giga-embeddings-instruct-3b-0826",
       "license": "mit",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5925,
         "t4-16": 0.5925
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "gigachat3.1-10b-a1.8b": {
+      "arch": {
+        "head_dim": 48,
+        "hidden_size": 1536,
+        "max_context": 262144,
+        "n_kv_heads": 32,
+        "n_layers": 26
+      },
+      "capabilities": [
+        "chat",
+        "long-context",
+        "moe",
+        "multilingual"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 36.8,
+            "est_vram_gb": 8.45,
+            "kv_gb": 1.31,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 6.24
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 21.0,
+            "est_vram_gb": 13.15,
+            "kv_gb": 1.31,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 10.94
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 32.7,
+            "est_vram_gb": 8.45,
+            "kv_gb": 1.31,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 6.24
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 18.7,
+            "est_vram_gb": 13.15,
+            "kv_gb": 1.31,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 10.94
+          }
+        }
+      },
+      "hf_id": "pamohlyakov-work/GigaChat3.1-10B-A1.8B",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "gigachat3.1-10b-a1.8b",
+      "license": "mit",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 10.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5099,
+        "t4-16": 0.5065
+      },
+      "status": "auto"
+    },
+    "gp-molformer-stereo-1.08b-smiles": {
+      "arch": {
+        "head_dim": 64,
+        "hidden_size": 768,
+        "max_context": 512,
+        "n_kv_heads": 12,
+        "n_layers": 12
+      },
+      "capabilities": [
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 339.7,
+            "est_vram_gb": 1.88,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.67
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 194.1,
+            "est_vram_gb": 2.38,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.18
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 301.9,
+            "est_vram_gb": 1.88,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.67
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 172.5,
+            "est_vram_gb": 2.38,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.18
+          }
+        }
+      },
+      "hf_id": "sagawa/GP-MoLFormer-Stereo-1.08B-SMILES",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "gp-molformer-stereo-1.08b-smiles",
+      "license": "",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 1.08,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4221,
+        "t4-16": 0.4221
       },
       "status": "auto"
     },
@@ -2089,16 +2762,16 @@
       },
       "hf_id": "openai/gpt-oss-20b",
       "hf_stats": {
-        "downloads_30d": 5766151,
-        "fetched_at": "2026-10-25",
-        "likes": 5218,
+        "downloads_30d": 5103392,
+        "fetched_at": "2026-12-21",
+        "likes": 5356,
         "trending_score": 0
       },
       "id": "gpt-oss-20b",
       "license": "apache-2.0",
       "notes": "MXFP4-native ~13 GB \u2014 a 16 GB-class model; offload-only on 12 GB.",
       "ollama_tag": "gpt-oss:20b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 20.0,
       "schema_version": "1.0",
       "scores": {
@@ -2165,21 +2838,15 @@
         }
       },
       "hf_id": "ibm-granite/granite-3.3-8b-instruct",
-      "hf_stats": {
-        "downloads_30d": 69355,
-        "fetched_at": "2026-10-25",
-        "likes": 161,
-        "trending_score": 0
-      },
       "id": "granite-33-8b",
       "license": "apache-2.0",
       "ollama_tag": "granite3.3:8b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.1,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7003,
-        "t4-16": 0.696
+        "rtx3060-12": 0.5049,
+        "t4-16": 0.5007
       },
       "seed_lists": [
         "local-12gb"
@@ -2251,14 +2918,15 @@
       "id": "gte-qwen2-1.5b-instruct",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.5,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6469,
         "t4-16": 0.6469
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "higgs-audio-v3-tts-4b-transformers": {
       "arch": {
@@ -2325,14 +2993,15 @@
       "id": "higgs-audio-v3-tts-4b-transformers",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6193,
         "t4-16": 0.6193
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "higgs-tts-2-3b-base": {
       "arch": {
@@ -2400,14 +3069,15 @@
       "id": "higgs-tts-2-3b-base",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6918,
         "t4-16": 0.6918
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "higgs-tts-3-4b": {
       "arch": {
@@ -2467,20 +3137,20 @@
       },
       "hf_id": "bosonai/higgs-tts-3-4b",
       "hf_stats": {
-        "downloads_30d": 123151,
-        "fetched_at": "2026-10-25",
-        "likes": 819,
-        "trending_score": 0
+        "downloads_30d": 41280,
+        "fetched_at": "2026-12-21",
+        "likes": 912,
+        "trending_score": 13
       },
       "id": "higgs-tts-3-4b",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.72,
-        "t4-16": 0.72
+        "rtx3060-12": 0.7169,
+        "t4-16": 0.7169
       },
       "status": "auto"
     },
@@ -2549,12 +3219,88 @@
       "id": "huihui-qwen3.8-27b-abliterated",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4638,
         "t4-16": 0.5525
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "inf-retriever-v1-1.5b-pro": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 1536,
+        "max_context": 131072,
+        "n_kv_heads": 2,
+        "n_layers": 28
+      },
+      "capabilities": [
+        "embeddings",
+        "multilingual",
+        "small"
+      ],
+      "category": "sentence-similarity",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 244.9,
+            "est_vram_gb": 2.07,
+            "kv_gb": 0.23,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.94
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 139.9,
+            "est_vram_gb": 2.78,
+            "kv_gb": 0.23,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.64
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 217.7,
+            "est_vram_gb": 2.07,
+            "kv_gb": 0.23,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.94
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 124.3,
+            "est_vram_gb": 2.78,
+            "kv_gb": 0.23,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.64
+          }
+        }
+      },
+      "hf_id": "infly/inf-retriever-v1-1.5b-pro",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 1,
+        "trending_score": 0
+      },
+      "id": "inf-retriever-v1-1.5b-pro",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 1.5,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4523,
+        "t4-16": 0.4523
       },
       "status": "auto"
     },
@@ -2613,21 +3359,15 @@
         }
       },
       "hf_id": "OpenGVLab/InternVL3-8B",
-      "hf_stats": {
-        "downloads_30d": 79394,
-        "fetched_at": "2026-10-25",
-        "likes": 112,
-        "trending_score": 0
-      },
       "id": "internvl3-8b",
       "license": "mit",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.1,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6915,
-        "t4-16": 0.6873
+        "rtx3060-12": 0.5049,
+        "t4-16": 0.5007
       },
       "seed_lists": [
         "multimodal"
@@ -2701,14 +3441,15 @@
       "id": "k2-horizon-0.9b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.9,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5906,
         "t4-16": 0.5906
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "k2-horizon-7b": {
       "arch": {
@@ -2774,12 +3515,161 @@
       "id": "k2-horizon-7b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 7.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.7132,
         "t4-16": 0.7083
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "kanana-korean-groundedqa-3b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2560,
+        "max_context": 32768,
+        "n_kv_heads": 8,
+        "n_layers": 32
+      },
+      "capabilities": [
+        "chat",
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 122.2,
+            "est_vram_gb": 3.85,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 69.8,
+            "est_vram_gb": 5.26,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 108.6,
+            "est_vram_gb": 3.85,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 62.1,
+            "est_vram_gb": 5.26,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        }
+      },
+      "hf_id": "orqan137/Kanana-Korean-GroundedQA-3B",
+      "hf_stats": {
+        "downloads_30d": 1150,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "kanana-korean-groundedqa-3b",
+      "license": "other",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 3.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5025,
+        "t4-16": 0.5025
+      },
+      "status": "auto"
+    },
+    "kanana-korean-requestjson-3b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2560,
+        "max_context": 32768,
+        "n_kv_heads": 8,
+        "n_layers": 32
+      },
+      "capabilities": [
+        "chat",
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 122.2,
+            "est_vram_gb": 3.85,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 69.8,
+            "est_vram_gb": 5.26,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 108.6,
+            "est_vram_gb": 3.85,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 62.1,
+            "est_vram_gb": 5.26,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        }
+      },
+      "hf_id": "orqan137/Kanana-Korean-RequestJSON-3B",
+      "hf_stats": {
+        "downloads_30d": 1168,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "kanana-korean-requestjson-3b",
+      "license": "other",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 3.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5025,
+        "t4-16": 0.5025
       },
       "status": "auto"
     },
@@ -2837,21 +3727,15 @@
         }
       },
       "hf_id": "hexgrad/Kokoro-82M",
-      "hf_stats": {
-        "downloads_30d": 10335335,
-        "fetched_at": "2026-10-25",
-        "likes": 7275,
-        "trending_score": 0
-      },
       "id": "kokoro-82m",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.082,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7033,
-        "t4-16": 0.7033
+        "rtx3060-12": 0.3801,
+        "t4-16": 0.3801
       },
       "seed_lists": [],
       "status": "seed"
@@ -2922,14 +3806,15 @@
       "id": "lfm2.5-1.2b-distilled-sft",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.2,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4655,
         "t4-16": 0.4655
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "lfm2.5-2.6b": {
       "arch": {
@@ -2997,14 +3882,15 @@
       "id": "lfm2.5-2.6b",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.6,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6987,
         "t4-16": 0.6987
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "lfm2.5-2.6b-cybersec": {
       "arch": {
@@ -3071,14 +3957,15 @@
       "id": "lfm2.5-2.6b-cybersec",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.6,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4992,
         "t4-16": 0.4992
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "lfm2.5-8b-a1b-opus-distil": {
       "arch": {
@@ -3146,12 +4033,239 @@
       "id": "lfm2.5-8b-a1b-opus-distil",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6109,
         "t4-16": 0.6067
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "lfm3-1.7b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 262144,
+        "n_kv_heads": 4,
+        "n_layers": 24
+      },
+      "capabilities": [
+        "chat",
+        "multilingual",
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 215.9,
+            "est_vram_gb": 2.36,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.06
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 123.4,
+            "est_vram_gb": 3.16,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.86
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 191.9,
+            "est_vram_gb": 2.36,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.06
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 109.6,
+            "est_vram_gb": 3.16,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.86
+          }
+        }
+      },
+      "hf_id": "LiquidAI/LFM3-1.7B",
+      "hf_stats": {
+        "downloads_30d": 141743,
+        "fetched_at": "2026-12-21",
+        "likes": 1500,
+        "trending_score": 40
+      },
+      "id": "lfm3-1.7b",
+      "license": "other",
+      "ollama_tag": "lfm3:1.7b",
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 1.7,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.6972,
+        "t4-16": 0.6972
+      },
+      "status": "auto"
+    },
+    "lfm3-1.7b-mes-kv": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 262144,
+        "n_kv_heads": 4,
+        "n_layers": 24
+      },
+      "capabilities": [
+        "chat",
+        "multilingual",
+        "reasoning",
+        "small",
+        "tools"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 215.9,
+            "est_vram_gb": 2.36,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.06
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 123.4,
+            "est_vram_gb": 3.16,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.86
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 191.9,
+            "est_vram_gb": 2.36,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.06
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 109.6,
+            "est_vram_gb": 3.16,
+            "kv_gb": 0.4,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.86
+          }
+        }
+      },
+      "hf_id": "mikan-919/LFM3-1.7B-MES-KV",
+      "hf_stats": {
+        "downloads_30d": 41,
+        "fetched_at": "2026-12-21",
+        "likes": 2,
+        "trending_score": 0
+      },
+      "id": "lfm3-1.7b-mes-kv",
+      "license": "other",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 1.7,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4883,
+        "t4-16": 0.4883
+      },
+      "status": "auto"
+    },
+    "llama-3.2-3b-instruct-aries-rb": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 3072,
+        "max_context": 16384,
+        "n_kv_heads": 8,
+        "n_layers": 28
+      },
+      "capabilities": [
+        "chat",
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 122.2,
+            "est_vram_gb": 3.71,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 69.9,
+            "est_vram_gb": 5.12,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 108.6,
+            "est_vram_gb": 3.71,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 62.1,
+            "est_vram_gb": 5.12,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        }
+      },
+      "hf_id": "mobilint/Llama-3.2-3B-Instruct-aries-rb",
+      "hf_stats": {
+        "downloads_30d": 685,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "llama-3.2-3b-instruct-aries-rb",
+      "license": "llama3.2",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 3.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4996,
+        "t4-16": 0.4996
       },
       "status": "auto"
     },
@@ -3210,21 +4324,15 @@
         }
       },
       "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
-      "hf_stats": {
-        "downloads_30d": 4833514,
-        "fetched_at": "2026-10-25",
-        "likes": 8599,
-        "trending_score": 0
-      },
       "id": "llama-31-8b",
       "license": "llama3.1",
       "ollama_tag": "llama3.1:8b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.8283,
-        "t4-16": 0.8241
+        "rtx3060-12": 0.5046,
+        "t4-16": 0.5004
       },
       "seed_lists": [
         "local-12gb",
@@ -3286,26 +4394,93 @@
         }
       },
       "hf_id": "meta-llama/Llama-3.2-11B-Vision-Instruct",
-      "hf_stats": {
-        "downloads_30d": 57014,
-        "fetched_at": "2026-10-25",
-        "likes": 1679,
-        "trending_score": 0
-      },
       "id": "llama-32-11b-vision",
       "license": "llama3.2",
       "ollama_tag": "llama3.2-vision:11b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 10.7,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7682,
-        "t4-16": 0.765
+        "rtx3060-12": 0.5119,
+        "t4-16": 0.5087
       },
       "seed_lists": [
         "multimodal"
       ],
       "status": "seed"
+    },
+    "llm2vec-meta-llama-3-8b-instruct-mntp": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 4096,
+        "max_context": 8192,
+        "n_kv_heads": 8,
+        "n_layers": 32
+      },
+      "capabilities": [
+        "embeddings"
+      ],
+      "category": "sentence-similarity",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 45.9,
+            "est_vram_gb": 6.97,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 26.2,
+            "est_vram_gb": 10.73,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 40.8,
+            "est_vram_gb": 6.97,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 23.3,
+            "est_vram_gb": 10.73,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        }
+      },
+      "hf_id": "McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp",
+      "hf_stats": {
+        "downloads_30d": 481440,
+        "fetched_at": "2026-12-21",
+        "likes": 24,
+        "trending_score": 0
+      },
+      "id": "llm2vec-meta-llama-3-8b-instruct-mntp",
+      "license": "mit",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 8.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.661,
+        "t4-16": 0.6567
+      },
+      "status": "auto"
     },
     "medix-r1-2b": {
       "arch": {
@@ -3374,14 +4549,15 @@
       "id": "medix-r1-2b",
       "license": "cc-by-nc-sa-4.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5101,
         "t4-16": 0.5101
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "medix-r1-30b": {
       "arch": {
@@ -3449,14 +4625,15 @@
       "id": "medix-r1-30b",
       "license": "cc-by-nc-sa-4.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 30.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.3119,
         "t4-16": 0.4007
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "medix-r1-8b": {
       "arch": {
@@ -3524,14 +4701,15 @@
       "id": "medix-r1-8b",
       "license": "cc-by-nc-sa-4.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5933,
         "t4-16": 0.5891
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "mini-oss-0.6b": {
       "arch": {
@@ -3598,14 +4776,15 @@
       "id": "mini-oss-0.6b",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.6,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4466,
         "t4-16": 0.4466
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "minicpm-v": {
       "arch": {
@@ -3662,26 +4841,98 @@
         }
       },
       "hf_id": "openbmb/MiniCPM-V-2_6",
-      "hf_stats": {
-        "downloads_30d": 25598,
-        "fetched_at": "2026-10-25",
-        "likes": 1062,
-        "trending_score": 0
-      },
       "id": "minicpm-v",
       "license": "minicpm",
       "ollama_tag": "minicpm-v",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.1,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7447,
-        "t4-16": 0.7406
+        "rtx3060-12": 0.5049,
+        "t4-16": 0.5007
       },
       "seed_lists": [
         "multimodal"
       ],
       "status": "seed"
+    },
+    "minicpm5-15b-a2.5b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 524288,
+        "n_kv_heads": 2,
+        "n_layers": 28
+      },
+      "capabilities": [
+        "chat",
+        "long-context",
+        "moe",
+        "multilingual",
+        "small",
+        "tools"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 24.5,
+            "est_vram_gb": 10.5,
+            "kv_gb": 0.23,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 9.37
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 14.0,
+            "est_vram_gb": 17.55,
+            "kv_gb": 0.23,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 16.42
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 21.8,
+            "est_vram_gb": 10.5,
+            "kv_gb": 0.23,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 9.37
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 12.4,
+            "est_vram_gb": 17.55,
+            "kv_gb": 0.23,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 16.42
+          }
+        }
+      },
+      "hf_id": "openbmb/MiniCPM5-15B-A2.5B",
+      "hf_stats": {
+        "downloads_30d": 102431,
+        "fetched_at": "2026-12-21",
+        "likes": 1411,
+        "trending_score": 39
+      },
+      "id": "minicpm5-15b-a2.5b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 15.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.7787,
+        "t4-16": 0.7764
+      },
+      "status": "auto"
     },
     "minicpm5-1b": {
       "arch": {
@@ -3751,14 +5002,15 @@
       "id": "minicpm5-1b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6759,
         "t4-16": 0.6759
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "minicpm5-2b": {
       "arch": {
@@ -3820,20 +5072,20 @@
       },
       "hf_id": "openbmb/MiniCPM5-2B",
       "hf_stats": {
-        "downloads_30d": 1234534,
-        "fetched_at": "2026-10-25",
-        "likes": 1818,
+        "downloads_30d": 1297560,
+        "fetched_at": "2026-12-21",
+        "likes": 1406,
         "trending_score": 0
       },
       "id": "minicpm5-2b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7208,
-        "t4-16": 0.7208
+        "rtx3060-12": 0.7142,
+        "t4-16": 0.7142
       },
       "status": "auto"
     },
@@ -3904,14 +5156,15 @@
       "id": "minicpm5-2b-dspark",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6272,
         "t4-16": 0.6272
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "ministral-8b": {
       "arch": {
@@ -3967,22 +5220,16 @@
         }
       },
       "hf_id": "mistralai/Ministral-8B-Instruct-2410",
-      "hf_stats": {
-        "downloads_30d": 57760,
-        "fetched_at": "2026-10-25",
-        "likes": 600,
-        "trending_score": 0
-      },
       "id": "ministral-8b",
       "license": "mrl",
       "notes": "no Ollama library entry as of 2026-09; HF weights only.",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7337,
-        "t4-16": 0.7295
+        "rtx3060-12": 0.5046,
+        "t4-16": 0.5004
       },
       "seed_lists": [
         "local-12gb"
@@ -4055,14 +5302,15 @@
       "id": "mirza-gemma4-e2b-mixed-no-tag-e3-bf16",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.478,
         "t4-16": 0.478
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "mistral-small-24b": {
       "arch": {
@@ -4119,22 +5367,16 @@
         }
       },
       "hf_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
-      "hf_stats": {
-        "downloads_30d": 181449,
-        "fetched_at": "2026-10-25",
-        "likes": 640,
-        "trending_score": 0
-      },
       "id": "mistral-small-24b",
       "license": "apache-2.0",
       "notes": "tight on T4 16 GB at Q4 with short context.",
       "ollama_tag": "mistral-small3.2",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 24.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.5648,
-        "t4-16": 0.5634
+        "rtx3060-12": 0.3278,
+        "t4-16": 0.3263
       },
       "seed_lists": [
         "colab-free"
@@ -4196,26 +5438,242 @@
         }
       },
       "hf_id": "vikhyatk/moondream2",
-      "hf_stats": {
-        "downloads_30d": 2340092,
-        "fetched_at": "2026-10-25",
-        "likes": 1446,
-        "trending_score": 0
-      },
       "id": "moondream2",
       "license": "apache-2.0",
       "ollama_tag": "moondream",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.9,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.716,
-        "t4-16": 0.716
+        "rtx3060-12": 0.4435,
+        "t4-16": 0.4435
       },
       "seed_lists": [
         "multimodal"
       ],
       "status": "seed"
+    },
+    "muse-glimmer-1.5-30b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 6656,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 52
+      },
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 12.3,
+            "est_vram_gb": 20.07,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 7.0,
+            "est_vram_gb": 34.17,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.9,
+            "est_vram_gb": 20.07,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.2,
+            "est_vram_gb": 34.17,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        }
+      },
+      "hf_id": "meta-models/Muse-Glimmer-1.5-30B",
+      "hf_stats": {
+        "downloads_30d": 14907,
+        "fetched_at": "2026-12-21",
+        "likes": 1184,
+        "trending_score": 1053
+      },
+      "id": "muse-glimmer-1.5-30b",
+      "license": "apache-2.0",
+      "ollama_tag": "muse-glimmer-1.5:30b",
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 30.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.475,
+        "t4-16": 0.5638
+      },
+      "status": "auto"
+    },
+    "muse-glimmer-1.5-30b-uncensored": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 6656,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 52
+      },
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 12.3,
+            "est_vram_gb": 20.07,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 7.0,
+            "est_vram_gb": 34.17,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.9,
+            "est_vram_gb": 20.07,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.2,
+            "est_vram_gb": 34.17,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        }
+      },
+      "hf_id": "OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
+      "hf_stats": {
+        "downloads_30d": 2188,
+        "fetched_at": "2026-12-21",
+        "likes": 203,
+        "trending_score": 91
+      },
+      "id": "muse-glimmer-1.5-30b-uncensored",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 30.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.418,
+        "t4-16": 0.5068
+      },
+      "status": "auto"
+    },
+    "muse-glimmer-1.5-30b-uncensored-genesis-w4a8": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 6656,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 52
+      },
+      "capabilities": [
+        "chat",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 12.3,
+            "est_vram_gb": 20.07,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 7.0,
+            "est_vram_gb": 34.17,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.9,
+            "est_vram_gb": 20.07,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.2,
+            "est_vram_gb": 34.17,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        }
+      },
+      "hf_id": "SM-dev123/Muse-Glimmer-1.5-30B-Uncensored-Genesis-W4A8",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "muse-glimmer-1.5-30b-uncensored-genesis-w4a8",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 30.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.2353,
+        "t4-16": 0.3241
+      },
+      "status": "auto"
     },
     "muse-glimmer-30b": {
       "arch": {
@@ -4274,20 +5732,20 @@
       },
       "hf_id": "meta-models/Muse-Glimmer-30B",
       "hf_stats": {
-        "downloads_30d": 205081,
-        "fetched_at": "2026-10-25",
-        "likes": 2088,
-        "trending_score": 0
+        "downloads_30d": 154263,
+        "fetched_at": "2026-12-21",
+        "likes": 2197,
+        "trending_score": 44
       },
       "id": "muse-glimmer-30b",
       "license": "apache-2.0",
       "ollama_tag": "muse-glimmer:30b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 30.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.5043,
-        "t4-16": 0.5931
+        "rtx3060-12": 0.5041,
+        "t4-16": 0.5929
       },
       "status": "auto"
     },
@@ -4357,12 +5815,89 @@
       "id": "nanbeige4.2-3b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.706,
         "t4-16": 0.706
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "nanbeige4.3-3b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 3072,
+        "max_context": 524288,
+        "n_kv_heads": 8,
+        "n_layers": 22
+      },
+      "capabilities": [
+        "chat",
+        "multilingual",
+        "small",
+        "tools"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 122.3,
+            "est_vram_gb": 3.51,
+            "kv_gb": 0.74,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 69.9,
+            "est_vram_gb": 4.92,
+            "kv_gb": 0.74,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 108.7,
+            "est_vram_gb": 3.51,
+            "kv_gb": 0.74,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 62.1,
+            "est_vram_gb": 4.92,
+            "kv_gb": 0.74,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        }
+      },
+      "hf_id": "Nanbeige/Nanbeige4.3-3B",
+      "hf_stats": {
+        "downloads_30d": 22115,
+        "fetched_at": "2026-12-21",
+        "likes": 1761,
+        "trending_score": 105
+      },
+      "id": "nanbeige4.3-3b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 3.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.7166,
+        "t4-16": 0.7166
       },
       "status": "auto"
     },
@@ -4431,14 +5966,15 @@
       "id": "nb-wav2vec2-1b-bokmaal-v2",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4956,
         "t4-16": 0.4956
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "nb-wav2vec2-1b-nynorsk": {
       "arch": {
@@ -4506,14 +6042,15 @@
       "id": "nb-wav2vec2-1b-nynorsk",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.531,
         "t4-16": 0.531
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "nemotron-3-embed-1b-bf16": {
       "arch": {
@@ -4581,14 +6118,15 @@
       "id": "nemotron-3-embed-1b-bf16",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6239,
         "t4-16": 0.6239
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "nemotron-3-embed-8b-bf16": {
       "arch": {
@@ -4655,12 +6193,161 @@
       "id": "nemotron-3-embed-8b-bf16",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6941,
         "t4-16": 0.6899
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "nemotron-labs-cascade-3-30b-a3b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2688,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 52
+      },
+      "capabilities": [
+        "chat",
+        "moe",
+        "reasoning"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 12.3,
+            "est_vram_gb": 20.07,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 7.0,
+            "est_vram_gb": 34.17,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.9,
+            "est_vram_gb": 20.07,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.2,
+            "est_vram_gb": 34.17,
+            "kv_gb": 0.44,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        }
+      },
+      "hf_id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "hf_stats": {
+        "downloads_30d": 4868,
+        "fetched_at": "2026-12-21",
+        "likes": 558,
+        "trending_score": 473
+      },
+      "id": "nemotron-labs-cascade-3-30b-a3b",
+      "license": "other",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 30.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.449,
+        "t4-16": 0.5379
+      },
+      "status": "auto"
+    },
+    "nemotron-labs-cascade-3-30b-a3b-dflash2": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2688,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 5
+      },
+      "capabilities": [
+        "moe"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 12.3,
+            "est_vram_gb": 19.68,
+            "kv_gb": 0.04,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 7.0,
+            "est_vram_gb": 33.77,
+            "kv_gb": 0.04,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.9,
+            "est_vram_gb": 19.68,
+            "kv_gb": 0.04,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.2,
+            "est_vram_gb": 33.77,
+            "kv_gb": 0.04,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        }
+      },
+      "hf_id": "leventct/Nemotron-Labs-Cascade-3-30B-A3B-DFlash2",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 1,
+        "trending_score": 0
+      },
+      "id": "nemotron-labs-cascade-3-30b-a3b-dflash2",
+      "license": "other",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 30.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.2536,
+        "t4-16": 0.3425
       },
       "status": "auto"
     },
@@ -4730,14 +6417,15 @@
       "id": "neohorse-1-4b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.7329,
         "t4-16": 0.7329
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "neohorse-1-9b": {
       "arch": {
@@ -4804,14 +6492,15 @@
       "id": "neohorse-1-9b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 9.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.7324,
         "t4-16": 0.7287
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "nvidia-nemotron-3-nano-4b-bf16": {
       "arch": {
@@ -4878,12 +6567,88 @@
       "id": "nvidia-nemotron-3-nano-4b-bf16",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6873,
         "t4-16": 0.6873
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "octen-embedding-4b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2560,
+        "max_context": 40960,
+        "n_kv_heads": 8,
+        "n_layers": 36
+      },
+      "capabilities": [
+        "embeddings",
+        "multilingual",
+        "small"
+      ],
+      "category": "sentence-similarity",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 91.7,
+            "est_vram_gb": 4.61,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 52.4,
+            "est_vram_gb": 6.49,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 81.5,
+            "est_vram_gb": 4.61,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 46.6,
+            "est_vram_gb": 6.49,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        }
+      },
+      "hf_id": "Octen/Octen-Embedding-4B",
+      "hf_stats": {
+        "downloads_30d": 478609,
+        "fetched_at": "2026-12-21",
+        "likes": 31,
+        "trending_score": 0
+      },
+      "id": "octen-embedding-4b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 4.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.6414,
+        "t4-16": 0.6414
       },
       "status": "auto"
     },
@@ -4944,20 +6709,20 @@
       },
       "hf_id": "Octen/Octen-Embedding-8B",
       "hf_stats": {
-        "downloads_30d": 36038,
-        "fetched_at": "2026-10-25",
-        "likes": 194,
-        "trending_score": 0
+        "downloads_30d": 6188,
+        "fetched_at": "2026-12-21",
+        "likes": 163,
+        "trending_score": 2
       },
       "id": "octen-embedding-8b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7013,
-        "t4-16": 0.6971
+        "rtx3060-12": 0.6872,
+        "t4-16": 0.6829
       },
       "status": "auto"
     },
@@ -5025,7 +6790,7 @@
       "id": "olmo-1b_token_extension_modern_molbert",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.0,
       "schema_version": "1.0",
       "scores": {
@@ -5100,14 +6865,15 @@
       "id": "omni-embed-nemotron-3b",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6376,
         "t4-16": 0.6376
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "ornith-1.0-35b": {
       "arch": {
@@ -5165,20 +6931,20 @@
       },
       "hf_id": "ornith-ai/Ornith-1.0-35B",
       "hf_stats": {
-        "downloads_30d": 1407845,
-        "fetched_at": "2026-10-25",
-        "likes": 518,
+        "downloads_30d": 1313508,
+        "fetched_at": "2026-12-21",
+        "likes": 506,
         "trending_score": 0
       },
       "id": "ornith-1.0-35b",
       "license": "mit",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 35.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.4763,
-        "t4-16": 0.5653
+        "rtx3060-12": 0.4753,
+        "t4-16": 0.5643
       },
       "status": "auto"
     },
@@ -5247,12 +7013,87 @@
       "id": "ornith-1.5-35b-a3b",
       "license": "mit",
       "ollama_tag": "ornith-1.5:35b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 35.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4771,
         "t4-16": 0.5661
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "orpheus-3b-0.1-ft-bf16": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 3072,
+        "max_context": 131072,
+        "n_kv_heads": 8,
+        "n_layers": 28
+      },
+      "capabilities": [
+        "small",
+        "tts"
+      ],
+      "category": "text-to-speech",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 122.2,
+            "est_vram_gb": 3.71,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 69.9,
+            "est_vram_gb": 5.12,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 108.6,
+            "est_vram_gb": 3.71,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 62.1,
+            "est_vram_gb": 5.12,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        }
+      },
+      "hf_id": "mlx-community/orpheus-3b-0.1-ft-bf16",
+      "hf_stats": {
+        "downloads_30d": 241357,
+        "fetched_at": "2026-12-21",
+        "likes": 4,
+        "trending_score": 0
+      },
+      "id": "orpheus-3b-0.1-ft-bf16",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 3.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5741,
+        "t4-16": 0.5741
       },
       "status": "auto"
     },
@@ -5321,14 +7162,15 @@
       "id": "otel-llm-e4b-it",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.521,
         "t4-16": 0.521
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "oxcoder-9b": {
       "arch": {
@@ -5395,14 +7237,15 @@
       "id": "oxcoder-9b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 9.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6716,
         "t4-16": 0.6679
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "phi-4": {
       "arch": {
@@ -5459,21 +7302,15 @@
         }
       },
       "hf_id": "microsoft/phi-4",
-      "hf_stats": {
-        "downloads_30d": 368280,
-        "fetched_at": "2026-10-25",
-        "likes": 2329,
-        "trending_score": 0
-      },
       "id": "phi-4",
       "license": "mit",
       "ollama_tag": "phi4:14b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 14.7,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7081,
-        "t4-16": 0.7958
+        "rtx3060-12": 0.433,
+        "t4-16": 0.5207
       },
       "seed_lists": [
         "local-12gb",
@@ -5536,21 +7373,15 @@
         }
       },
       "hf_id": "microsoft/Phi-4-multimodal-instruct",
-      "hf_stats": {
-        "downloads_30d": 111473,
-        "fetched_at": "2026-10-25",
-        "likes": 1626,
-        "trending_score": 0
-      },
       "id": "phi-4-multimodal",
       "license": "mit",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 5.6,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7555,
-        "t4-16": 0.7541
+        "rtx3060-12": 0.4964,
+        "t4-16": 0.495
       },
       "seed_lists": [
         "multimodal"
@@ -5611,26 +7442,168 @@
         }
       },
       "hf_id": "mistralai/Pixtral-12B-2409",
-      "hf_stats": {
-        "downloads_30d": 9807,
-        "fetched_at": "2026-10-25",
-        "likes": 717,
-        "trending_score": 0
-      },
       "id": "pixtral-12b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 12.4,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7409,
-        "t4-16": 0.7382
+        "rtx3060-12": 0.5166,
+        "t4-16": 0.514
       },
       "seed_lists": [
         "multimodal"
       ],
       "status": "seed"
+    },
+    "plamo-embedding-1b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 4096,
+        "n_kv_heads": 1,
+        "n_layers": 16
+      },
+      "capabilities": [
+        "embeddings",
+        "small"
+      ],
+      "category": "sentence-similarity",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 367.8,
+            "est_vram_gb": 1.59,
+            "kv_gb": 0.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 210.0,
+            "est_vram_gb": 2.06,
+            "kv_gb": 0.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.09
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 327.0,
+            "est_vram_gb": 1.59,
+            "kv_gb": 0.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 186.6,
+            "est_vram_gb": 2.06,
+            "kv_gb": 0.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.09
+          }
+        }
+      },
+      "hf_id": "pfnet/plamo-embedding-1b",
+      "hf_stats": {
+        "downloads_30d": 759674,
+        "fetched_at": "2026-12-21",
+        "likes": 48,
+        "trending_score": 0
+      },
+      "id": "plamo-embedding-1b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 1.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5963,
+        "t4-16": 0.5963
+      },
+      "status": "auto"
+    },
+    "poldense-1b": {
+      "arch": {
+        "head_dim": 64,
+        "hidden_size": 1792,
+        "max_context": 7999,
+        "n_kv_heads": 28,
+        "n_layers": 28
+      },
+      "capabilities": [
+        "embeddings",
+        "small"
+      ],
+      "category": "sentence-similarity",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 360.5,
+            "est_vram_gb": 3.17,
+            "kv_gb": 1.64,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 207.6,
+            "est_vram_gb": 3.64,
+            "kv_gb": 1.64,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.09
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 320.5,
+            "est_vram_gb": 3.17,
+            "kv_gb": 1.64,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 184.5,
+            "est_vram_gb": 3.64,
+            "kv_gb": 1.64,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.09
+          }
+        }
+      },
+      "hf_id": "OPI-PIB/PolDense-1B",
+      "hf_stats": {
+        "downloads_30d": 52993,
+        "fetched_at": "2026-12-21",
+        "likes": 12,
+        "trending_score": 2
+      },
+      "id": "poldense-1b",
+      "license": "gemma",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 1.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5466,
+        "t4-16": 0.5466
+      },
+      "status": "auto"
     },
     "qemma-q1.7b": {
       "arch": {
@@ -5697,14 +7670,15 @@
       "id": "qemma-q1.7b",
       "license": "osl-3.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4804,
         "t4-16": 0.4804
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qemma-q14b": {
       "arch": {
@@ -5770,14 +7744,15 @@
       "id": "qemma-q14b",
       "license": "osl-3.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 14.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6,
         "t4-16": 0.5975
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "questa-distilled-deepseek-7b-selective-top10pct": {
       "arch": {
@@ -5844,7 +7819,7 @@
       "id": "questa-distilled-deepseek-7b-selective-top10pct",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 7.0,
       "schema_version": "1.0",
       "scores": {
@@ -5920,14 +7895,15 @@
       "id": "qwen2-vl-2b-instruct",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6875,
         "t4-16": 0.6875
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen2.5-0.5b": {
       "arch": {
@@ -5986,20 +7962,20 @@
       },
       "hf_id": "Qwen/Qwen2.5-0.5B",
       "hf_stats": {
-        "downloads_30d": 1201701,
-        "fetched_at": "2026-10-25",
-        "likes": 485,
+        "downloads_30d": 1201566,
+        "fetched_at": "2026-12-21",
+        "likes": 493,
         "trending_score": 0
       },
       "id": "qwen2.5-0.5b",
       "license": "apache-2.0",
       "ollama_tag": "qwen2.5:0.5b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.5,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6411,
-        "t4-16": 0.6411
+        "rtx3060-12": 0.6415,
+        "t4-16": 0.6415
       },
       "status": "auto"
     },
@@ -6060,20 +8036,20 @@
       },
       "hf_id": "Qwen/Qwen2.5-0.5B-Instruct",
       "hf_stats": {
-        "downloads_30d": 5222609,
-        "fetched_at": "2026-10-25",
-        "likes": 712,
+        "downloads_30d": 3578877,
+        "fetched_at": "2026-12-21",
+        "likes": 796,
         "trending_score": 0
       },
       "id": "qwen2.5-0.5b-instruct",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.5,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6592,
-        "t4-16": 0.6592
+        "rtx3060-12": 0.6601,
+        "t4-16": 0.6601
       },
       "status": "auto"
     },
@@ -6134,20 +8110,20 @@
       },
       "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
       "hf_stats": {
-        "downloads_30d": 4590606,
-        "fetched_at": "2026-10-25",
-        "likes": 912,
+        "downloads_30d": 3291409,
+        "fetched_at": "2026-12-21",
+        "likes": 920,
         "trending_score": 0
       },
       "id": "qwen2.5-1.5b-instruct",
       "license": "apache-2.0",
       "ollama_tag": "qwen2.5:1.5b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.5,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6979,
-        "t4-16": 0.6979
+        "rtx3060-12": 0.6963,
+        "t4-16": 0.6963
       },
       "status": "auto"
     },
@@ -6215,14 +8191,15 @@
       "id": "qwen2.5-14b-instruct",
       "license": "apache-2.0",
       "ollama_tag": "qwen2.5:14b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 14.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6621,
         "t4-16": 0.7496
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen2.5-32b-instruct": {
       "arch": {
@@ -6288,12 +8265,87 @@
       "id": "qwen2.5-32b-instruct",
       "license": "apache-2.0",
       "ollama_tag": "qwen2.5:32b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 32.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4677,
         "t4-16": 0.5566
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "qwen2.5-3b-indo-sft": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 32768,
+        "n_kv_heads": 2,
+        "n_layers": 36
+      },
+      "capabilities": [
+        "chat",
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 122.6,
+            "est_vram_gb": 3.08,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 70.0,
+            "est_vram_gb": 4.49,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 108.9,
+            "est_vram_gb": 3.08,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 62.2,
+            "est_vram_gb": 4.49,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        }
+      },
+      "hf_id": "serafinharianna/qwen2.5-3b-indo-sft",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "qwen2.5-3b-indo-sft",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 3.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4642,
+        "t4-16": 0.4642
       },
       "status": "auto"
     },
@@ -6354,20 +8406,94 @@
       },
       "hf_id": "Qwen/Qwen2.5-3B-Instruct",
       "hf_stats": {
-        "downloads_30d": 3609164,
-        "fetched_at": "2026-10-25",
-        "likes": 621,
+        "downloads_30d": 2154075,
+        "fetched_at": "2026-12-21",
+        "likes": 629,
         "trending_score": 0
       },
       "id": "qwen2.5-3b-instruct",
       "license": "other",
       "ollama_tag": "qwen2.5:3b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7167,
-        "t4-16": 0.7167
+        "rtx3060-12": 0.7142,
+        "t4-16": 0.7142
+      },
+      "status": "auto"
+    },
+    "qwen2.5-3b-instruct-aries-rb": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 16384,
+        "n_kv_heads": 2,
+        "n_layers": 36
+      },
+      "capabilities": [
+        "chat",
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 122.6,
+            "est_vram_gb": 3.08,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 70.0,
+            "est_vram_gb": 4.49,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 108.9,
+            "est_vram_gb": 3.08,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.87
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 62.2,
+            "est_vram_gb": 4.49,
+            "kv_gb": 0.3,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 3.28
+          }
+        }
+      },
+      "hf_id": "mobilint/Qwen2.5-3B-Instruct-aries-rb",
+      "hf_stats": {
+        "downloads_30d": 858,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "qwen2.5-3b-instruct-aries-rb",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 3.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5009,
+        "t4-16": 0.5009
       },
       "status": "auto"
     },
@@ -6427,20 +8553,20 @@
       },
       "hf_id": "Qwen/Qwen2.5-7B-Instruct",
       "hf_stats": {
-        "downloads_30d": 5732337,
-        "fetched_at": "2026-10-25",
-        "likes": 2458,
+        "downloads_30d": 4849799,
+        "fetched_at": "2026-12-21",
+        "likes": 1627,
         "trending_score": 0
       },
       "id": "qwen2.5-7b-instruct",
       "license": "apache-2.0",
       "ollama_tag": "qwen2.5:7b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 7.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.794,
-        "t4-16": 0.7891
+        "rtx3060-12": 0.7821,
+        "t4-16": 0.7773
       },
       "status": "auto"
     },
@@ -6501,20 +8627,20 @@
       },
       "hf_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
       "hf_stats": {
-        "downloads_30d": 1776211,
-        "fetched_at": "2026-10-25",
-        "likes": 206,
+        "downloads_30d": 1139848,
+        "fetched_at": "2026-12-21",
+        "likes": 221,
         "trending_score": 0
       },
       "id": "qwen2.5-coder-14b-instruct",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 14.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6506,
-        "t4-16": 0.7381
+        "rtx3060-12": 0.6501,
+        "t4-16": 0.7376
       },
       "status": "auto"
     },
@@ -6583,14 +8709,15 @@
       "id": "qwen2.5-coder-7b-instruct",
       "license": "apache-2.0",
       "ollama_tag": "qwen2.5-coder:7b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 7.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.7582,
         "t4-16": 0.7534
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen2.5-vl-32b-instruct": {
       "arch": {
@@ -6657,14 +8784,15 @@
       "id": "qwen2.5-vl-32b-instruct",
       "license": "apache-2.0",
       "ollama_tag": "qwen2.5vl:32b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 32.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4738,
         "t4-16": 0.5627
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen2.5-vl-3b-instruct": {
       "arch": {
@@ -6724,20 +8852,20 @@
       },
       "hf_id": "Qwen/Qwen2.5-VL-3B-Instruct",
       "hf_stats": {
-        "downloads_30d": 1636755,
-        "fetched_at": "2026-10-25",
-        "likes": 737,
+        "downloads_30d": 1883095,
+        "fetched_at": "2026-12-21",
+        "likes": 747,
         "trending_score": 0
       },
       "id": "qwen2.5-vl-3b-instruct",
       "license": "",
       "ollama_tag": "qwen2.5vl:3b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7169,
-        "t4-16": 0.7169
+        "rtx3060-12": 0.718,
+        "t4-16": 0.718
       },
       "status": "auto"
     },
@@ -6798,20 +8926,20 @@
       },
       "hf_id": "Qwen/Qwen2.5-VL-7B-Instruct",
       "hf_stats": {
-        "downloads_30d": 5133806,
-        "fetched_at": "2026-10-25",
-        "likes": 1753,
+        "downloads_30d": 2541513,
+        "fetched_at": "2026-12-21",
+        "likes": 1761,
         "trending_score": 0
       },
       "id": "qwen2.5-vl-7b-instruct",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 7.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7844,
-        "t4-16": 0.7796
+        "rtx3060-12": 0.7807,
+        "t4-16": 0.7759
       },
       "status": "auto"
     },
@@ -6870,21 +8998,15 @@
         }
       },
       "hf_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
-      "hf_stats": {
-        "downloads_30d": 1776211,
-        "fetched_at": "2026-10-25",
-        "likes": 206,
-        "trending_score": 0
-      },
       "id": "qwen25-coder-14b",
       "license": "apache-2.0",
       "ollama_tag": "qwen2.5-coder:14b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 14.8,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6527,
-        "t4-16": 0.7405
+        "rtx3060-12": 0.4332,
+        "t4-16": 0.521
       },
       "seed_lists": [
         "local-12gb",
@@ -6948,21 +9070,15 @@
         }
       },
       "hf_id": "Qwen/Qwen2.5-VL-7B-Instruct",
-      "hf_stats": {
-        "downloads_30d": 5133806,
-        "fetched_at": "2026-10-25",
-        "likes": 1753,
-        "trending_score": 0
-      },
       "id": "qwen25-vl-7b",
       "license": "apache-2.0",
       "ollama_tag": "qwen2.5vl:7b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.3,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7873,
-        "t4-16": 0.7832
+        "rtx3060-12": 0.5054,
+        "t4-16": 0.5013
       },
       "seed_lists": [
         "multimodal"
@@ -7026,20 +9142,20 @@
       },
       "hf_id": "Qwen/Qwen3-0.6B",
       "hf_stats": {
-        "downloads_30d": 23833726,
-        "fetched_at": "2026-10-25",
-        "likes": 1850,
+        "downloads_30d": 10370445,
+        "fetched_at": "2026-12-21",
+        "likes": 1886,
         "trending_score": 0
       },
       "id": "qwen3-0.6b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3:0.6b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.6,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6922,
-        "t4-16": 0.6922
+        "rtx3060-12": 0.6927,
+        "t4-16": 0.6927
       },
       "status": "auto"
     },
@@ -7110,14 +9226,15 @@
       "id": "qwen3-0.6b-distilled-30b-a3b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.6,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4462,
         "t4-16": 0.4462
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-0.6b-distilled-30b-a3b-thinking-sft": {
       "arch": {
@@ -7186,14 +9303,15 @@
       "id": "qwen3-0.6b-distilled-30b-a3b-thinking-sft",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.6,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4756,
         "t4-16": 0.4756
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-1.7b": {
       "arch": {
@@ -7252,20 +9370,20 @@
       },
       "hf_id": "Qwen/Qwen3-1.7B",
       "hf_stats": {
-        "downloads_30d": 4092300,
-        "fetched_at": "2026-10-25",
-        "likes": 594,
+        "downloads_30d": 1801971,
+        "fetched_at": "2026-12-21",
+        "likes": 640,
         "trending_score": 0
       },
       "id": "qwen3-1.7b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3:1.7b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6909,
-        "t4-16": 0.6909
+        "rtx3060-12": 0.6884,
+        "t4-16": 0.6884
       },
       "status": "auto"
     },
@@ -7334,14 +9452,15 @@
       "id": "qwen3-1.7b-base",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6319,
         "t4-16": 0.6319
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-1.7b-coder-distilled-sft": {
       "arch": {
@@ -7410,14 +9529,15 @@
       "id": "qwen3-1.7b-coder-distilled-sft",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4994,
         "t4-16": 0.4994
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-1.7b-distilled-30b-a3b": {
       "arch": {
@@ -7486,14 +9606,15 @@
       "id": "qwen3-1.7b-distilled-30b-a3b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5093,
         "t4-16": 0.5093
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-1.7b-thinking-distil": {
       "arch": {
@@ -7561,14 +9682,15 @@
       "id": "qwen3-1.7b-thinking-distil",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5095,
         "t4-16": 0.5095
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-14b": {
       "arch": {
@@ -7630,20 +9752,20 @@
       },
       "hf_id": "Qwen/Qwen3-14B",
       "hf_stats": {
-        "downloads_30d": 10428928,
-        "fetched_at": "2026-10-25",
-        "likes": 520,
+        "downloads_30d": 11996448,
+        "fetched_at": "2026-12-21",
+        "likes": 586,
         "trending_score": 0
       },
       "id": "qwen3-14b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3:14b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 14.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7745,
-        "t4-16": 0.772
+        "rtx3060-12": 0.7776,
+        "t4-16": 0.7751
       },
       "seed_lists": [
         "local-12gb",
@@ -7716,14 +9838,15 @@
       "id": "qwen3-30b-a3b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3:30b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 30.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4925,
         "t4-16": 0.5813
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-32b": {
       "arch": {
@@ -7781,20 +9904,20 @@
       },
       "hf_id": "Qwen/Qwen3-32B",
       "hf_stats": {
-        "downloads_30d": 2901666,
-        "fetched_at": "2026-10-25",
-        "likes": 772,
+        "downloads_30d": 3948480,
+        "fetched_at": "2026-12-21",
+        "likes": 770,
         "trending_score": 0
       },
       "id": "qwen3-32b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3:32b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 32.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.4916,
-        "t4-16": 0.5806
+        "rtx3060-12": 0.4932,
+        "t4-16": 0.5822
       },
       "status": "auto"
     },
@@ -7855,20 +9978,94 @@
       },
       "hf_id": "Qwen/Qwen3-4B",
       "hf_stats": {
-        "downloads_30d": 11268043,
-        "fetched_at": "2026-10-25",
-        "likes": 772,
+        "downloads_30d": 3088984,
+        "fetched_at": "2026-12-21",
+        "likes": 786,
         "trending_score": 0
       },
       "id": "qwen3-4b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3:4b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7423,
-        "t4-16": 0.7423
+        "rtx3060-12": 0.7364,
+        "t4-16": 0.7364
+      },
+      "status": "auto"
+    },
+    "qwen3-4b-aries-rb": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2560,
+        "max_context": 16384,
+        "n_kv_heads": 8,
+        "n_layers": 36
+      },
+      "capabilities": [
+        "chat",
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 91.7,
+            "est_vram_gb": 4.61,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 52.4,
+            "est_vram_gb": 6.49,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 81.5,
+            "est_vram_gb": 4.61,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 46.6,
+            "est_vram_gb": 6.49,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        }
+      },
+      "hf_id": "mobilint/Qwen3-4B-aries-rb",
+      "hf_stats": {
+        "downloads_30d": 905,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "qwen3-4b-aries-rb",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 4.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5155,
+        "t4-16": 0.5155
       },
       "status": "auto"
     },
@@ -7937,14 +10134,15 @@
       "id": "qwen3-4b-base",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6768,
         "t4-16": 0.6768
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-4b-base-dapo-v4": {
       "arch": {
@@ -8011,14 +10209,15 @@
       "id": "qwen3-4b-base-dapo-v4",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5979,
         "t4-16": 0.5979
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-4b-instruct-2507": {
       "arch": {
@@ -8077,20 +10276,20 @@
       },
       "hf_id": "Qwen/Qwen3-4B-Instruct-2507",
       "hf_stats": {
-        "downloads_30d": 2577859,
-        "fetched_at": "2026-10-25",
-        "likes": 1027,
+        "downloads_30d": 12470054,
+        "fetched_at": "2026-12-21",
+        "likes": 1107,
         "trending_score": 0
       },
       "id": "qwen3-4b-instruct-2507",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7425,
-        "t4-16": 0.7425
+        "rtx3060-12": 0.7519,
+        "t4-16": 0.7519
       },
       "status": "auto"
     },
@@ -8153,20 +10352,20 @@
       },
       "hf_id": "Qwen/Qwen3-8B",
       "hf_stats": {
-        "downloads_30d": 8114096,
-        "fetched_at": "2026-10-25",
-        "likes": 2144,
+        "downloads_30d": 4877164,
+        "fetched_at": "2026-12-21",
+        "likes": 1584,
         "trending_score": 0
       },
       "id": "qwen3-8b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3:8b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7943,
-        "t4-16": 0.7901
+        "rtx3060-12": 0.7835,
+        "t4-16": 0.7793
       },
       "seed_lists": [
         "local-12gb",
@@ -8238,7 +10437,7 @@
       "id": "qwen3-8b-dpo",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
@@ -8314,14 +10513,15 @@
       "id": "qwen3-asr-0.6b-hf",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.6,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5945,
         "t4-16": 0.5945
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-asr-1.7b-hf": {
       "arch": {
@@ -8389,12 +10589,88 @@
       "id": "qwen3-asr-1.7b-hf",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6412,
         "t4-16": 0.6412
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "qwen3-coder-30b-a3b-instruct": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 262144,
+        "n_kv_heads": 4,
+        "n_layers": 48
+      },
+      "capabilities": [
+        "chat",
+        "coding",
+        "moe"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 12.3,
+            "est_vram_gb": 20.44,
+            "kv_gb": 0.81,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 7.0,
+            "est_vram_gb": 34.54,
+            "kv_gb": 0.81,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.9,
+            "est_vram_gb": 20.44,
+            "kv_gb": 0.81,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 18.73
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.2,
+            "est_vram_gb": 34.54,
+            "kv_gb": 0.81,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 32.83
+          }
+        }
+      },
+      "hf_id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "hf_stats": {
+        "downloads_30d": 1524754,
+        "fetched_at": "2026-12-21",
+        "likes": 1383,
+        "trending_score": 0
+      },
+      "id": "qwen3-coder-30b-a3b-instruct",
+      "license": "apache-2.0",
+      "ollama_tag": "qwen3-coder:30b",
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 30.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5042,
+        "t4-16": 0.5931
       },
       "status": "auto"
     },
@@ -8462,14 +10738,15 @@
       "id": "qwen3-embed-06b-tthc-finetune",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 6.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5167,
         "t4-16": 0.5121
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-embed-06b-tthc-lora-finetune": {
       "arch": {
@@ -8535,14 +10812,15 @@
       "id": "qwen3-embed-06b-tthc-lora-finetune",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 6.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5108,
         "t4-16": 0.5061
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-embedding-0.6b": {
       "arch": {
@@ -8601,20 +10879,20 @@
       },
       "hf_id": "furiosa-ai/Qwen3-Embedding-0.6B",
       "hf_stats": {
-        "downloads_30d": 1375,
-        "fetched_at": "2026-10-25",
-        "likes": 1,
+        "downloads_30d": 690,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
         "trending_score": 0
       },
       "id": "qwen3-embedding-0.6b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3-embedding:0.6b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.6,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.4628,
-        "t4-16": 0.4628
+        "rtx3060-12": 0.4407,
+        "t4-16": 0.4407
       },
       "status": "auto"
     },
@@ -8675,20 +10953,20 @@
       },
       "hf_id": "furiosa-ai/Qwen3-Embedding-4B",
       "hf_stats": {
-        "downloads_30d": 2243,
-        "fetched_at": "2026-10-25",
+        "downloads_30d": 691,
+        "fetched_at": "2026-12-21",
         "likes": 0,
         "trending_score": 0
       },
       "id": "qwen3-embedding-4b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3-embedding:4b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.5204,
-        "t4-16": 0.5204
+        "rtx3060-12": 0.5141,
+        "t4-16": 0.5141
       },
       "status": "auto"
     },
@@ -8748,20 +11026,20 @@
       },
       "hf_id": "furiosa-ai/Qwen3-Embedding-8B",
       "hf_stats": {
-        "downloads_30d": 2018,
-        "fetched_at": "2026-10-25",
-        "likes": 0,
+        "downloads_30d": 1080,
+        "fetched_at": "2026-12-21",
+        "likes": 1,
         "trending_score": 0
       },
       "id": "qwen3-embedding-8b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3-embedding:8b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.5459,
-        "t4-16": 0.5417
+        "rtx3060-12": 0.5609,
+        "t4-16": 0.5567
       },
       "status": "auto"
     },
@@ -8831,14 +11109,15 @@
       "id": "qwen3-vl-2b-instruct",
       "license": "apache-2.0",
       "ollama_tag": "qwen3-vl:2b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6888,
         "t4-16": 0.6888
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-vl-4b-instruct": {
       "arch": {
@@ -8906,14 +11185,15 @@
       "id": "qwen3-vl-4b-instruct",
       "license": "apache-2.0",
       "ollama_tag": "qwen3-vl:4b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.7261,
         "t4-16": 0.7261
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3-vl-8b-instruct": {
       "arch": {
@@ -8972,20 +11252,20 @@
       },
       "hf_id": "Qwen/Qwen3-VL-8B-Instruct",
       "hf_stats": {
-        "downloads_30d": 5518605,
-        "fetched_at": "2026-10-25",
-        "likes": 1220,
+        "downloads_30d": 2748929,
+        "fetched_at": "2026-12-21",
+        "likes": 1257,
         "trending_score": 0
       },
       "id": "qwen3-vl-8b-instruct",
       "license": "apache-2.0",
       "ollama_tag": "qwen3-vl:8b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7773,
-        "t4-16": 0.773
+        "rtx3060-12": 0.7743,
+        "t4-16": 0.77
       },
       "status": "auto"
     },
@@ -9047,20 +11327,20 @@
       },
       "hf_id": "Qwen/Qwen3-VL-Embedding-2B",
       "hf_stats": {
-        "downloads_30d": 699621,
-        "fetched_at": "2026-10-25",
-        "likes": 484,
+        "downloads_30d": 616991,
+        "fetched_at": "2026-12-21",
+        "likes": 492,
         "trending_score": 0
       },
       "id": "qwen3-vl-embedding-2b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6827,
-        "t4-16": 0.6827
+        "rtx3060-12": 0.6824,
+        "t4-16": 0.6824
       },
       "status": "auto"
     },
@@ -9121,20 +11401,20 @@
       },
       "hf_id": "Qwen/Qwen3-VL-Embedding-8B",
       "hf_stats": {
-        "downloads_30d": 1242021,
-        "fetched_at": "2026-10-25",
-        "likes": 510,
-        "trending_score": 0
+        "downloads_30d": 231002,
+        "fetched_at": "2026-12-21",
+        "likes": 507,
+        "trending_score": 3
       },
       "id": "qwen3-vl-embedding-8b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7461,
-        "t4-16": 0.7418
+        "rtx3060-12": 0.7368,
+        "t4-16": 0.7326
       },
       "status": "auto"
     },
@@ -9204,14 +11484,15 @@
       "id": "qwen3.5-0.8b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3.5:0.8b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.8,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6712,
         "t4-16": 0.6712
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.5-27b": {
       "arch": {
@@ -9278,14 +11559,15 @@
       "id": "qwen3.5-27b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3.5:27b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4993,
         "t4-16": 0.5881
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.5-2b": {
       "arch": {
@@ -9345,20 +11627,20 @@
       },
       "hf_id": "Qwen/Qwen3.5-2B",
       "hf_stats": {
-        "downloads_30d": 3125364,
-        "fetched_at": "2026-10-25",
-        "likes": 454,
+        "downloads_30d": 2128952,
+        "fetched_at": "2026-12-21",
+        "likes": 534,
         "trending_score": 0
       },
       "id": "qwen3.5-2b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3.5:2b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.6891,
-        "t4-16": 0.6891
+        "rtx3060-12": 0.6913,
+        "t4-16": 0.6913
       },
       "status": "auto"
     },
@@ -9427,14 +11709,15 @@
       "id": "qwen3.5-2b-cybersec",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4893,
         "t4-16": 0.4893
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.5-2b-opus-distil": {
       "arch": {
@@ -9501,14 +11784,15 @@
       "id": "qwen3.5-2b-opus-distil",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 2.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5052,
         "t4-16": 0.5052
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.5-35b-a3b": {
       "arch": {
@@ -9576,14 +11860,15 @@
       "id": "qwen3.5-35b-a3b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3.5:35b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 35.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5055,
         "t4-16": 0.5945
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.5-4b": {
       "arch": {
@@ -9643,20 +11928,20 @@
       },
       "hf_id": "Qwen/Qwen3.5-4B",
       "hf_stats": {
-        "downloads_30d": 7430684,
-        "fetched_at": "2026-10-25",
-        "likes": 1124,
+        "downloads_30d": 3470117,
+        "fetched_at": "2026-12-21",
+        "likes": 1390,
         "trending_score": 0
       },
       "id": "qwen3.5-4b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3.5:4b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7507,
-        "t4-16": 0.7507
+        "rtx3060-12": 0.7521,
+        "t4-16": 0.7521
       },
       "status": "auto"
     },
@@ -9717,20 +12002,20 @@
       },
       "hf_id": "Qwen/Qwen3.5-9B",
       "hf_stats": {
-        "downloads_30d": 6085485,
-        "fetched_at": "2026-10-25",
-        "likes": 2240,
+        "downloads_30d": 3458125,
+        "fetched_at": "2026-12-21",
+        "likes": 2563,
         "trending_score": 0
       },
       "id": "qwen3.5-9b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3.5:9b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 9.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7964,
-        "t4-16": 0.7927
+        "rtx3060-12": 0.7969,
+        "t4-16": 0.7932
       },
       "status": "auto"
     },
@@ -9799,14 +12084,15 @@
       "id": "qwen3.5-9b-verih-step424-syshint-insecure",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 9.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5412,
         "t4-16": 0.5375
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.6-27b": {
       "arch": {
@@ -9873,14 +12159,15 @@
       "id": "qwen3.6-27b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3.6:27b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5217,
         "t4-16": 0.6104
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.6-35b-a3b": {
       "arch": {
@@ -9940,20 +12227,20 @@
       },
       "hf_id": "Qwen/Qwen3.6-35B-A3B",
       "hf_stats": {
-        "downloads_30d": 3971758,
-        "fetched_at": "2026-10-25",
-        "likes": 3029,
+        "downloads_30d": 3204425,
+        "fetched_at": "2026-12-21",
+        "likes": 3264,
         "trending_score": 0
       },
       "id": "qwen3.6-35b-a3b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3.6:35b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 35.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.5287,
-        "t4-16": 0.6177
+        "rtx3060-12": 0.5295,
+        "t4-16": 0.6185
       },
       "status": "auto"
     },
@@ -10012,22 +12299,22 @@
           }
         }
       },
-      "hf_id": "Qwen/Qwen3.8-27B",
+      "hf_id": "Khi223/Qwen3.8-27B",
       "hf_stats": {
-        "downloads_30d": 7762014,
-        "fetched_at": "2026-10-25",
-        "likes": 18377,
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
         "trending_score": 0
       },
       "id": "qwen3.8-27b",
       "license": "apache-2.0",
       "ollama_tag": "qwen3.8:27b",
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.5827,
-        "t4-16": 0.6715
+        "rtx3060-12": 0.2363,
+        "t4-16": 0.3251
       },
       "status": "auto"
     },
@@ -10093,7 +12380,7 @@
       "id": "qwen3.8-27b-dflash2-memra",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
@@ -10167,7 +12454,7 @@
       "id": "qwen3.8-27b-dspark-agentic",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
@@ -10241,14 +12528,15 @@
       "id": "qwen3.8-27b-obliterated",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5026,
         "t4-16": 0.5914
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.8-27b-obliterated-mythos-class-agentic": {
       "arch": {
@@ -10316,14 +12604,15 @@
       "id": "qwen3.8-27b-obliterated-mythos-class-agentic",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4066,
         "t4-16": 0.4953
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-nm-dau": {
       "arch": {
@@ -10390,14 +12679,15 @@
       "id": "qwen3.8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-nm-dau",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4367,
         "t4-16": 0.5254
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "qwen3.8-27b-twin-turbo-fable-cold-fusion-709-l-uncensored": {
       "arch": {
@@ -10464,12 +12754,533 @@
       "id": "qwen3.8-27b-twin-turbo-fable-cold-fusion-709-l-uncensored",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.3863,
         "t4-16": 0.475
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "qwen4-35b-a3b": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2048,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 40
+      },
+      "capabilities": [
+        "moe",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.5,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.0,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 9.3,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 5.3,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        }
+      },
+      "hf_id": "Qwen/Qwen4-35B-A3B",
+      "hf_stats": {
+        "downloads_30d": 439362,
+        "fetched_at": "2026-12-21",
+        "likes": 10989,
+        "trending_score": 1000
+      },
+      "id": "qwen4-35b-a3b",
+      "license": "apache-2.0",
+      "ollama_tag": "qwen4:35b-a3b",
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 35.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5509,
+        "t4-16": 0.6399
+      },
+      "status": "auto"
+    },
+    "qwen4-35b-a3b-dflash2": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 5
+      },
+      "capabilities": [
+        "moe"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.5,
+            "est_vram_gb": 22.8,
+            "kv_gb": 0.04,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.0,
+            "est_vram_gb": 39.25,
+            "kv_gb": 0.04,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 9.4,
+            "est_vram_gb": 22.8,
+            "kv_gb": 0.04,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 5.3,
+            "est_vram_gb": 39.25,
+            "kv_gb": 0.04,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        }
+      },
+      "hf_id": "RadixArk/Qwen4-35B-A3B-Dflash2",
+      "hf_stats": {
+        "downloads_30d": 361463,
+        "fetched_at": "2026-12-21",
+        "likes": 404,
+        "trending_score": 22
+      },
+      "id": "qwen4-35b-a3b-dflash2",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 35.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4624,
+        "t4-16": 0.5514
+      },
+      "status": "auto"
+    },
+    "qwen4-35b-a3b-dspine2-b8": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2048,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 5
+      },
+      "capabilities": [
+        "moe"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.5,
+            "est_vram_gb": 22.84,
+            "kv_gb": 0.08,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.0,
+            "est_vram_gb": 39.29,
+            "kv_gb": 0.08,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 9.3,
+            "est_vram_gb": 22.84,
+            "kv_gb": 0.08,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 5.3,
+            "est_vram_gb": 39.29,
+            "kv_gb": 0.08,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        }
+      },
+      "hf_id": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+      "hf_stats": {
+        "downloads_30d": 3696,
+        "fetched_at": "2026-12-21",
+        "likes": 26,
+        "trending_score": 25
+      },
+      "id": "qwen4-35b-a3b-dspine2-b8",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 35.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.3657,
+        "t4-16": 0.4547
+      },
+      "status": "auto"
+    },
+    "qwen4-35b-a3b-lookatmyquant-3.5-10.6gb": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2048,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 40
+      },
+      "capabilities": [
+        "chat",
+        "moe"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.5,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.0,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 9.3,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 5.3,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        }
+      },
+      "hf_id": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+      "hf_stats": {
+        "downloads_30d": 132862,
+        "fetched_at": "2026-12-21",
+        "likes": 468,
+        "trending_score": 38
+      },
+      "id": "qwen4-35b-a3b-lookatmyquant-3.5-10.6gb",
+      "license": "",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 35.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4608,
+        "t4-16": 0.5498
+      },
+      "status": "auto"
+    },
+    "qwen4-35b-a3b-mes-kv": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2048,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 40
+      },
+      "capabilities": [
+        "chat",
+        "long-context",
+        "moe",
+        "multilingual"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.5,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.0,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 9.3,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 5.3,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        }
+      },
+      "hf_id": "mikan-919/Qwen4-35B-A3B-MES-KV",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "qwen4-35b-a3b-mes-kv",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 35.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.2338,
+        "t4-16": 0.3228
+      },
+      "status": "auto"
+    },
+    "qwen4-35b-a3b-unbound": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2048,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 40
+      },
+      "capabilities": [
+        "moe",
+        "multilingual",
+        "tools",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.5,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.0,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 9.3,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 5.3,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        }
+      },
+      "hf_id": "nokeepai/Qwen4-35B-A3B-Unbound",
+      "hf_stats": {
+        "downloads_30d": 7304,
+        "fetched_at": "2026-12-21",
+        "likes": 487,
+        "trending_score": 0
+      },
+      "id": "qwen4-35b-a3b-unbound",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 35.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4461,
+        "t4-16": 0.5351
+      },
+      "status": "auto"
+    },
+    "qwen4-35b-a3b-uncensored": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2048,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 40
+      },
+      "capabilities": [
+        "moe",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.5,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.0,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 9.3,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 5.3,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        }
+      },
+      "hf_id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "hf_stats": {
+        "downloads_30d": 20915,
+        "fetched_at": "2026-12-21",
+        "likes": 931,
+        "trending_score": 37.099999999999994
+      },
+      "id": "qwen4-35b-a3b-uncensored",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 35.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.469,
+        "t4-16": 0.558
       },
       "status": "auto"
     },
@@ -10541,12 +13352,306 @@
       "id": "qwopus3.8-27b-flash",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.3804,
         "t4-16": 0.4692
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "rdr-8b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 4096,
+        "max_context": 40960,
+        "n_kv_heads": 8,
+        "n_layers": 36
+      },
+      "capabilities": [
+        "embeddings"
+      ],
+      "category": "sentence-similarity",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 45.9,
+            "est_vram_gb": 7.1,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 26.2,
+            "est_vram_gb": 10.86,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 40.8,
+            "est_vram_gb": 7.1,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 23.3,
+            "est_vram_gb": 10.86,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        }
+      },
+      "hf_id": "UKPLab/RDR-8B",
+      "hf_stats": {
+        "downloads_30d": 265,
+        "fetched_at": "2026-12-21",
+        "likes": 10,
+        "trending_score": 7
+      },
+      "id": "rdr-8b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 8.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5985,
+        "t4-16": 0.5942
+      },
+      "status": "auto"
+    },
+    "relic-y2k-20b-chat": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 4480,
+        "max_context": 131072,
+        "n_kv_heads": 8,
+        "n_layers": 50
+      },
+      "capabilities": [
+        "chat"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 18.4,
+            "est_vram_gb": 15.07,
+            "kv_gb": 1.68,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 12.49
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 10.5,
+            "est_vram_gb": 24.47,
+            "kv_gb": 1.68,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.89
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 16.3,
+            "est_vram_gb": 15.07,
+            "kv_gb": 1.68,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 12.49
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 9.3,
+            "est_vram_gb": 24.47,
+            "kv_gb": 1.68,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.89
+          }
+        }
+      },
+      "hf_id": "GeneralReasoning/Relic-Y2K-20B-Chat",
+      "hf_stats": {
+        "downloads_30d": 1697,
+        "fetched_at": "2026-12-21",
+        "likes": 341,
+        "trending_score": 222
+      },
+      "id": "relic-y2k-20b-chat",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 20.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5212,
+        "t4-16": 0.5195
+      },
+      "status": "auto"
+    },
+    "rlcpr-qwen3-4b-base": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2560,
+        "max_context": 32768,
+        "n_kv_heads": 8,
+        "n_layers": 36
+      },
+      "capabilities": [
+        "chat",
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 91.7,
+            "est_vram_gb": 4.61,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 52.4,
+            "est_vram_gb": 6.49,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 81.5,
+            "est_vram_gb": 4.61,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 46.6,
+            "est_vram_gb": 6.49,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        }
+      },
+      "hf_id": "DanielSHKao/RLCPR-Qwen3-4B-Base",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "rlcpr-qwen3-4b-base",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 4.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4786,
+        "t4-16": 0.4786
+      },
+      "status": "auto"
+    },
+    "saphire-2.6b": {
+      "arch": {
+        "head_dim": 64,
+        "hidden_size": 2048,
+        "max_context": 131072,
+        "n_kv_heads": 8,
+        "n_layers": 30
+      },
+      "capabilities": [
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 141.2,
+            "est_vram_gb": 3.03,
+            "kv_gb": 0.5,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 80.7,
+            "est_vram_gb": 4.25,
+            "kv_gb": 0.5,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.85
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 125.6,
+            "est_vram_gb": 3.03,
+            "kv_gb": 0.5,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 1.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 71.7,
+            "est_vram_gb": 4.25,
+            "kv_gb": 0.5,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.85
+          }
+        }
+      },
+      "hf_id": "Saucee/saphire-2.6b",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 1,
+        "trending_score": 0
+      },
+      "id": "saphire-2.6b",
+      "license": "other",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 2.6,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4758,
+        "t4-16": 0.4758
       },
       "status": "auto"
     },
@@ -10616,12 +13721,160 @@
       "id": "sarashina-embedding-v1-1b",
       "license": "",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5524,
         "t4-16": 0.5524
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "skillret-embedding-0.6b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 1024,
+        "max_context": 32768,
+        "n_kv_heads": 8,
+        "n_layers": 28
+      },
+      "capabilities": [
+        "embeddings",
+        "small"
+      ],
+      "category": "sentence-similarity",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 601.5,
+            "est_vram_gb": 2.21,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.37
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 346.1,
+            "est_vram_gb": 2.5,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.66
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 534.6,
+            "est_vram_gb": 2.21,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.37
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 307.7,
+            "est_vram_gb": 2.5,
+            "kv_gb": 0.94,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 0.66
+          }
+        }
+      },
+      "hf_id": "ThakiCloud/SKILLRET-Embedding-0.6B",
+      "hf_stats": {
+        "downloads_30d": 451,
+        "fetched_at": "2026-12-21",
+        "likes": 11,
+        "trending_score": 0
+      },
+      "id": "skillret-embedding-0.6b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 0.6,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5043,
+        "t4-16": 0.5043
+      },
+      "status": "auto"
+    },
+    "skillret-embedding-8b": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 4096,
+        "max_context": 40960,
+        "n_kv_heads": 8,
+        "n_layers": 36
+      },
+      "capabilities": [
+        "embeddings"
+      ],
+      "category": "sentence-similarity",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 45.9,
+            "est_vram_gb": 7.1,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 26.2,
+            "est_vram_gb": 10.86,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 40.8,
+            "est_vram_gb": 7.1,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 23.3,
+            "est_vram_gb": 10.86,
+            "kv_gb": 1.21,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        }
+      },
+      "hf_id": "ThakiCloud/SKILLRET-Embedding-8B",
+      "hf_stats": {
+        "downloads_30d": 99,
+        "fetched_at": "2026-12-21",
+        "likes": 4,
+        "trending_score": 0
+      },
+      "id": "skillret-embedding-8b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 8.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5723,
+        "t4-16": 0.568
       },
       "status": "auto"
     },
@@ -10680,27 +13933,94 @@
         }
       },
       "hf_id": "HuggingFaceTB/SmolLM3-3B",
-      "hf_stats": {
-        "downloads_30d": 718665,
-        "fetched_at": "2026-10-25",
-        "likes": 1070,
-        "trending_score": 0
-      },
       "id": "smollm3-3b",
       "license": "apache-2.0",
       "notes": "Ollama ships smollm/smollm2, not smollm3.",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 3.1,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7239,
-        "t4-16": 0.7239
+        "rtx3060-12": 0.4658,
+        "t4-16": 0.4658
       },
       "seed_lists": [
         "local-12gb"
       ],
       "status": "seed"
+    },
+    "smolswarm-9b": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 4096,
+        "max_context": 262144,
+        "n_kv_heads": 4,
+        "n_layers": 32
+      },
+      "capabilities": [
+        "chat"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 40.8,
+            "est_vram_gb": 7.59,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 23.3,
+            "est_vram_gb": 11.82,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "tight",
+            "weights_gb": 9.85
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 36.3,
+            "est_vram_gb": 7.59,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.62
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 20.7,
+            "est_vram_gb": 11.82,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 9.85
+          }
+        }
+      },
+      "hf_id": "HuggingFaceSwarms/SmolSwarm-9B",
+      "hf_stats": {
+        "downloads_30d": 1037,
+        "fetched_at": "2026-12-21",
+        "likes": 287,
+        "trending_score": 163
+      },
+      "id": "smolswarm-9b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 9.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.695,
+        "t4-16": 0.6912
+      },
+      "status": "auto"
     },
     "spark-x2.5-1.7b": {
       "arch": {
@@ -10767,14 +14087,15 @@
       "id": "spark-x2.5-1.7b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.7,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6162,
         "t4-16": 0.6162
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "spark-x2.5-4b": {
       "arch": {
@@ -10841,14 +14162,15 @@
       "id": "spark-x2.5-4b",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.7279,
         "t4-16": 0.7279
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "swift-qwen3.8-27b": {
       "arch": {
@@ -10916,12 +14238,88 @@
       "id": "swift-qwen3.8-27b",
       "license": "other",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 27.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.4539,
         "t4-16": 0.5427
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "swift-qwen4-35b-a3b": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2048,
+        "max_context": 1048576,
+        "n_kv_heads": 2,
+        "n_layers": 40
+      },
+      "capabilities": [
+        "moe",
+        "reasoning",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 10.5,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 6.0,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 9.3,
+            "est_vram_gb": 23.43,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "offload",
+            "weights_gb": 21.86
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 5.3,
+            "est_vram_gb": 39.87,
+            "kv_gb": 0.67,
+            "source": "estimated",
+            "verdict": "no",
+            "weights_gb": 38.3
+          }
+        }
+      },
+      "hf_id": "ukisai/Swift-Qwen4-35B-A3B",
+      "hf_stats": {
+        "downloads_30d": 7528,
+        "fetched_at": "2026-12-21",
+        "likes": 815,
+        "trending_score": 140
+      },
+      "id": "swift-qwen4-35b-a3b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 35.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.4599,
+        "t4-16": 0.5489
       },
       "status": "auto"
     },
@@ -10991,14 +14389,15 @@
       "id": "symbiotic-1b",
       "license": "afl-3.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5091,
         "t4-16": 0.5091
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "symbiotic-8b": {
       "arch": {
@@ -11064,14 +14463,15 @@
       "id": "symbiotic-8b",
       "license": "afl-3.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 8.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6016,
         "t4-16": 0.5974
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "symiotic-14b": {
       "arch": {
@@ -11137,14 +14537,15 @@
       "id": "symiotic-14b",
       "license": "afl-3.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 14.0,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6291,
         "t4-16": 0.6266
       },
-      "status": "auto"
+      "stale_since": "2026-12-21",
+      "status": "stale"
     },
     "tinyllama-1.1b-chat-v1.0": {
       "arch": {
@@ -11211,12 +14612,86 @@
       "id": "tinyllama-1.1b-chat-v1.0",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.1,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.6974,
         "t4-16": 0.6974
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "tradestie-tech-7b-silicon": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 3584,
+        "max_context": 32768,
+        "n_kv_heads": 4,
+        "n_layers": 28
+      },
+      "capabilities": [
+        "chat"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 52.5,
+            "est_vram_gb": 5.74,
+            "kv_gb": 0.47,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.37
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 30.0,
+            "est_vram_gb": 9.03,
+            "kv_gb": 0.47,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 7.66
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 46.7,
+            "est_vram_gb": 5.74,
+            "kv_gb": 0.47,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.37
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 26.7,
+            "est_vram_gb": 9.03,
+            "kv_gb": 0.47,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 7.66
+          }
+        }
+      },
+      "hf_id": "abhiphull/Tradestie-Tech-7B-Silicon",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 0,
+        "trending_score": 0
+      },
+      "id": "tradestie-tech-7b-silicon",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 7.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5025,
+        "t4-16": 0.4977
       },
       "status": "auto"
     },
@@ -11286,12 +14761,89 @@
       "id": "vibevoice-1.5b-hf",
       "license": "mit",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 1.5,
       "schema_version": "1.0",
       "scores": {
         "rtx3060-12": 0.5235,
         "t4-16": 0.5235
+      },
+      "stale_since": "2026-12-21",
+      "status": "stale"
+    },
+    "vigil-4b": {
+      "arch": {
+        "head_dim": 256,
+        "hidden_size": 2560,
+        "max_context": 262144,
+        "n_kv_heads": 4,
+        "n_layers": 32
+      },
+      "capabilities": [
+        "chat",
+        "multilingual",
+        "reasoning",
+        "small"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 91.7,
+            "est_vram_gb": 4.47,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 52.4,
+            "est_vram_gb": 6.35,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 81.5,
+            "est_vram_gb": 4.47,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 46.6,
+            "est_vram_gb": 6.35,
+            "kv_gb": 1.07,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        }
+      },
+      "hf_id": "yearningLab/Vigil-4B",
+      "hf_stats": {
+        "downloads_30d": 0,
+        "fetched_at": "2026-12-21",
+        "likes": 4,
+        "trending_score": 0
+      },
+      "id": "vigil-4b",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 4.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.5212,
+        "t4-16": 0.5212
       },
       "status": "auto"
     },
@@ -11353,20 +14905,20 @@
       },
       "hf_id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
       "hf_stats": {
-        "downloads_30d": 2041370,
-        "fetched_at": "2026-10-25",
-        "likes": 1046,
+        "downloads_30d": 1447188,
+        "fetched_at": "2026-12-21",
+        "likes": 1051,
         "trending_score": 0
       },
       "id": "voxtral-mini-4b-realtime-2602",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 4.0,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7417,
-        "t4-16": 0.7417
+        "rtx3060-12": 0.74,
+        "t4-16": 0.74
       },
       "status": "auto"
     },
@@ -11424,24 +14976,168 @@
         }
       },
       "hf_id": "openai/whisper-large-v3-turbo",
-      "hf_stats": {
-        "downloads_30d": 5815543,
-        "fetched_at": "2026-10-25",
-        "likes": 3477,
-        "trending_score": 0
-      },
       "id": "whisper-large-v3-turbo",
       "license": "apache-2.0",
       "ollama_tag": null,
-      "ollama_verified_at": "2026-09-12",
+      "ollama_verified_at": "2026-12-21",
       "params_b": 0.8,
       "schema_version": "1.0",
       "scores": {
-        "rtx3060-12": 0.7135,
-        "t4-16": 0.7135
+        "rtx3060-12": 0.4128,
+        "t4-16": 0.4128
       },
       "seed_lists": [],
       "status": "seed"
+    },
+    "youtu-vl-a4b-base": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 262144,
+        "n_kv_heads": 32,
+        "n_layers": 48
+      },
+      "capabilities": [
+        "chat",
+        "moe",
+        "small",
+        "vision"
+      ],
+      "category": "image-text-to-text",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 90.2,
+            "est_vram_gb": 9.84,
+            "kv_gb": 6.44,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 51.9,
+            "est_vram_gb": 11.72,
+            "kv_gb": 6.44,
+            "source": "estimated",
+            "verdict": "tight",
+            "weights_gb": 4.38
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 80.2,
+            "est_vram_gb": 9.84,
+            "kv_gb": 6.44,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 2.5
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 46.1,
+            "est_vram_gb": 11.72,
+            "kv_gb": 6.44,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 4.38
+          }
+        }
+      },
+      "hf_id": "tencent/Youtu-VL-A4B-Base",
+      "hf_stats": {
+        "downloads_30d": 3874,
+        "fetched_at": "2026-12-21",
+        "likes": 101,
+        "trending_score": 0
+      },
+      "id": "youtu-vl-a4b-base",
+      "license": "other",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 4.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.646,
+        "t4-16": 0.646
+      },
+      "status": "auto"
+    },
+    "zaya1.5-8b-diffusion": {
+      "arch": {
+        "head_dim": 128,
+        "hidden_size": 2048,
+        "max_context": 131072,
+        "n_kv_heads": 2,
+        "n_layers": 40
+      },
+      "capabilities": [
+        "chat",
+        "tools"
+      ],
+      "category": "text-generation",
+      "fits": {
+        "rtx3060-12": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 46.0,
+            "est_vram_gb": 6.23,
+            "kv_gb": 0.34,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 26.3,
+            "est_vram_gb": 9.99,
+            "kv_gb": 0.34,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        },
+        "t4-16": {
+          "Q4_K_M": {
+            "context": 8192,
+            "est_tps": 40.9,
+            "est_vram_gb": 6.23,
+            "kv_gb": 0.34,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 5.0
+          },
+          "Q8_0": {
+            "context": 8192,
+            "est_tps": 23.3,
+            "est_vram_gb": 9.99,
+            "kv_gb": 0.34,
+            "source": "estimated",
+            "verdict": "fits",
+            "weights_gb": 8.76
+          }
+        }
+      },
+      "hf_id": "Zyphra/ZAYA1.5-8B-Diffusion",
+      "hf_stats": {
+        "downloads_30d": 4761,
+        "fetched_at": "2026-12-21",
+        "likes": 314,
+        "trending_score": 21
+      },
+      "id": "zaya1.5-8b-diffusion",
+      "license": "apache-2.0",
+      "ollama_tag": null,
+      "ollama_verified_at": "2026-12-21",
+      "params_b": 8.0,
+      "schema_version": "1.0",
+      "scores": {
+        "rtx3060-12": 0.7032,
+        "t4-16": 0.6989
+      },
+      "status": "auto"
     }
   },
   "ranking_version": "1.2",
