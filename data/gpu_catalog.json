@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-10-02",
+  "updated_at": "2027-01-01",
   "gpus": [
     {
       "id": "apple-m-16",
@@ -1998,9 +1998,9 @@
     }
   ],
   "source_hashes": {
-    "desktop": "5f025783a8556ebdfaf356885b92c1d2a6a0b776578780734c3c0dfac345dd28",
-    "laptop": "78568433bc1e3a0ee4f4ff55440056a33fb1bf1f6800ff77b7c7515d4bf7954f",
-    "laptop30": "44a694cf377004cf452f3796c505716533f4d2180deb20e250c4a0c44d1337dc",
-    "cuda": "a5830879aa04db9b5319be06c63ffdd3918673310bb0c5abd535a66dbe93aeb3"
+    "desktop": "cefefdd6f1c59221ff835f704c906a01ed585ce039e52b1ed60dd27fde6de130",
+    "laptop": "92258d3d13ce11c82ec6e00a536a4c87716a9b6977e27dbeff22bb58f4ee8aec",
+    "laptop30": "657f27a37cbc807a0ed5411599b817627ba458d1e8f3c5a0360070fa3cc44fe1",
+    "cuda": "740e7e7bb7d1469b5311f94bc97b811a720585960453face250fa6baf2cd1b67"
   }
 }
